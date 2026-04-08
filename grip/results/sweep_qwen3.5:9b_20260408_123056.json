@@ -1,0 +1,572 @@
+[
+  {
+    "complexity": "trivial",
+    "seed": 0,
+    "context_type": "full",
+    "ground_truth": "10",
+    "model_output": "10",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 552,
+      "completion_tokens": 94,
+      "total_tokens": 646
+    },
+    "elapsed_s": 5.459442138671875,
+    "n_messages": 22
+  },
+  {
+    "complexity": "trivial",
+    "seed": 0,
+    "context_type": "oracle",
+    "ground_truth": "10",
+    "model_output": "",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 256,
+      "total_tokens": 384
+    },
+    "elapsed_s": 10.11168909072876,
+    "n_messages": 6
+  },
+  {
+    "complexity": "trivial",
+    "seed": 1,
+    "context_type": "full",
+    "ground_truth": "10",
+    "model_output": "10",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 530,
+      "completion_tokens": 64,
+      "total_tokens": 594
+    },
+    "elapsed_s": 4.015789031982422,
+    "n_messages": 22
+  },
+  {
+    "complexity": "trivial",
+    "seed": 1,
+    "context_type": "oracle",
+    "ground_truth": "10",
+    "model_output": "",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 256,
+      "total_tokens": 384
+    },
+    "elapsed_s": 10.590282917022705,
+    "n_messages": 6
+  },
+  {
+    "complexity": "trivial",
+    "seed": 2,
+    "context_type": "full",
+    "ground_truth": "10",
+    "model_output": "10",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 534,
+      "completion_tokens": 52,
+      "total_tokens": 586
+    },
+    "elapsed_s": 3.7413759231567383,
+    "n_messages": 22
+  },
+  {
+    "complexity": "trivial",
+    "seed": 2,
+    "context_type": "oracle",
+    "ground_truth": "10",
+    "model_output": "",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 256,
+      "total_tokens": 384
+    },
+    "elapsed_s": 10.274825096130371,
+    "n_messages": 6
+  },
+  {
+    "complexity": "trivial",
+    "seed": 3,
+    "context_type": "full",
+    "ground_truth": "10",
+    "model_output": "10",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 504,
+      "completion_tokens": 63,
+      "total_tokens": 567
+    },
+    "elapsed_s": 3.917296886444092,
+    "n_messages": 22
+  },
+  {
+    "complexity": "trivial",
+    "seed": 3,
+    "context_type": "oracle",
+    "ground_truth": "10",
+    "model_output": "",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 256,
+      "total_tokens": 384
+    },
+    "elapsed_s": 10.305467128753662,
+    "n_messages": 6
+  },
+  {
+    "complexity": "trivial",
+    "seed": 4,
+    "context_type": "full",
+    "ground_truth": "10",
+    "model_output": "10",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 536,
+      "completion_tokens": 97,
+      "total_tokens": 633
+    },
+    "elapsed_s": 5.310102939605713,
+    "n_messages": 22
+  },
+  {
+    "complexity": "trivial",
+    "seed": 4,
+    "context_type": "oracle",
+    "ground_truth": "10",
+    "model_output": "",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 256,
+      "total_tokens": 384
+    },
+    "elapsed_s": 10.455511093139648,
+    "n_messages": 6
+  },
+  {
+    "complexity": "simple",
+    "seed": 0,
+    "context_type": "full",
+    "ground_truth": "2",
+    "model_output": "2",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1015,
+      "completion_tokens": 133,
+      "total_tokens": 1148
+    },
+    "elapsed_s": 8.016645908355713,
+    "n_messages": 46
+  },
+  {
+    "complexity": "simple",
+    "seed": 0,
+    "context_type": "oracle",
+    "ground_truth": "2",
+    "model_output": "2",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 216,
+      "completion_tokens": 55,
+      "total_tokens": 271
+    },
+    "elapsed_s": 2.788264036178589,
+    "n_messages": 14
+  },
+  {
+    "complexity": "simple",
+    "seed": 1,
+    "context_type": "full",
+    "ground_truth": "2",
+    "model_output": "2",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1042,
+      "completion_tokens": 219,
+      "total_tokens": 1261
+    },
+    "elapsed_s": 11.301805973052979,
+    "n_messages": 46
+  },
+  {
+    "complexity": "simple",
+    "seed": 1,
+    "context_type": "oracle",
+    "ground_truth": "2",
+    "model_output": "2",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 216,
+      "completion_tokens": 55,
+      "total_tokens": 271
+    },
+    "elapsed_s": 2.791673183441162,
+    "n_messages": 14
+  },
+  {
+    "complexity": "simple",
+    "seed": 2,
+    "context_type": "full",
+    "ground_truth": "2",
+    "model_output": "2",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 987,
+      "completion_tokens": 108,
+      "total_tokens": 1095
+    },
+    "elapsed_s": 7.052376985549927,
+    "n_messages": 46
+  },
+  {
+    "complexity": "simple",
+    "seed": 2,
+    "context_type": "oracle",
+    "ground_truth": "2",
+    "model_output": "2",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 216,
+      "completion_tokens": 55,
+      "total_tokens": 271
+    },
+    "elapsed_s": 2.933684825897217,
+    "n_messages": 14
+  },
+  {
+    "complexity": "simple",
+    "seed": 3,
+    "context_type": "full",
+    "ground_truth": "2",
+    "model_output": "2",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1006,
+      "completion_tokens": 121,
+      "total_tokens": 1127
+    },
+    "elapsed_s": 7.9231860637664795,
+    "n_messages": 46
+  },
+  {
+    "complexity": "simple",
+    "seed": 3,
+    "context_type": "oracle",
+    "ground_truth": "2",
+    "model_output": "2",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 216,
+      "completion_tokens": 55,
+      "total_tokens": 271
+    },
+    "elapsed_s": 2.9228949546813965,
+    "n_messages": 14
+  },
+  {
+    "complexity": "simple",
+    "seed": 4,
+    "context_type": "full",
+    "ground_truth": "2",
+    "model_output": "",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1049,
+      "completion_tokens": 256,
+      "total_tokens": 1305
+    },
+    "elapsed_s": 12.886223077774048,
+    "n_messages": 46
+  },
+  {
+    "complexity": "simple",
+    "seed": 4,
+    "context_type": "oracle",
+    "ground_truth": "2",
+    "model_output": "2",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 216,
+      "completion_tokens": 55,
+      "total_tokens": 271
+    },
+    "elapsed_s": 2.9003922939300537,
+    "n_messages": 14
+  },
+  {
+    "complexity": "moderate",
+    "seed": 0,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1912,
+      "completion_tokens": 256,
+      "total_tokens": 2168
+    },
+    "elapsed_s": 15.417886018753052,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 0,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 314,
+      "completion_tokens": 254,
+      "total_tokens": 568
+    },
+    "elapsed_s": 11.020726919174194,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 1,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1927,
+      "completion_tokens": 226,
+      "total_tokens": 2153
+    },
+    "elapsed_s": 14.886520862579346,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 1,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 314,
+      "completion_tokens": 253,
+      "total_tokens": 567
+    },
+    "elapsed_s": 10.59237790107727,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 2,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1891,
+      "completion_tokens": 256,
+      "total_tokens": 2147
+    },
+    "elapsed_s": 15.303645849227905,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 2,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 314,
+      "completion_tokens": 202,
+      "total_tokens": 516
+    },
+    "elapsed_s": 9.006949186325073,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 3,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1880,
+      "completion_tokens": 256,
+      "total_tokens": 2136
+    },
+    "elapsed_s": 15.73895812034607,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 3,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 314,
+      "completion_tokens": 253,
+      "total_tokens": 567
+    },
+    "elapsed_s": 10.814768075942993,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 4,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1990,
+      "completion_tokens": 256,
+      "total_tokens": 2246
+    },
+    "elapsed_s": 16.271174907684326,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 4,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 313,
+      "completion_tokens": 256,
+      "total_tokens": 569
+    },
+    "elapsed_s": 11.208616971969604,
+    "n_messages": 22
+  }
+]

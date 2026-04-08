@@ -1,0 +1,572 @@
+[
+  {
+    "complexity": "moderate",
+    "seed": 0,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1990,
+      "completion_tokens": 421,
+      "total_tokens": 2411
+    },
+    "elapsed_s": 24.476835012435913,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 0,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 392,
+      "completion_tokens": 264,
+      "total_tokens": 656
+    },
+    "elapsed_s": 11.255802154541016,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 1,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 2005,
+      "completion_tokens": 202,
+      "total_tokens": 2207
+    },
+    "elapsed_s": 13.522229194641113,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 1,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 392,
+      "completion_tokens": 253,
+      "total_tokens": 645
+    },
+    "elapsed_s": 10.854663848876953,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 2,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1969,
+      "completion_tokens": 277,
+      "total_tokens": 2246
+    },
+    "elapsed_s": 16.302482843399048,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 2,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 392,
+      "completion_tokens": 264,
+      "total_tokens": 656
+    },
+    "elapsed_s": 11.847984313964844,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 3,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "The user is asking me to evaluate f(4). Based on the conversation history, f was modified to:\n1. Return input + 1 initially\n2. Then changed to return input * 2\n3. Then changed to return input * 3\n4. Added a guard: if input < 0, return 0 (changed from -1 to 0)\n5. Then changed to call g(x) first, then multiply by 2\n6. Then changed to multiply by 3\n\nWait, let me trace through the actual changes:\n\n1. Initial: f(x) returns x + 1\n2. Changed to: f(x) returns x * 2\n3. Added guard: if x < 0, return 0 (changed from -1 to 0)\n4. Changed to: f calls g(x) first, then multiply by 2\n5. Changed g to: g(x) returns x^2 + 1\n6. Changed f to: multiply by 3 instead of 2\n\nSo f(4) would be:\n- g(4) = 4^2 + 1 = 17\n- f(4) = 17 * 3 = 51\n\nWait, but I need to check the actual state. Let me trace more carefully:\n\nLooking at the conversation:\n1. f(x) returns x + 1 (initial)\n2. Changed to x * 2\n3. Added guard: if x < 0, return 0 (changed from -1 to 0)\n4. Changed to call g(x) first, then multiply by 2\n5. Changed g to return x^2 + 1\n6. Changed f to multiply by 3\n\nSo f(4) = g(4) * 3 = (4^2 + 1) * 3 = 17 * 3 = 51\n\nBut wait, I need to check if there were any other modifications. Let me look at the conversation again...\n\nActually, looking at the conversation flow, I see:\n- f was defined to return x + 1\n- Changed to x * 2\n- Added guard for negative inputs (return 0)\n- Changed to call g(x) first, then multiply by 2\n- g was changed to return x^2 + 1\n- f was changed to multiply by 3",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1958,
+      "completion_tokens": 512,
+      "total_tokens": 2470
+    },
+    "elapsed_s": 25.81185507774353,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 3,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 392,
+      "completion_tokens": 253,
+      "total_tokens": 645
+    },
+    "elapsed_s": 10.815251111984253,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 4,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 2068,
+      "completion_tokens": 254,
+      "total_tokens": 2322
+    },
+    "elapsed_s": 16.921827793121338,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 4,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 391,
+      "completion_tokens": 241,
+      "total_tokens": 632
+    },
+    "elapsed_s": 10.962982177734375,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 5,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 2012,
+      "completion_tokens": 478,
+      "total_tokens": 2490
+    },
+    "elapsed_s": 26.67559313774109,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 5,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 392,
+      "completion_tokens": 253,
+      "total_tokens": 645
+    },
+    "elapsed_s": 13.432042121887207,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 6,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1944,
+      "completion_tokens": 290,
+      "total_tokens": 2234
+    },
+    "elapsed_s": 17.006165981292725,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 6,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 392,
+      "completion_tokens": 242,
+      "total_tokens": 634
+    },
+    "elapsed_s": 10.620199918746948,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 7,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1971,
+      "completion_tokens": 303,
+      "total_tokens": 2274
+    },
+    "elapsed_s": 17.609061241149902,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 7,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 391,
+      "completion_tokens": 241,
+      "total_tokens": 632
+    },
+    "elapsed_s": 10.5850510597229,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 8,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1974,
+      "completion_tokens": 389,
+      "total_tokens": 2363
+    },
+    "elapsed_s": 20.954310178756714,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 8,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 391,
+      "completion_tokens": 241,
+      "total_tokens": 632
+    },
+    "elapsed_s": 10.584693908691406,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 9,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 2039,
+      "completion_tokens": 386,
+      "total_tokens": 2425
+    },
+    "elapsed_s": 21.045703172683716,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 9,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 392,
+      "completion_tokens": 150,
+      "total_tokens": 542
+    },
+    "elapsed_s": 7.046977996826172,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 10,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1941,
+      "completion_tokens": 354,
+      "total_tokens": 2295
+    },
+    "elapsed_s": 19.52229380607605,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 10,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 392,
+      "completion_tokens": 242,
+      "total_tokens": 634
+    },
+    "elapsed_s": 10.619061946868896,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 11,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "The user is asking me to evaluate f(4). Let me trace through what f should do based on the conversation history.\n\nLooking at the conversation:\n1. Initially f(x) returned x + 1\n2. Then it was changed to return x * 2\n3. Then it was changed to return x * 3 (most recent change)\n4. Then g was added to return x^2 + 1\n5. Then f was changed to call g(x) first, then multiply by 2\n\nSo the current f should:\n1. Call g(x) which returns x^2 + 1\n2. Multiply the result by 2\n\nSo f(4) = (4^2 + 1) * 2 = (16 + 1) * 2 = 17 * 2 = 34\n\nWait, let me re-check the conversation flow more carefully:\n\n1. First f(x) = x + 1\n2. Changed to f(x) = x * 2\n3. Added guard for negative inputs (return 0)\n4. Changed guard from 0 to -1\n5. Changed f to call g(x) first, then multiply by 2\n6. g returns x^2 + 1\n\nSo f(4) = g(4) * 2 = (4^2 + 1) * 2 = (16 + 1) * 2 = 17 * 2 = 34\n\nBut wait, there was also a change where f was changed to return x * 3 at one point. Let me trace more carefully:\n\nLooking at the conversation:\n- \"Change f so that it returns its input times two instead.\" -> f(x) = x * 2\n- \"Have f call g(x) first, then multiply the result by two.\" -> f(x) = g(x) * 2 where g(x) = x^2 + 1\n\nSo f(4) = (4^2 + 1) * 2 = 17 * 2 = 34\n\nBut there was also \"Change f so that it returns its input times three.\" - this was after the g(x) * 2 change. Let me check if that was applied...\n\n\nActually looking at the sequence:\n1. f(x) = x + 1 (initial)\n2. f(x) = x",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1965,
+      "completion_tokens": 512,
+      "total_tokens": 2477
+    },
+    "elapsed_s": 25.76932406425476,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 11,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 392,
+      "completion_tokens": 150,
+      "total_tokens": 542
+    },
+    "elapsed_s": 7.057328701019287,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 12,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "The user is asking me to evaluate f(4). Let me trace through what f should do based on the conversation history.\n\nLooking at the conversation:\n1. Initially f(x) was defined to return x + 1\n2. Then it was changed to return x * 2\n3. Then a guard was added: if input is negative, return zero\n4. Then the guard was changed to return -1 for negative inputs\n5. Then f was changed to call g(x) first, then multiply by two\n6. Then g was changed to return x^2 + 1\n7. Then f's multiply by two was changed to multiply by three\n\nSo the current f should:\n- Call g(x) which returns x^2 + 1\n- Then multiply by 3\n\nSo f(4) = g(4) * 3 = (4^2 + 1) * 3 = (16 + 1) * 3 = 17 * 3 = 51\n\nWait, let me re-check the conversation more carefully:\n\n1. First f(x) returns x + 1\n2. Then changed to return x * 2\n3. Guard added: if input negative, return 0\n4. Guard changed to return -1 for negative\n5. f calls g(x) first, then multiply by two\n6. g returns x^2 + 1\n7. f's multiply changed from 2 to 3\n\nSo f(4) = (4^2 + 1) * 3 = 17 * 3 = 51\n\nBut wait, I need to check if there were any other modifications. Let me trace through again:\n\n- f initially: x + 1\n- Then: x * 2\n- Then: guard for negative returns 0\n- Then: guard for negative returns -1\n- Then: f calls g(x) then multiply by 2\n- g: x^2 + 1\n- Then: f multiply changed to 3\n\nSo f(4) = (4^2 + 1) * 3 = 17 * 3 = 51\n\nActually wait, I need to be more careful. Let me check if there were any other changes to f after the g modification.\n\nLooking at the conversation:\n- \"Have f call g(x) first, then multiply the result by two.\"",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1993,
+      "completion_tokens": 512,
+      "total_tokens": 2505
+    },
+    "elapsed_s": 25.87417697906494,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 12,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 391,
+      "completion_tokens": 250,
+      "total_tokens": 641
+    },
+    "elapsed_s": 10.932978868484497,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 13,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 2046,
+      "completion_tokens": 429,
+      "total_tokens": 2475
+    },
+    "elapsed_s": 22.72540307044983,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 13,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 392,
+      "completion_tokens": 256,
+      "total_tokens": 648
+    },
+    "elapsed_s": 11.156812191009521,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 14,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1983,
+      "completion_tokens": 179,
+      "total_tokens": 2162
+    },
+    "elapsed_s": 12.752855062484741,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 14,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 392,
+      "completion_tokens": 242,
+      "total_tokens": 634
+    },
+    "elapsed_s": 10.626190185546875,
+    "n_messages": 22
+  }
+]

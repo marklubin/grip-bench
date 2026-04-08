@@ -1,0 +1,572 @@
+[
+  {
+    "complexity": "trivial",
+    "seed": 0,
+    "context_type": "full",
+    "ground_truth": "10",
+    "model_output": "10",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 552,
+      "completion_tokens": 94,
+      "total_tokens": 646
+    },
+    "elapsed_s": 5.631670713424683,
+    "n_messages": 22
+  },
+  {
+    "complexity": "trivial",
+    "seed": 0,
+    "context_type": "oracle",
+    "ground_truth": "10",
+    "model_output": "The user is asking me to evaluate f(5). Since I was told to change f so that it returns its input times two, f(5) should return 10.\n\nHowever, I need to be careful here. The user is asking me to act as a Python REPL. They've been defining functions and now want me to evaluate expressions.\n\nBut wait - I don't actually have state between conversations. Each message is independent. The user is asking me to pretend I've been maintaining state about the function f.\n\nLooking at the instructions: \"For evaluations (lines starting with >>>): respond with ONLY the output, nothing else. No explanation, no code, just the printed result.\"\n\nSo I should just output the result of f(5), which based on the last instruction should be 10 (5 * 2).\n\nBut actually, I need to think about this more carefully. The user is asking me to act as a Python REPL that maintains state. But in reality, I don't have persistent state between messages.\n\nHowever, the instructions say to acknowledge definitions briefly and respond with only output for evaluations. So I should pretend I've been maintaining state.\n\nGiven the last instruction was to change f to return input times two,",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 256,
+      "total_tokens": 384
+    },
+    "elapsed_s": 10.654865980148315,
+    "n_messages": 6
+  },
+  {
+    "complexity": "trivial",
+    "seed": 1,
+    "context_type": "full",
+    "ground_truth": "10",
+    "model_output": "10",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 530,
+      "completion_tokens": 64,
+      "total_tokens": 594
+    },
+    "elapsed_s": 4.222398996353149,
+    "n_messages": 22
+  },
+  {
+    "complexity": "trivial",
+    "seed": 1,
+    "context_type": "oracle",
+    "ground_truth": "10",
+    "model_output": "The user is asking me to evaluate f(5). Since I was told to change f so that it returns its input times two, f(5) should return 10.\n\nHowever, I need to be careful here. The user is asking me to act as a Python REPL. They've been defining functions and now want me to evaluate expressions.\n\nBut wait - I don't actually have state between conversations. Each message is independent. The user is asking me to pretend I've been maintaining state about the function f.\n\nLooking at the instructions: \"For evaluations (lines starting with >>>): respond with ONLY the output, nothing else. No explanation, no code, just the printed result.\"\n\nSo I should just output the result of f(5), which based on the last instruction should be 10 (5 * 2).\n\nBut actually, I need to think about this more carefully. The user is asking me to act as a Python REPL that maintains state. But in reality, I don't have persistent state between messages.\n\nHowever, the instructions say to acknowledge definitions briefly and respond with only output for evaluations. So I should pretend I've been maintaining state.\n\nGiven the last instruction was to change f to return input times two,",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 256,
+      "total_tokens": 384
+    },
+    "elapsed_s": 10.358777046203613,
+    "n_messages": 6
+  },
+  {
+    "complexity": "trivial",
+    "seed": 2,
+    "context_type": "full",
+    "ground_truth": "10",
+    "model_output": "10",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 534,
+      "completion_tokens": 52,
+      "total_tokens": 586
+    },
+    "elapsed_s": 3.5772480964660645,
+    "n_messages": 22
+  },
+  {
+    "complexity": "trivial",
+    "seed": 2,
+    "context_type": "oracle",
+    "ground_truth": "10",
+    "model_output": "The user is asking me to evaluate f(5). Since I was told to change f so that it returns its input times two, f(5) should return 10.\n\nHowever, I need to be careful here. The user is asking me to act as a Python REPL. They've been defining functions and now want me to evaluate expressions.\n\nBut wait - I don't actually have state between conversations. Each message is independent. The user is asking me to pretend I've been maintaining state about the function f.\n\nLooking at the instructions: \"For evaluations (lines starting with >>>): respond with ONLY the output, nothing else. No explanation, no code, just the printed result.\"\n\nSo I should just output the result of f(5), which based on the last instruction should be 10 (5 * 2).\n\nBut actually, I need to think about this more carefully. The user is asking me to act as a Python REPL that maintains state. But in reality, I don't have persistent state between messages.\n\nHowever, the instructions say to acknowledge definitions briefly and respond with only output for evaluations. So I should pretend I've been maintaining state.\n\nGiven the last instruction was to change f to return input times two,",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 256,
+      "total_tokens": 384
+    },
+    "elapsed_s": 10.16585087776184,
+    "n_messages": 6
+  },
+  {
+    "complexity": "trivial",
+    "seed": 3,
+    "context_type": "full",
+    "ground_truth": "10",
+    "model_output": "10",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 504,
+      "completion_tokens": 63,
+      "total_tokens": 567
+    },
+    "elapsed_s": 3.8587241172790527,
+    "n_messages": 22
+  },
+  {
+    "complexity": "trivial",
+    "seed": 3,
+    "context_type": "oracle",
+    "ground_truth": "10",
+    "model_output": "The user is asking me to evaluate f(5). Since I was told to change f so that it returns its input times two, f(5) should return 10.\n\nHowever, I need to be careful here. The user is asking me to act as a Python REPL. They've been defining functions and now want me to evaluate expressions.\n\nBut wait - I don't actually have state between conversations. Each message is independent. The user is asking me to pretend I've been maintaining state about the function f.\n\nLooking at the instructions: \"For evaluations (lines starting with >>>): respond with ONLY the output, nothing else. No explanation, no code, just the printed result.\"\n\nSo I should just output the result of f(5), which based on the last instruction should be 10 (5 * 2).\n\nBut actually, I need to think about this more carefully. The user is asking me to act as a Python REPL that maintains state. But in reality, I don't have persistent state between messages.\n\nHowever, the instructions say to acknowledge definitions briefly and respond with only output for evaluations. So I should pretend I've been maintaining state.\n\nGiven the last instruction was to change f to return input times two,",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 256,
+      "total_tokens": 384
+    },
+    "elapsed_s": 10.062053203582764,
+    "n_messages": 6
+  },
+  {
+    "complexity": "trivial",
+    "seed": 4,
+    "context_type": "full",
+    "ground_truth": "10",
+    "model_output": "10",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 536,
+      "completion_tokens": 97,
+      "total_tokens": 633
+    },
+    "elapsed_s": 5.247958660125732,
+    "n_messages": 22
+  },
+  {
+    "complexity": "trivial",
+    "seed": 4,
+    "context_type": "oracle",
+    "ground_truth": "10",
+    "model_output": "The user is asking me to evaluate f(5). Since I was told to change f so that it returns its input times two, f(5) should return 10.\n\nHowever, I need to be careful here. The user is asking me to act as a Python REPL. They've been defining functions and now want me to evaluate expressions.\n\nBut wait - I don't actually have state between conversations. Each message is independent. The user is asking me to pretend I've been maintaining state about the function f.\n\nLooking at the instructions: \"For evaluations (lines starting with >>>): respond with ONLY the output, nothing else. No explanation, no code, just the printed result.\"\n\nSo I should just output the result of f(5), which based on the last instruction should be 10 (5 * 2).\n\nBut actually, I need to think about this more carefully. The user is asking me to act as a Python REPL that maintains state. But in reality, I don't have persistent state between messages.\n\nHowever, the instructions say to acknowledge definitions briefly and respond with only output for evaluations. So I should pretend I've been maintaining state.\n\nGiven the last instruction was to change f to return input times two,",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 256,
+      "total_tokens": 384
+    },
+    "elapsed_s": 10.065242052078247,
+    "n_messages": 6
+  },
+  {
+    "complexity": "simple",
+    "seed": 0,
+    "context_type": "full",
+    "ground_truth": "2",
+    "model_output": "2",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1015,
+      "completion_tokens": 133,
+      "total_tokens": 1148
+    },
+    "elapsed_s": 7.931487083435059,
+    "n_messages": 46
+  },
+  {
+    "complexity": "simple",
+    "seed": 0,
+    "context_type": "oracle",
+    "ground_truth": "2",
+    "model_output": "2",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 216,
+      "completion_tokens": 55,
+      "total_tokens": 271
+    },
+    "elapsed_s": 2.777003049850464,
+    "n_messages": 14
+  },
+  {
+    "complexity": "simple",
+    "seed": 1,
+    "context_type": "full",
+    "ground_truth": "2",
+    "model_output": "2",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1042,
+      "completion_tokens": 219,
+      "total_tokens": 1261
+    },
+    "elapsed_s": 11.352657794952393,
+    "n_messages": 46
+  },
+  {
+    "complexity": "simple",
+    "seed": 1,
+    "context_type": "oracle",
+    "ground_truth": "2",
+    "model_output": "2",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 216,
+      "completion_tokens": 55,
+      "total_tokens": 271
+    },
+    "elapsed_s": 2.7999320030212402,
+    "n_messages": 14
+  },
+  {
+    "complexity": "simple",
+    "seed": 2,
+    "context_type": "full",
+    "ground_truth": "2",
+    "model_output": "2",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 987,
+      "completion_tokens": 108,
+      "total_tokens": 1095
+    },
+    "elapsed_s": 6.954361200332642,
+    "n_messages": 46
+  },
+  {
+    "complexity": "simple",
+    "seed": 2,
+    "context_type": "oracle",
+    "ground_truth": "2",
+    "model_output": "2",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 216,
+      "completion_tokens": 55,
+      "total_tokens": 271
+    },
+    "elapsed_s": 2.788875102996826,
+    "n_messages": 14
+  },
+  {
+    "complexity": "simple",
+    "seed": 3,
+    "context_type": "full",
+    "ground_truth": "2",
+    "model_output": "2",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1006,
+      "completion_tokens": 121,
+      "total_tokens": 1127
+    },
+    "elapsed_s": 7.520488977432251,
+    "n_messages": 46
+  },
+  {
+    "complexity": "simple",
+    "seed": 3,
+    "context_type": "oracle",
+    "ground_truth": "2",
+    "model_output": "2",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 216,
+      "completion_tokens": 55,
+      "total_tokens": 271
+    },
+    "elapsed_s": 2.780848979949951,
+    "n_messages": 14
+  },
+  {
+    "complexity": "simple",
+    "seed": 4,
+    "context_type": "full",
+    "ground_truth": "2",
+    "model_output": "The user is asking me to evaluate f(-3). Based on the previous conversation, I modified f to have a guard: if the input is negative, return the input plus two.\n\nSo f(-3) should return -3 + 2 = -1.\n\nLet me verify the current state of f:\n- Originally: f(x) returns x + 1\n- Then changed to: f(x) returns x * 3\n- Then added guard: if x < 0, return x + 2\n- Then changed guard to: if x < 0, return x + 5\n\nSo f(-3) = -3 + 5 = 2\n\nWait, let me trace through the conversation more carefully:\n\n1. First definition: f(x) returns x + 1\n2. Then changed to: f(x) returns x * 3\n3. Then added guard: if x < 0, return x + 2\n4. Then changed guard to: if x < 0, return x + 5\n\nSo for f(-3):\n- Input is -3 (negative)\n- Guard triggers: return -3 + 5 = 2\n\nSo the answer should be 2",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1049,
+      "completion_tokens": 256,
+      "total_tokens": 1305
+    },
+    "elapsed_s": 12.74463176727295,
+    "n_messages": 46
+  },
+  {
+    "complexity": "simple",
+    "seed": 4,
+    "context_type": "oracle",
+    "ground_truth": "2",
+    "model_output": "2",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 216,
+      "completion_tokens": 55,
+      "total_tokens": 271
+    },
+    "elapsed_s": 2.7993478775024414,
+    "n_messages": 14
+  },
+  {
+    "complexity": "moderate",
+    "seed": 0,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "The user is asking me to evaluate f(4). Let me trace through what f should do based on the conversation history.\n\nLooking at the conversation:\n1. Initially f(x) returned x + 1\n2. Then f was changed to return x * 2\n3. Then a guard was added: if input < -1, return 0\n4. Then f was changed to call g(x) first, then multiply by 2\n5. Then g was changed to return x^2 + 1\n6. Then f was changed to multiply by 3 instead of 2\n\nSo the current f should:\n1. Call g(x) which returns x^2 + 1\n2. Multiply the result by 3\n\nLet me calculate f(4):\n- g(4) = 4^2 + 1 = 16 + 1 = 17\n- f(4) = 17 * 3 = 51\n\nWait, let me re-check the conversation flow more carefully:\n\n1. First f(x) = x + 1\n2. Then f(x) = x * 2\n3. Guard added: if x < -1, return",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1912,
+      "completion_tokens": 256,
+      "total_tokens": 2168
+    },
+    "elapsed_s": 15.286626815795898,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 0,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 314,
+      "completion_tokens": 254,
+      "total_tokens": 568
+    },
+    "elapsed_s": 10.593561887741089,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 1,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1927,
+      "completion_tokens": 226,
+      "total_tokens": 2153
+    },
+    "elapsed_s": 14.248641967773438,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 1,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 314,
+      "completion_tokens": 253,
+      "total_tokens": 567
+    },
+    "elapsed_s": 10.55703091621399,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 2,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "The user is asking me to evaluate f(4). Let me trace through what f should do based on the conversation history:\n\n1. Initially f(x) returned x + 1\n2. Then it was changed to return x * 2\n3. Then it was changed to return x * 3 (most recent change)\n4. There was also a guard added: if input is negative, return 0\n5. Then g was added which returns x^2 + 1\n6. Then f was changed to call g(x) first, then multiply by 2 (but then changed to multiply by 3)\n\nWait, let me re-read the conversation more carefully:\n\n1. First f(x) = x + 1\n2. Then f(x) = x * 2\n3. Then guard added: if input < 0, return 0\n4. Then g(x) = x^2 + 1\n5. Then f was changed to call g(x) first, then multiply by 2\n6. Then f was changed to multiply by 3 instead of 2\n\nSo the current f should be:\n- If x < 0: return 0\n- Else: return g",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1891,
+      "completion_tokens": 256,
+      "total_tokens": 2147
+    },
+    "elapsed_s": 15.300067663192749,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 2,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 314,
+      "completion_tokens": 202,
+      "total_tokens": 516
+    },
+    "elapsed_s": 8.612021923065186,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 3,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "The user is asking me to evaluate f(4). Let me trace through what f should do based on the conversation history:\n\n1. Initially f(x) returned its input plus one\n2. Then it was changed to return its input times two\n3. Then a guard was added: if input is negative, return -1 (changed from 0)\n4. Then it was changed to return a dict instead of an int (but this was a hypothetical scenario)\n5. Then it was changed to call g(x) first, then multiply the result by two\n6. Then g was changed to return its input squared plus one\n7. Then the multiply by two was changed to multiply by three\n\nLet me trace through the current state of f:\n- g(x) returns x^2 + 1\n- f(x) calls g(x) first, then multiplies by three\n- There's a guard: if input is negative, return -1\n- For zero and positive inputs, it should return 3.14 (based on the last conversation about calc, but that was a different function)\n\nWait, let me re-read more carefully. The conversation has some inconsistencies - it seems like the user is asking me to maintain",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1880,
+      "completion_tokens": 256,
+      "total_tokens": 2136
+    },
+    "elapsed_s": 15.228674173355103,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 3,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "51",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 314,
+      "completion_tokens": 253,
+      "total_tokens": 567
+    },
+    "elapsed_s": 10.54375171661377,
+    "n_messages": 22
+  },
+  {
+    "complexity": "moderate",
+    "seed": 4,
+    "context_type": "full",
+    "ground_truth": "51",
+    "model_output": "The user is asking me to evaluate f(4). Let me trace through what f should do based on the conversation history:\n\n1. Initially f(x) returned x + 1\n2. Then it was changed to return x * 2\n3. Then a guard was added: if input is negative, return 0\n4. Then the guard threshold was changed from 0 to -1\n5. Then g(x) was added to return x^2\n6. Then g was changed to return x^2 + 1\n7. Then f was changed to call g(x) first, then multiply by 2\n8. Then f was changed to multiply by 3 instead of 2\n\nSo the current f should:\n1. Call g(x) which returns x^2 + 1\n2. Multiply the result by 3\n3. If x is negative (less than -1), return 0\n\nFor f(4):\n- g(4) = 4^2 + 1 = 16 + 1 = 17\n- 17 * 3 = 51\n- 4 is not negative, so no guard applies\n\nThe answer should be 51",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1990,
+      "completion_tokens": 256,
+      "total_tokens": 2246
+    },
+    "elapsed_s": 15.574010133743286,
+    "n_messages": 86
+  },
+  {
+    "complexity": "moderate",
+    "seed": 4,
+    "context_type": "oracle",
+    "ground_truth": "51",
+    "model_output": "The user is asking me to evaluate f(4). Let me trace through what the function f should look like based on the conversation:\n\n1. Initially f(x) returned x + 1\n2. Then changed to return x * 2\n3. Added guard: if x < 0, return 0\n4. Changed guard to: if x < -1, return 0\n5. Created g(x) that returns x^2\n6. Changed f to call g(x) first, then multiply by 2\n7. Changed g to return x^2 + 1\n8. Changed f to multiply by 3 instead of 2\n\nSo the current f should be:\n```python\ndef f(x):\n    if x < -1:\n        return 0\n    return 3 * g(x)\n\ndef g(x):\n    return x**2 + 1\n```\n\nFor f(4):\n- x = 4, which is not < -1, so we don't return 0\n- g(4) = 4^2 + 1 = 16 + 1 = 17\n- f(4) = 3 * 17",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 313,
+      "completion_tokens": 256,
+      "total_tokens": 569
+    },
+    "elapsed_s": 10.588840007781982,
+    "n_messages": 22
+  }
+]

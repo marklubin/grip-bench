@@ -1,0 +1,17 @@
+FROM qwen3.5:9b
+TEMPLATE """{{- range .Messages }}
+{{- if eq .Role "system" }}<|im_start|>system
+{{ .Content }}<|im_end|>
+{{ end }}
+{{- if eq .Role "user" }}<|im_start|>user
+{{ .Content }}<|im_end|>
+{{ end }}
+{{- if eq .Role "assistant" }}<|im_start|>assistant
+{{ .Content }}<|im_end|>
+{{ end }}
+{{- end }}<|im_start|>assistant
+"""
+PARAMETER temperature 0
+PARAMETER num_predict 64
+PARAMETER stop <|im_end|>
+PARAMETER stop <|endoftext|>

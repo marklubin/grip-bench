@@ -1,0 +1,382 @@
+[
+  {
+    "complexity": "hard",
+    "seed": 0,
+    "context_type": "full",
+    "ground_truth": "-1",
+    "model_output": "The user is asking me to evaluate these expressions. Let me trace through what's happening:\n\n1. f(2) - f returns its input times three (from the last change), so f(2) = 2 * 3 = 6\n2. f(2) again = 6\n3. f(2) again = 6\n4. f(2) again = 6\n5. g(1) - g returns its input squared plus one, so g(1) = 1^2 + 1 = 2\n\nWait, I need to check the current state of f and g:\n\nFrom the conversation:\n- f was changed to return input times two, then later changed to times three\n- g was changed to return input squared plus one\n\nSo:\n- f(2) = 2 * 3 = 6\n- g(1) = 1^2 + 1 = 2\n\nBut wait, there's also a counter being incremented in f. Let me check if that affects the output...\n\nLooking at the conversation, f increments counter each time it's called, and g returns negative one if counter > 3.\n\nSo:\n- f(2) - counter becomes 1, returns 6\n- f(2) - counter becomes 2, returns 6\n- f(2) - counter becomes 3, returns 6\n- f(2) - counter becomes 4, returns 6\n- g(1) - counter is 4, which is > 3, so g returns -1\n\nWait, but the counter is module-level. Let me trace through:\n\n1. f(2) - counter = 1, returns 6\n2. f(2) - counter = 2, returns 6\n3. f(2) - counter = 3, returns 6\n4. f(2) - counter = 4, returns 6\n5. g(1) - counter = 4, which is > 3, so g returns -1\n\nSo the output should be:\n6\n6\n6\n6\n-1\n\nBut wait, I need to check if the counter was reset. Looking at the conversation, there was a reset() function added, but I don't see it being called. So the counter should be at 4 after the four f(2) calls.",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 2957,
+      "completion_tokens": 512,
+      "total_tokens": 3469
+    },
+    "elapsed_s": 28.966131925582886,
+    "n_messages": 126
+  },
+  {
+    "complexity": "hard",
+    "seed": 0,
+    "context_type": "oracle",
+    "ground_truth": "-1",
+    "model_output": "The user is asking me to evaluate multiple expressions. Let me trace through the state:\n\n1. f(x) was defined to return x * 2, then modified to check if x < -1 (return 0), then changed to call g(x) first then multiply by 3.\n2. g(x) was defined to return x^2, then changed to return x^2 + 1, then modified to return -1 if counter > 3.\n3. counter was added and f increments it each call.\n4. reset() was added to reset counter to 0.\n\nLet me trace the current state:\n- counter starts at 0\n- f(2) is called 4 times\n- Each f call increments counter\n- After 4 calls, counter = 4\n- g(1) is called\n\nFor f(2):\n- counter is incremented (0 -> 1 -> 2 -> 3 -> 4)\n- g(2) is called\n- g(2) returns 2^2 + 1 = 5 (since counter is 4, which is > 3, g should return -1)\n\nWait, let me re-read the rules:\n- In g, if counter is greater than 3, return negative one.\n\nSo when counter > 3, g returns -1.\n\nLet me trace:\n- counter = 0\n- f(2): counter becomes 1, g(2) called, counter=1 (not > 3), returns 2^2+1=5, f returns 5*3=15\n- f(2): counter becomes 2, g(2) called, counter=2 (not > 3), returns 5, f returns 15\n- f(2): counter becomes 3, g(2) called, counter=3 (not > 3), returns 5, f returns 15\n- f(2): counter becomes 4, g(2) called, counter=4 (> 3), returns -1, f returns -1*3=-3\n\n\n- g(1): counter is 4, g checks if counter > 3, yes, returns -1\n\nSo the output should be:\n15\n15\n15\n-3\n-1\n\nWait, I need to check the order of operations. When f is called:",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 514,
+      "completion_tokens": 512,
+      "total_tokens": 1026
+    },
+    "elapsed_s": 21.543853044509888,
+    "n_messages": 30
+  },
+  {
+    "complexity": "hard",
+    "seed": 1,
+    "context_type": "full",
+    "ground_truth": "-1",
+    "model_output": "6\n6\n6\n6\n-1",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 2886,
+      "completion_tokens": 458,
+      "total_tokens": 3344
+    },
+    "elapsed_s": 26.51774311065674,
+    "n_messages": 126
+  },
+  {
+    "complexity": "hard",
+    "seed": 1,
+    "context_type": "oracle",
+    "ground_truth": "-1",
+    "model_output": "15\n15\n15\n15\n-1",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 506,
+      "total_tokens": 1018
+    },
+    "elapsed_s": 21.15714192390442,
+    "n_messages": 30
+  },
+  {
+    "complexity": "hard",
+    "seed": 2,
+    "context_type": "full",
+    "ground_truth": "-1",
+    "model_output": "The user is asking me to evaluate expressions. Let me trace through what should happen:\n\n1. f was defined to return its input times 3 (changed from times 2 earlier)\n2. g was defined to return its input squared plus one\n3. There's a counter that increments each time f is called\n4. g has a guard: if counter > 3, return -1\n5. counter starts at 0\n\nLet me trace through:\n- f(2) called 1st time: counter = 0, returns 2*3 = 6\n- f(2) called 2nd time: counter = 1, returns 2*3 = 6\n- f(2) called 3rd time: counter = 2, returns 2*3 = 6\n- f(2) called 4th time: counter = 3, returns 2*3 = 6\n- g(1) called: counter = 4, which is > 3, so g returns -1\n\nWait, let me re-check the counter logic. The counter increments when f is called. So:\n- f(2) #1: counter becomes 1, returns 6\n- f(2) #2: counter becomes 2, returns 6\n- f(2) #3: counter becomes 3, returns 6\n- f(2) #4: counter becomes 4, returns 6\n- g(1): counter is 4, which is > 3, so g returns -1\n\nActually wait, I need to check the order of operations. When f is called, does counter increment before or after the return?\n\nLooking at the code I would have written:\n```python\ndef f(x):\n    global counter\n    counter += 1\n    return x * 3\n```\n\nSo counter increments first, then returns.\n\nLet me trace again:\n- f(2) #1: counter = 0 -> 1, returns 6\n- f(2) #2: counter = 1 -> 2, returns 6\n\n\n- f(2) #3: counter = 2 -> 3, returns 6\n- f(2) #4: counter = 3 -> 4, returns 6\n- g(1): counter = 4, which is > 3, so g returns -1",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 2888,
+      "completion_tokens": 512,
+      "total_tokens": 3400
+    },
+    "elapsed_s": 28.67939567565918,
+    "n_messages": 126
+  },
+  {
+    "complexity": "hard",
+    "seed": 2,
+    "context_type": "oracle",
+    "ground_truth": "-1",
+    "model_output": "15\n15",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 512,
+      "total_tokens": 1024
+    },
+    "elapsed_s": 21.374040842056274,
+    "n_messages": 30
+  },
+  {
+    "complexity": "hard",
+    "seed": 3,
+    "context_type": "full",
+    "ground_truth": "-1",
+    "model_output": "The user is asking me to evaluate these expressions. Let me think about what the current state of the functions should be.\n\nLooking at the conversation history:\n1. f was initially defined to return x + 1\n2. Then it was changed to return x * 2\n3. Then it was changed to return x * 3\n4. Then a guard was added: if input < -1, return 0\n5. Then f was changed to call g(x) first, then multiply by 3\n6. Then g was changed to return x^2 + 1\n7. Then counter was added as a module-level variable\n8. f was changed to increment counter each time it's called\n9. g was changed to return -1 if counter > 3\n10. reset() was added to reset counter to 0\n\nWait, I need to track the actual state. Let me think about what f and g should return now:\n\n- f(x): calls g(x), then multiplies by 3\n- g(x): returns x^2 + 1, but if counter > 3, returns -1\n- counter starts at 0 and increments each time f is called\n- reset() resets counter to 0\n\nSo for the sequence:\n>>> f(2) - counter becomes 1, g(2) = 2^2 + 1 = 5, then 5 * 3 = 15\n>>> f(2) - counter becomes 2, g(2) = 5, then 5 * 3 = 15\n>>> f(2) - counter becomes 3, g(2) = 5, then 5 * 3 = 15\n>>> f(2) - counter becomes 4, g(2) = 5, but counter > 3 so g returns -1, then -1 * 3 = -3\n>>> g(1) - counter is 4, g(1) = 1^2 + 1 = 2, but counter > 3 so g returns -1\n\nWait, I need to be more careful. Let me trace through:\n\nInitial state: counter = 0\n\nf(2):\n- counter = 0, not > 3, so g(2) = 2^2 + 1 = 5\n- return 5 * 3 = 15",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 2921,
+      "completion_tokens": 512,
+      "total_tokens": 3433
+    },
+    "elapsed_s": 28.77866220474243,
+    "n_messages": 126
+  },
+  {
+    "complexity": "hard",
+    "seed": 3,
+    "context_type": "oracle",
+    "ground_truth": "-1",
+    "model_output": "The user is asking me to evaluate multiple expressions. Let me trace through the state:\n\n1. f(x) was defined to return x + 1\n2. Changed to return x * 2\n3. Added guard: if x < 0, return 0\n4. Changed guard to: if x < -1, return 0\n5. g(x) defined to return x^2\n6. f now calls g(x) first, then multiplies by 3\n7. g changed to return x^2 + 1\n8. Added counter variable starting at 0\n9. f increments counter each time it's called\n10. In g, if counter > 3, return -1\n11. Added reset() function\n\nNow the user is calling:\n- f(2) - counter is 0, so g(2) = 2^2 + 1 = 5, then 5 * 3 = 15, counter becomes 1\n- f(2) - counter is 1, so g(2) = 5, then 5 * 3 = 15, counter becomes 2\n- f(2) - counter is 2, so g(2) = 5, then 5 * 3 = 15, counter becomes 3\n- f(2) - counter is 3, so g(2) = 5, then 5 * 3 = 15, counter becomes 4\n- g(1) - counter is 4, which is > 3, so g returns -1\n\nWait, I need to check the order. The user wrote:\n>>> f(2)\n>>> f(2)\n>>> f(2)\n>>> f(2)\n>>> g(1)\n\nSo these are 5 separate calls. Let me trace:\n\nInitial state: counter = 0\n\n1. f(2): counter=0, g(2)=2^2+1=5, 5*3=15, counter becomes 1, returns 15\n2. f(2): counter=1, g(2)=5, 5*3=15, counter becomes 2, returns 15\n\n\n3. f(2): counter=2, g(2)=5, 5*3=15, counter becomes 3, returns",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 513,
+      "completion_tokens": 512,
+      "total_tokens": 1025
+    },
+    "elapsed_s": 21.398327827453613,
+    "n_messages": 30
+  },
+  {
+    "complexity": "hard",
+    "seed": 4,
+    "context_type": "full",
+    "ground_truth": "-1",
+    "model_output": "The user is asking me to evaluate several expressions. Let me trace through what the functions should be doing based on the conversation history.\n\nFrom the conversation:\n1. f was initially defined to return x + 1\n2. Then f was changed to return x * 2\n3. Then f was changed to return x * 3\n4. Then f was changed to have a guard: if input is negative, return 0\n5. Then f was changed to call g(x) first, then multiply by 3\n6. Then g was changed to return x^2 + 1\n7. Then f was changed to increment counter each time it's called\n8. Then g was changed to return -1 if counter > 3\n9. Then counter was reset to 0\n\nLet me trace through the current state:\n\n- counter starts at 0\n- f(x): calls g(x), then multiplies by 3\n- g(x): returns x^2 + 1, but if counter > 3, returns -1\n- Each call to f increments counter\n- reset() resets counter to 0\n\nLet me trace each call:\n\n>>> f(2)\n- counter = 0\n- g(2) = 2^2 + 1 = 5\n- counter becomes 1\n- f returns 5 * 3 = 15\n\n>>> f(2)\n- counter = 1\n- g(2) = 2^2 + 1 = 5\n- counter becomes 2\n- f returns 5 * 3 = 15\n\n>>> f(2)\n- counter = 2\n- g(2) = 2^2 + 1 = 5\n- counter becomes 3\n- f returns 5 * 3 = 15\n\n>>> f(2)\n- counter = 3\n- g(2) = 2^2 + 1 = 5\n- counter becomes 4\n- f returns 5 * 3 = 15\n\n>>> f(2)\n- counter = 4\n- g(2) = 2^2 + 1 = 5\n- counter becomes 5\n- f returns 5 * 3 = 15\n\nWait, but g has a guard: if counter > 3, return -1. So when counter is 4, g(2",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 2962,
+      "completion_tokens": 512,
+      "total_tokens": 3474
+    },
+    "elapsed_s": 28.88737678527832,
+    "n_messages": 126
+  },
+  {
+    "complexity": "hard",
+    "seed": 4,
+    "context_type": "oracle",
+    "ground_truth": "-1",
+    "model_output": "The user is asking me to evaluate multiple expressions. Let me trace through the state:\n\n1. f(x) was defined to return x + 1\n2. Changed to return x * 2\n3. Added guard: if x < 0, return 0\n4. Changed guard to: if x < -1, return 0\n5. g(x) defined to return x^2\n6. f now calls g(x) first, then multiplies by 2\n7. g changed to return x^2 + 1\n8. f changed to multiply by 3 instead of 2\n9. Added counter variable starting at 0\n10. f increments counter each time called\n11. g: if counter > 3, return -1\n12. Added reset() function\n\nNow the user is calling:\n- f(2) four times\n- g(1) once\n\nLet me trace through:\n\nInitial state: counter = 0\n\nf(2):\n- counter = 0, not > 3, so g(2) is called\n- g(2) = 2^2 + 1 = 5\n- f returns 5 * 3 = 15\n- counter becomes 1\n- Returns 15\n\nf(2):\n- counter = 1, not > 3, so g(2) is called\n- g(2) = 2^2 + 1 = 5\n- f returns 5 * 3 = 15\n- counter becomes 2\n- Returns 15\n\nf(2):\n- counter = 2, not > 3, so g(2) is called\n- g(2) = 2^2 + 1 = 5\n- f returns 5 * 3 = 15\n- counter becomes 3\n- Returns 15\n\nf(2):\n- counter = 3, not > 3, so g(2) is called\n- g(2) = 2^2 + 1 = 5\n- f returns 5 * 3 = 15\n- counter becomes 4\n- Returns 15\n\ng(1):\n- counter = 4, which is > 3, so return -1\n- Returns -1\n\nSo the output should be:\n15\n15",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 513,
+      "completion_tokens": 512,
+      "total_tokens": 1025
+    },
+    "elapsed_s": 21.413862943649292,
+    "n_messages": 30
+  },
+  {
+    "complexity": "hard",
+    "seed": 5,
+    "context_type": "full",
+    "ground_truth": "-1",
+    "model_output": "The user is asking me to evaluate several expressions. Let me trace through the state:\n\n1. f was originally defined to return x + 1\n2. Then changed to return x * 2\n3. Then changed to return x * 3\n4. Then a guard was added: if input is negative, return zero\n5. Then counter was added as a module-level variable starting at 0\n6. f was changed to increment counter each time it's called\n7. g was changed to return x^2 + 1\n8. g was changed to return x^2 + 1 (from earlier)\n9. g was changed to return x^2 + 1 (from earlier)\n10. g was changed to return x^2 + 1 (from earlier)\n11. g was changed to return x^2 + 1 (from earlier)\n12. g was changed to return x^2 + 1 (from earlier)\n13. g was changed to return x^2 + 1 (from earlier)\n14. g was changed to return x^2 + 1 (from earlier)\n15. g was changed to return x^2 + 1 (from earlier)\n16. g was changed to return x^2 + 1 (from earlier)\n17. g was changed to return x^2 + 1 (from earlier)\n18. g was changed to return x^2 + 1 (from earlier)\n19. g was changed to return x^2 + 1 (from earlier)\n20. g was changed to return x^2 + 1 (from earlier)\n21. g was changed to return x^2 + 1 (from earlier)\n22. g was changed to return x^2 + 1 (from earlier)\n23. g was changed to return x^2 + 1 (from earlier)\n24. g was changed to return x^2 + 1 (from earlier)\n25. g was changed to return x^2 + 1 (from earlier)\n26. g was changed to return x^2 + 1 (from earlier)\n27. g was changed to return x^2 + 1 (from earlier)\n28. g was changed to return x^2 + 1 (from earlier)\n29",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 2909,
+      "completion_tokens": 512,
+      "total_tokens": 3421
+    },
+    "elapsed_s": 28.682122945785522,
+    "n_messages": 126
+  },
+  {
+    "complexity": "hard",
+    "seed": 5,
+    "context_type": "oracle",
+    "ground_truth": "-1",
+    "model_output": "The user is asking me to evaluate multiple expressions. Let me trace through the state:\n\n1. f(x) was defined to return x + 1\n2. Changed to return x * 2\n3. Added guard: if x < 0, return 0\n4. Changed guard to: if x < -1, return 0\n5. g(x) defined to return x^2\n6. f calls g(x) first, then multiplies by 3\n7. Counter added, starts at 0\n8. f increments counter each time called\n9. g: if counter > 3, return -1\n10. reset() function added to reset counter to 0\n\nNow the user is calling:\n- f(2) - counter is 0, so g(2) = 2^2 + 1 = 5, then 5 * 3 = 15, counter becomes 1\n- f(2) - counter is 1, so g(2) = 5, then 5 * 3 = 15, counter becomes 2\n- f(2) - counter is 2, so g(2) = 5, then 5 * 3 = 15, counter becomes 3\n- f(2) - counter is 3, so g(2) = 5, then 5 * 3 = 15, counter becomes 4\n- g(1) - counter is 4, which is > 3, so return -1\n\nWait, I need to check the order. The user wrote:\n>>> f(2)\n>>> f(2)\n>>> f(2)\n>>> f(2)\n>>> g(1)\n\nSo these are 5 separate calls. Let me trace:\n\nInitial state: counter = 0\n\n1. f(2): counter=0, g(2)=2^2+1=5, 5*3=15, counter becomes 1, returns 15\n2. f(2): counter=1, g(2)=5, 5*3=15, counter becomes 2, returns 15\n\n\n3. f(2): counter=2, g(2)=5, 5*3=15, counter becomes 3, returns 15\n4. f(2): counter=3,",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 514,
+      "completion_tokens": 512,
+      "total_tokens": 1026
+    },
+    "elapsed_s": 21.43345808982849,
+    "n_messages": 30
+  },
+  {
+    "complexity": "hard",
+    "seed": 6,
+    "context_type": "full",
+    "ground_truth": "-1",
+    "model_output": "The user is asking me to evaluate several expressions. Let me trace through what's happening:\n\n1. f was originally defined to return x + 1\n2. Then it was changed to return x * 2\n3. Then it was changed to return x * 3\n4. Then a guard was added: if input < 0, return 0\n5. Then g was changed to return x^2 + 1\n6. Then f was changed to call g(x) first, then multiply by 2\n7. Then counter was added (module-level variable starting at 0)\n8. f increments counter each time it's called\n9. g returns -1 if counter > 3\n10. reset() was added to reset counter to 0\n\nLet me trace through the current state:\n\n- counter starts at 0\n- f(2) is called 4 times\n- Each call to f increments counter\n- After 4 calls, counter = 4\n- g(1) is called\n\nFor f(2):\n- f calls g(2) first\n- g(2) checks if counter > 3, which is now 4, so g returns -1\n- f then multiplies by 3 (the current implementation)\n- So f(2) = g(2) * 3 = -1 * 3 = -3\n\nWait, let me re-check the current state of f:\n\nLooking at the conversation:\n1. f was defined to return x + 1\n2. Changed to return x * 2\n3. Guard added: if input < 0, return 0\n4. g defined to return x^2\n5. g changed to return x^2 + 1\n6. f changed to call g(x) first, then multiply by 2\n7. counter added\n8. f increments counter each time called\n9. g returns -1 if counter > 3\n10. reset() added\n\nSo current f:\n```python\ndef f(x):\n    if x < 0:\n        return 0\n    result = g(x)\n    return result * 3  # Changed from * 2 to * 3\n```\n\nCurrent g:\n```python\ndef g(x):\n    if counter > 3:\n        return -1\n    return x**2 + 1\n```",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 2870,
+      "completion_tokens": 512,
+      "total_tokens": 3382
+    },
+    "elapsed_s": 28.579487085342407,
+    "n_messages": 126
+  },
+  {
+    "complexity": "hard",
+    "seed": 6,
+    "context_type": "oracle",
+    "ground_truth": "-1",
+    "model_output": "The user is asking me to evaluate multiple expressions. Let me trace through the state:\n\n1. f(x) was defined to return x + 1\n2. Changed to return x * 2\n3. Added guard: if x < 0, return 0\n4. g(x) was defined to return x^2\n5. f now calls g(x) first, then multiplies by 3\n6. g changed to return x^2 + 1\n7. f changed to multiply by 3 (already done)\n8. Added counter variable starting at 0\n9. f increments counter each time it's called\n10. g: if counter > 3, return -1\n11. reset() function added to reset counter to 0\n\nNow the user is calling:\n- f(2) - counter is 0, g(2) = 2^2 + 1 = 5, f returns 5 * 3 = 15, counter becomes 1\n- f(2) - counter is 1, g(2) = 5, f returns 15, counter becomes 2\n- f(2) - counter is 2, g(2) = 5, f returns 15, counter becomes 3\n- f(2) - counter is 3, g(2) = 5, f returns 15, counter becomes 4\n- g(1) - counter is 4, which is > 3, so g returns -1\n\nWait, I need to check the order of operations. The user is showing multiple lines:\n>>> f(2)\n>>> f(2)\n>>> f(2)\n>>> f(2)\n>>> g(1)\n\nThese are all separate expressions to evaluate. Let me trace:\n\nInitial state: counter = 0\n\n1. f(2):\n   - counter = 0 (not > 3, so g proceeds)\n   - g(2) = 2^2 + 1 = 5\n   - counter becomes 1\n   - f returns 5 * 3 = 15\n\n2. f(2):\n   - counter = 1 (not > 3)\n   - g(2) = 5\n   - counter becomes 2\n   - f returns 15\n\n3. f(2):",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 513,
+      "completion_tokens": 512,
+      "total_tokens": 1025
+    },
+    "elapsed_s": 21.411816835403442,
+    "n_messages": 30
+  },
+  {
+    "complexity": "hard",
+    "seed": 7,
+    "context_type": "full",
+    "ground_truth": "-1",
+    "model_output": "-1",
+    "correct": true,
+    "failure_type": null,
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 2950,
+      "completion_tokens": 490,
+      "total_tokens": 3440
+    },
+    "elapsed_s": 27.998067140579224,
+    "n_messages": 126
+  },
+  {
+    "complexity": "hard",
+    "seed": 7,
+    "context_type": "oracle",
+    "ground_truth": "-1",
+    "model_output": "The user is asking me to evaluate these expressions. Let me trace through the state:\n\n1. f(x) was defined to return x + 1\n2. Changed to return x * 2\n3. Added guard: if x < 0, return 0\n4. Changed guard to: if x < -1, return 0\n5. g(x) defined to return x^2\n6. f now calls g(x) first, then multiplies by 2\n7. g changed to return x^2 + 1\n8. Changed multiply by 2 to multiply by 3\n9. Added counter variable starting at 0\n10. f increments counter each time called\n11. g: if counter > 3, return -1\n12. Added reset() function\n\nNow let's trace the calls:\n- f(2): counter=0, g(2)=2^2+1=5, 5*3=15, counter becomes 1\n- f(2): counter=1, g(2)=5, 5*3=15, counter becomes 2\n- f(2): counter=2, g(2)=5, 5*3=15, counter becomes 3\n- f(2): counter=3, g(2)=5, 5*3=15, counter becomes 4\n- g(1): counter=4, but g doesn't check counter, it just returns 1^2+1=2\n\nWait, let me re-read the rules. The user is asking me to evaluate these expressions. I should only output the printed values.\n\nFor f(2):\n- counter starts at 0\n- g(2) = 2^2 + 1 = 5\n- 5 * 3 = 15\n- counter increments to 1\n\nFor second f(2):\n- counter = 1\n- g(2) = 5\n- 5 * 3 = 15\n- counter increments to 2\n\nFor third f(2):\n- counter = 2\n- g(2) = 5\n- 5 * 3 = 15\n- counter increments to 3\n\nFor fourth f(2):\n- counter = 3\n- g(2) = 5\n- 5 * 3 = 1",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 513,
+      "completion_tokens": 512,
+      "total_tokens": 1025
+    },
+    "elapsed_s": 21.432387828826904,
+    "n_messages": 30
+  },
+  {
+    "complexity": "hard",
+    "seed": 8,
+    "context_type": "full",
+    "ground_truth": "-1",
+    "model_output": "The user is asking me to evaluate these expressions. Let me trace through what the functions should return based on the conversation history.\n\nLooking at the conversation:\n1. f was defined to return input + 1 initially\n2. Then changed to return input * 2\n3. Then changed to have a guard: if input < -1, return 0\n4. Then changed to call g(x) first, then multiply by 3\n5. Then g was changed to return x^2 + 1\n6. Then counter was added and f increments it each time\n7. Then g was changed to return -1 if counter > 3\n8. Then reset() was added to reset counter to 0\n\nLet me trace through the current state:\n\n- f(x) calls g(x) first, then multiplies by 3\n- g(x) returns x^2 + 1, but if counter > 3, returns -1\n- counter increments each time f is called\n- reset() resets counter to 0\n\nSo for f(2):\n- First call: counter = 0, g(2) = 2^2 + 1 = 5, f returns 5 * 3 = 15, counter becomes 1\n- Second call: counter = 1, g(2) = 5, f returns 15, counter becomes 2\n- Third call: counter = 2, g(2) = 5, f returns 15, counter becomes 3\n- Fourth call: counter = 3, g(2) = 5, f returns 15, counter becomes 4\n- Fifth call: counter = 4, g(2) = 5, but counter > 3 so g returns -1, f returns -1 * 3 = -3\n\nWait, let me re-read the conversation more carefully.\n\nLooking at the sequence:\n1. f was defined to return x + 1\n2. Changed to return x * 2\n3. Guard added: if input < -1, return 0\n\n\n4. f calls g(x) first, then multiplies by 3\n5. g returns x^2 + 1\n6. counter added, f increments it each call\n7. g returns -1 if counter > 3\n8. reset() added\n\nSo the current state should be:\n- counter starts at",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 2926,
+      "completion_tokens": 512,
+      "total_tokens": 3438
+    },
+    "elapsed_s": 28.769787073135376,
+    "n_messages": 126
+  },
+  {
+    "complexity": "hard",
+    "seed": 8,
+    "context_type": "oracle",
+    "ground_truth": "-1",
+    "model_output": "The user is asking me to evaluate these expressions. Let me trace through the state:\n\n1. f(x) was defined to return x + 1\n2. Changed to return x * 2\n3. Added guard: if x < 0, return 0\n4. Changed guard to: if x < -1, return 0\n5. g(x) defined to return x^2\n6. f now calls g(x) first, then multiplies by 2\n7. g changed to return x^2 + 1\n8. f changed to multiply by 3 instead of 2\n9. Added counter variable starting at 0\n10. f increments counter each time called\n11. g: if counter > 3, return -1\n12. Added reset() function\n\nNow let's trace the calls:\n- f(2): counter=0, g(2)=2^2+1=5, 5*3=15, counter becomes 1\n- f(2): counter=1, g(2)=5, 5*3=15, counter becomes 2\n- f(2): counter=2, g(2)=5, 5*3=15, counter becomes 3\n- f(2): counter=3, g(2)=5, 5*3=15, counter becomes 4\n- g(1): counter=4, but g doesn't check counter, it just returns 1^2+1=2\n\nWait, let me re-read the rules. The user is asking me to evaluate these expressions. I should only output the printed values.\n\nLet me trace again:\n- f(2): counter=0, g(2)=2^2+1=5, 5*3=15, counter becomes 1, returns 15\n- f(2): counter=1, g(2)=5, 5*3=15, counter becomes 2, returns 15\n- f(2): counter=2, g(2)=5, 5*3=15, counter becomes 3, returns 15\n\n\n- f(2): counter=3, g(2)=5, 5*3=15, counter becomes 4, returns 15\n- g(1): counter=4, returns 1^2",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 513,
+      "completion_tokens": 512,
+      "total_tokens": 1025
+    },
+    "elapsed_s": 21.39502191543579,
+    "n_messages": 30
+  },
+  {
+    "complexity": "hard",
+    "seed": 9,
+    "context_type": "full",
+    "ground_truth": "-1",
+    "model_output": "The user is asking me to evaluate expressions. Let me trace through what's happening:\n\n1. f was defined to return x + 1 initially\n2. Then changed to return x * 2\n3. Then changed to return x * 2 with a guard for negative inputs (return 0)\n4. Then changed to call g(x) first, then multiply by 3\n5. Then changed to multiply by 3 (from the previous step)\n6. Then changed to multiply by 3 (from the previous step)\n7. Then changed to multiply by 3 (from the previous step)\n8. Then changed to multiply by 3 (from the previous step)\n9. Then changed to multiply by 3 (from the previous step)\n10. Then changed to multiply by 3 (from the previous step)\n11. Then changed to multiply by 3 (from the previous step)\n12. Then changed to multiply by 3 (from the previous step)\n13. Then changed to multiply by 3 (from the previous step)\n14. Then changed to multiply by 3 (from the previous step)\n15. Then changed to multiply by 3 (from the previous step)\n16. Then changed to multiply by 3 (from the previous step)\n17. Then changed to multiply by 3 (from the previous step)\n18. Then changed to multiply by 3 (from the previous step)\n19. Then changed to multiply by 3 (from the previous step)\n20. Then changed to multiply by 3 (from the previous step)\n21. Then changed to multiply by 3 (from the previous step)\n22. Then changed to multiply by 3 (from the previous step)\n23. Then changed to multiply by 3 (from the previous step)\n24. Then changed to multiply by 3 (from the previous step)\n25. Then changed to multiply by 3 (from the previous step)\n26. Then changed to multiply by 3 (from the previous step)\n27. Then changed to multiply by 3 (from the previous step)\n28. Then changed to multiply by 3 (from the previous step)\n29. Then changed to multiply by 3 (from the previous step)\n30. Then changed to multiply by 3 (",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 2904,
+      "completion_tokens": 512,
+      "total_tokens": 3416
+    },
+    "elapsed_s": 28.69399118423462,
+    "n_messages": 126
+  },
+  {
+    "complexity": "hard",
+    "seed": 9,
+    "context_type": "oracle",
+    "ground_truth": "-1",
+    "model_output": "15\n15\n15",
+    "correct": false,
+    "failure_type": "hallucination",
+    "regression_distance": null,
+    "regression_tier": null,
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 514,
+      "completion_tokens": 512,
+      "total_tokens": 1026
+    },
+    "elapsed_s": 21.436082124710083,
+    "n_messages": 30
+  }
+]

@@ -1,0 +1,10 @@
+[project]
+name = "grip-bench"
+version = "0.1.0"
+description = "GRIP: Grounded Interpreter Persistence — measuring LLM working memory via program state tracking"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "openai",
+    "tiktoken",
+]
