@@ -1,0 +1,128 @@
+[
+  {
+    "noise": "essay",
+    "target": 0,
+    "tokens": 100,
+    "correct": true,
+    "output": "true"
+  },
+  {
+    "noise": "essay",
+    "target": 500,
+    "tokens": 607,
+    "correct": true,
+    "output": "true"
+  },
+  {
+    "noise": "essay",
+    "target": 1000,
+    "tokens": 1107,
+    "correct": true,
+    "output": "true"
+  },
+  {
+    "noise": "essay",
+    "target": 2000,
+    "tokens": 2115,
+    "correct": true,
+    "output": "true"
+  },
+  {
+    "noise": "essay",
+    "target": 4000,
+    "tokens": 4111,
+    "correct": true,
+    "output": "true"
+  },
+  {
+    "noise": "essay",
+    "target": 8000,
+    "tokens": 8119,
+    "correct": true,
+    "output": "true"
+  },
+  {
+    "noise": "essay",
+    "target": 16000,
+    "tokens": 16110,
+    "correct": true,
+    "output": "true"
+  },
+  {
+    "noise": "essay",
+    "target": 32000,
+    "tokens": 32119,
+    "correct": true,
+    "output": "true"
+  },
+  {
+    "noise": "essay",
+    "target": 64000,
+    "tokens": 64111,
+    "correct": true,
+    "output": "true"
+  },
+  {
+    "noise": "dsl",
+    "target": 0,
+    "tokens": 99,
+    "correct": true,
+    "output": "true"
+  },
+  {
+    "noise": "dsl",
+    "target": 500,
+    "tokens": 603,
+    "correct": true,
+    "output": "true"
+  },
+  {
+    "noise": "dsl",
+    "target": 1000,
+    "tokens": 1104,
+    "correct": true,
+    "output": "true"
+  },
+  {
+    "noise": "dsl",
+    "target": 2000,
+    "tokens": 2103,
+    "correct": true,
+    "output": "true"
+  },
+  {
+    "noise": "dsl",
+    "target": 4000,
+    "tokens": 4106,
+    "correct": true,
+    "output": "true"
+  },
+  {
+    "noise": "dsl",
+    "target": 8000,
+    "tokens": 8103,
+    "correct": true,
+    "output": "true"
+  },
+  {
+    "noise": "dsl",
+    "target": 16000,
+    "tokens": 16100,
+    "correct": true,
+    "output": "true"
+  },
+  {
+    "noise": "dsl",
+    "target": 32000,
+    "tokens": 32103,
+    "correct": true,
+    "output": "true"
+  },
+  {
+    "noise": "dsl",
+    "target": 64000,
+    "tokens": 64100,
+    "correct": true,
+    "output": "true"
+  }
+]

@@ -1,5 +1,5 @@
 """
-Cache-optimized context utilization sweep for GRIP benchmark.
+Cache-optimized context sweep for GRIP benchmark.
 
 Runs instances in ascending token order per seed to maximize
 Ollama's KV prefix cache reuse.
@@ -22,16 +22,17 @@ def run_context_sweep(
     *,
     base_url: str,
     model: str,
-    complexity: str = "moderate",
-    token_targets: list[int] = [500, 1000, 2000, 4000, 8000, 16000],
+    signal_family: str = "S3",
+    noise_family: str = "N1",
+    token_targets: list[int] = [500, 2000, 8000, 16000],
     n_instances: int = 20,
-    max_tokens: int = 64,
+    max_tokens: int = 1024,
     output_dir: str = "grip/results",
 ) -> dict:
     """
     Cache-optimized sweep across context sizes.
 
-    For each seed, generates a family of instances sharing a prefix,
+    For each seed, generates a family of instances sharing a signal,
     then runs them in ascending order for cache reuse.
     """
     results = []
@@ -40,15 +41,15 @@ def run_context_sweep(
     done = 0
 
     for seed in range(n_instances):
-        # Generate the whole family at once
         family = generate_instance_family(
-            complexity, seed=seed, token_targets=token_targets
+            signal_family, noise_family, seed=seed,
+            token_targets=token_targets,
         )
 
         # Run in order: oracle first, then ascending token targets
         for i, inst in enumerate(family):
             is_oracle = (i == 0)
-            target = 0 if is_oracle else token_targets[i - 1]
+            target = None if is_oracle else token_targets[i - 1]
             actual_tokens = count_message_tokens(inst.messages)
             label = "oracle" if is_oracle else f"{target}tok"
 
@@ -64,26 +65,26 @@ def run_context_sweep(
             )
             elapsed = time.time() - t0
 
-            sr = score(r.output, inst.ground_truth, inst.version_history)
+            sr = score(r.output, inst.ground_truth, inst.engine_history)
             status = "OK" if sr.correct else f"FAIL({sr.failure_type})"
 
-            # Cache efficiency: prompt_eval_count vs total prompt tokens
             prefill = r.prompt_eval_count or 0
             cache_info = f"prefill={prefill}" if prefill else ""
-
             print(f"{status} [{elapsed:.1f}s] {cache_info}")
 
             results.append({
-                "complexity": complexity,
+                "signal_family": signal_family,
+                "noise_family": None if is_oracle else noise_family,
                 "seed": seed,
                 "context_type": "oracle" if is_oracle else "full",
                 "target_tokens": target,
                 "actual_tokens": actual_tokens,
                 "ground_truth": inst.ground_truth,
+                "ground_truth_str": inst.ground_truth_str,
                 "model_output": r.output,
                 "correct": sr.correct,
                 "failure_type": sr.failure_type,
-                "regression_distance": sr.regression_distance,
+                "signal_params": inst.signal_params,
                 "model": r.model,
                 "elapsed_s": elapsed,
                 "prompt_eval_count": prefill,
@@ -94,7 +95,7 @@ def run_context_sweep(
     out_path = Path(output_dir)
     out_path.mkdir(parents=True, exist_ok=True)
     timestamp = time.strftime("%Y%m%d_%H%M%S")
-    filename = out_path / f"context_sweep_{model.replace('/', '_').replace(':','_')}_{timestamp}.json"
+    filename = out_path / f"context_sweep_{signal_family}x{noise_family}_{model.replace('/', '_').replace(':','_')}_{timestamp}.json"
     with open(filename, "w") as f:
         json.dump(results, f, indent=2)
     print(f"\nResults saved to {filename}")
@@ -135,7 +136,6 @@ def _print_summary(results: list[dict]) -> None:
         delta_str = f"{delta:+.0%}" if delta != 0 else "same"
         print(f"{target:>8} {acc:>9.0%} {n:>4}  {avg_time:>9.1f}s  {delta_str}")
 
-    # Failure breakdown
     failures = defaultdict(int)
     for r in results:
         if not r["correct"] and r["context_type"] == "full":

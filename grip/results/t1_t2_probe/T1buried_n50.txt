@@ -1,0 +1,59 @@
+Task: T1-buried
+Writes: 50
+Final write position: 30/50
+Tokens: 260
+Truth: true
+Model: true
+Correct: True
+
+   0  SET status = psi
+   1  SET status = delta
+   2  SET status = alpha
+   3  SET status = green
+   4  SET status = iota
+   5  SET status = theta
+   6  SET status = theta
+   7  SET status = epsilon
+   8  SET status = green
+   9  SET status = delta
+  10  SET status = red
+  11  SET status = green
+  12  SET status = south
+  13  SET status = upsilon
+  14  SET status = gamma
+  15  SET status = phi
+  16  SET status = omicron
+  17  SET status = beta
+  18  SET status = alpha
+  19  SET status = gamma
+  20  SET status = eta
+  21  SET status = theta
+  22  SET status = tau
+  23  SET status = chi
+  24  SET status = alpha
+  25  SET status = upsilon
+  26  SET status = eta
+  27  SET status = blue
+  28  SET status = psi
+  29  SET status = blue
+  30  SET status = omega  <<<< FINAL WRITE
+  31  SET grade = theta
+  32  SET rank = phi
+  33  SET stage = cyan
+  34  SET priority = yellow
+  35  SET phase = blue
+  36  SET grade = mu
+  37  SET stage = epsilon
+  38  SET level = west
+  39  SET tier = delta
+  40  SET mode = xi
+  41  SET mode = nu
+  42  SET tier = chi
+  43  SET stage = cyan
+  44  SET priority = green
+  45  SET rank = upsilon
+  46  SET mode = east
+  47  SET grade = gamma
+  48  SET stage = magenta
+  49  SET tier = phi
+  50  ASK status = omega  <<<< ASK

@@ -1,0 +1,58 @@
+[
+  {
+    "stmts": 5000,
+    "tokens": 25002,
+    "accuracy": 0.6,
+    "correct": 6,
+    "n": 10
+  },
+  {
+    "stmts": 7000,
+    "tokens": 35002,
+    "accuracy": 0.6,
+    "correct": 6,
+    "n": 10
+  },
+  {
+    "stmts": 8000,
+    "tokens": 40002,
+    "accuracy": 0.6,
+    "correct": 6,
+    "n": 10
+  },
+  {
+    "stmts": 8500,
+    "tokens": 42502,
+    "accuracy": 0.4,
+    "correct": 4,
+    "n": 10
+  },
+  {
+    "stmts": 9000,
+    "tokens": 45002,
+    "accuracy": 0.7,
+    "correct": 7,
+    "n": 10
+  },
+  {
+    "stmts": 9500,
+    "tokens": 47502,
+    "accuracy": 0.5,
+    "correct": 5,
+    "n": 10
+  },
+  {
+    "stmts": 10000,
+    "tokens": 50002,
+    "accuracy": 0.7,
+    "correct": 7,
+    "n": 10
+  },
+  {
+    "stmts": 12000,
+    "tokens": 60002,
+    "accuracy": 0.5,
+    "correct": 5,
+    "n": 10
+  }
+]

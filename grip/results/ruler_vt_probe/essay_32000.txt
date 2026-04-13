@@ -1,0 +1,15 @@
+Noise: essay, Target: 32000, Actual: 32119
+Truth: true, Model: true, Correct: True
+
+    0  The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass 
+    1  SET var_a_0 = 93810  <<<< SIGNAL
+    2  is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. T
+    3  RULE IF var_a_0 = 93810 THEN var_a_1 = 93810  <<<< SIGNAL
+    4  Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go
+    5  RULE IF var_a_1 = 93810 THEN var_a_2 = 93810  <<<< SIGNAL
+    6  again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The
+    7  RULE IF var_a_2 = 93810 THEN var_a_3 = 93810  <<<< SIGNAL
+    8  sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blu
+    9  RULE IF var_a_3 = 93810 THEN var_a_4 = 93810  <<<< SIGNAL
+   10  yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. He
+   11  ASK var_a_4 = 93810  <<<< ASK

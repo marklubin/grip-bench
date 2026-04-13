@@ -1,0 +1,1026 @@
+Noise: dsl, Target: 8000, Actual: 8103
+Truth: true, Model: true, Correct: True
+
+    0  SET dough = ready
+    1  SET humidity = high
+    2  RULE IF windspeed = high THEN warning = issued
+    3  SET cloudcover = overcast
+    4  RULE IF seismicity = elevated THEN alert = red
+    5  RULE IF oven = hot AND dough = ready THEN bread = baking
+    6  SET oven = hot
+    7  UNSET realm
+    8  SET barometer = falling
+    9  RULE IF pressure = rising THEN advisory = issued
+   10  SET humidity = high
+   11  UNSET realm
+   12  SET seismicity = elevated
+   13  RULE IF seismicity = elevated THEN alert = red
+   14  SET humidity = high
+   15  RULE IF complaint = filed THEN discovery = open
+   16  RULE IF petition = served THEN hearing = scheduled
+   17  RULE IF seismicity = elevated THEN alert = red
+   18  RULE IF barometer = falling THEN shelter = ordered
+   19  RULE IF windspeed = high THEN warning = issued
+   20  SET pressure = rising
+   21  RULE IF lint = passing THEN staging = approved
+   22  SET barometer = falling
+   23  SET marinade = rested
+   24  RULE IF windspeed = high THEN warning = issued
+   25  SET lint = passing
+   26  SET seismicity = elevated
+   27  SET marinade = rested
+   28  SET oven = hot
+   29  UNSET realm
+   30  RULE IF typecheck = green THEN canary = healthy
+   31  SET oven = hot
+   32  RULE IF smoker = heated THEN roast = cooking
+   33  RULE IF smoker = heated THEN roast = cooking
+   34  SET windspeed = high
+   35  RULE IF pressure = rising THEN advisory = issued
+   36  SET duchy = stable
+   37  SET dough = ready
+   38  RULE IF typecheck = green THEN canary = healthy
+   39  UNSET realm
+   40  SET garrison = mobilized
+   41  SET typecheck = green
+   42  RULE IF complaint = filed THEN discovery = open
+   43  RULE IF realm = prosperous THEN treasury = full
+   44  RULE IF pressure = rising THEN advisory = issued
+   45  RULE IF seismicity = elevated THEN alert = red
+   46  SET garrison = mobilized
+   47  UNSET realm
+   48  RULE IF seismicity = elevated THEN alert = red
+   49  SET oven = hot
+   50  RULE IF typecheck = green THEN canary = healthy
+   51  RULE IF windspeed = high THEN warning = issued
+   52  SET duchy = stable
+   53  SET typecheck = green
+   54  RULE IF lint = passing THEN staging = approved
+   55  SET typecheck = green
+   56  RULE IF smoker = heated THEN roast = cooking
+   57  SET seismicity = elevated
+   58  RULE IF windspeed = high THEN warning = issued
+   59  RULE IF realm = prosperous THEN treasury = full
+   60  RULE IF lint = passing THEN staging = approved
+   61  SET cloudcover = overcast
+   62  RULE IF lint = passing THEN staging = approved
+   63  SET duchy = stable
+   64  RULE IF typecheck = green THEN canary = healthy
+   65  RULE IF windspeed = high THEN warning = issued
+   66  RULE IF seismicity = elevated THEN alert = red
+   67  SET smoker = heated
+   68  SET realm = prosperous
+   69  RULE IF seismicity = elevated THEN alert = red
+   70  RULE IF pressure = rising THEN advisory = issued
+   71  SET smoker = heated
+   72  SET petition = served
+   73  RULE IF windspeed = high THEN warning = issued
+   74  RULE IF realm = prosperous THEN treasury = full
+   75  SET seismicity = elevated
+   76  SET smoker = heated
+   77  SET seismicity = elevated
+   78  RULE IF duchy = stable THEN treaty = signed
+   79  SET petition = served
+   80  SET duchy = stable
+   81  SET lint = passing
+   82  SET windspeed = high
+   83  RULE IF oven = hot AND dough = ready THEN bread = baking
+   84  SET cloudcover = overcast
+   85  SET windspeed = high
+   86  SET barometer = falling
+   87  SET petition = served
+   88  SET typecheck = green
+   89  RULE IF seismicity = elevated THEN alert = red
+   90  RULE IF oven = hot AND dough = ready THEN bread = baking
+   91  RULE IF duchy = stable THEN treaty = signed
+   92  UNSET realm
+   93  SET realm = prosperous
+   94  SET dough = ready
+   95  SET lint = passing
+   96  RULE IF lint = passing THEN staging = approved
+   97  SET barometer = falling
+   98  RULE IF realm = prosperous THEN treasury = full
+   99  RULE IF typecheck = green THEN canary = healthy
+  100  RULE IF typecheck = green THEN canary = healthy
+  101  SET duchy = stable
+  102  SET windspeed = high
+  103  SET pressure = rising
+  104  SET dough = ready
+  105  RULE IF windspeed = high THEN warning = issued
+  106  SET marinade = rested
+  107  SET dough = ready
+  108  SET garrison = mobilized
+  109  SET barometer = falling
+  110  RULE IF lint = passing THEN staging = approved
+  111  SET duchy = stable
+  112  SET pressure = rising
+  113  SET windspeed = high
+  114  SET complaint = filed
+  115  SET oven = hot
+  116  RULE IF garrison = mobilized THEN alliance = formed
+  117  RULE IF complaint = filed THEN discovery = open
+  118  SET lint = passing
+  119  SET typecheck = green
+  120  RULE IF lint = passing THEN staging = approved
+  121  SET pressure = rising
+  122  SET smoker = heated
+  123  RULE IF duchy = stable THEN treaty = signed
+  124  SET humidity = high
+  125  SET dough = ready
+  126  SET typecheck = green
+  127  RULE IF garrison = mobilized THEN alliance = formed
+  128  SET cloudcover = overcast
+  129  SET realm = prosperous
+  130  SET cloudcover = overcast
+  131  UNSET realm
+  132  UNSET realm
+  133  RULE IF duchy = stable THEN treaty = signed
+  134  RULE IF realm = prosperous THEN treasury = full
+  135  RULE IF oven = hot AND dough = ready THEN bread = baking
+  136  RULE IF oven = hot AND dough = ready THEN bread = baking
+  137  SET armory = stocked
+  138  RULE IF lint = passing THEN staging = approved
+  139  SET windspeed = high
+  140  SET barometer = falling
+  141  SET seismicity = elevated
+  142  RULE IF complaint = filed THEN discovery = open
+  143  RULE IF garrison = mobilized THEN alliance = formed
+  144  SET petition = served
+  145  SET typecheck = green
+  146  RULE IF barometer = falling THEN shelter = ordered
+  147  RULE IF barometer = falling THEN shelter = ordered
+  148  SET dough = ready
+  149  SET cloudcover = overcast
+  150  RULE IF seismicity = elevated THEN alert = red
+  151  RULE IF realm = prosperous THEN treasury = full
+  152  SET marinade = rested
+  153  SET humidity = high
+  154  RULE IF seismicity = elevated THEN alert = red
+  155  RULE IF seismicity = elevated THEN alert = red
+  156  SET pressure = rising
+  157  RULE IF realm = prosperous THEN treasury = full
+  158  SET realm = prosperous
+  159  RULE IF seismicity = elevated THEN alert = red
+  160  RULE IF realm = prosperous THEN treasury = full
+  161  RULE IF pressure = rising THEN advisory = issued
+  162  SET marinade = rested
+  163  RULE IF realm = prosperous THEN treasury = full
+  164  SET cloudcover = overcast
+  165  RULE IF windspeed = high THEN warning = issued
+  166  RULE IF duchy = stable THEN treaty = signed
+  167  SET seismicity = elevated
+  168  RULE IF oven = hot AND dough = ready THEN bread = baking
+  169  SET var_a_0 = 93810  <<<< SIGNAL
+  170  SET armory = stocked
+  171  SET cloudcover = overcast
+  172  SET armory = stocked
+  173  RULE IF petition = served THEN hearing = scheduled
+  174  RULE IF complaint = filed THEN discovery = open
+  175  SET oven = hot
+  176  SET oven = hot
+  177  SET barometer = falling
+  178  RULE IF smoker = heated THEN roast = cooking
+  179  SET barometer = falling
+  180  RULE IF petition = served THEN hearing = scheduled
+  181  SET duchy = stable
+  182  SET realm = prosperous
+  183  SET oven = hot
+  184  SET realm = prosperous
+  185  SET petition = served
+  186  SET marinade = rested
+  187  SET oven = hot
+  188  SET cloudcover = overcast
+  189  RULE IF complaint = filed THEN discovery = open
+  190  RULE IF complaint = filed THEN discovery = open
+  191  RULE IF barometer = falling THEN shelter = ordered
+  192  RULE IF oven = hot AND dough = ready THEN bread = baking
+  193  SET barometer = falling
+  194  SET complaint = filed
+  195  RULE IF windspeed = high THEN warning = issued
+  196  SET duchy = stable
+  197  SET cloudcover = overcast
+  198  RULE IF realm = prosperous THEN treasury = full
+  199  RULE IF barometer = falling THEN shelter = ordered
+  200  SET oven = hot
+  201  SET realm = prosperous
+  202  SET pressure = rising
+  203  UNSET realm
+  204  SET cloudcover = overcast
+  205  RULE IF lint = passing THEN staging = approved
+  206  RULE IF petition = served THEN hearing = scheduled
+  207  RULE IF duchy = stable THEN treaty = signed
+  208  SET armory = stocked
+  209  SET seismicity = elevated
+  210  SET petition = served
+  211  SET realm = prosperous
+  212  RULE IF lint = passing THEN staging = approved
+  213  RULE IF typecheck = green THEN canary = healthy
+  214  SET pressure = rising
+  215  RULE IF typecheck = green THEN canary = healthy
+  216  SET windspeed = high
+  217  SET duchy = stable
+  218  SET garrison = mobilized
+  219  SET barometer = falling
+  220  RULE IF duchy = stable THEN treaty = signed
+  221  SET lint = passing
+  222  RULE IF complaint = filed THEN discovery = open
+  223  SET garrison = mobilized
+  224  SET seismicity = elevated
+  225  SET realm = prosperous
+  226  SET realm = prosperous
+  227  SET smoker = heated
+  228  SET realm = prosperous
+  229  SET realm = prosperous
+  230  SET armory = stocked
+  231  RULE IF lint = passing THEN staging = approved
+  232  SET realm = prosperous
+  233  UNSET realm
+  234  SET complaint = filed
+  235  RULE IF realm = prosperous THEN treasury = full
+  236  RULE IF realm = prosperous THEN treasury = full
+  237  SET cloudcover = overcast
+  238  SET petition = served
+  239  SET dough = ready
+  240  SET cloudcover = overcast
+  241  RULE IF pressure = rising THEN advisory = issued
+  242  UNSET realm
+  243  RULE IF petition = served THEN hearing = scheduled
+  244  SET smoker = heated
+  245  SET windspeed = high
+  246  SET seismicity = elevated
+  247  SET smoker = heated
+  248  SET cloudcover = overcast
+  249  SET windspeed = high
+  250  SET petition = served
+  251  RULE IF oven = hot AND dough = ready THEN bread = baking
+  252  RULE IF garrison = mobilized THEN alliance = formed
+  253  SET duchy = stable
+  254  SET smoker = heated
+  255  RULE IF realm = prosperous THEN treasury = full
+  256  SET pressure = rising
+  257  SET duchy = stable
+  258  SET oven = hot
+  259  RULE IF realm = prosperous THEN treasury = full
+  260  SET seismicity = elevated
+  261  SET windspeed = high
+  262  RULE IF oven = hot AND dough = ready THEN bread = baking
+  263  RULE IF smoker = heated THEN roast = cooking
+  264  RULE IF realm = prosperous THEN treasury = full
+  265  SET cloudcover = overcast
+  266  SET typecheck = green
+  267  SET garrison = mobilized
+  268  RULE IF lint = passing THEN staging = approved
+  269  RULE IF barometer = falling THEN shelter = ordered
+  270  RULE IF garrison = mobilized THEN alliance = formed
+  271  SET pressure = rising
+  272  RULE IF garrison = mobilized THEN alliance = formed
+  273  SET oven = hot
+  274  RULE IF oven = hot AND dough = ready THEN bread = baking
+  275  SET windspeed = high
+  276  SET dough = ready
+  277  SET oven = hot
+  278  SET lint = passing
+  279  RULE IF windspeed = high THEN warning = issued
+  280  SET garrison = mobilized
+  281  SET seismicity = elevated
+  282  SET marinade = rested
+  283  SET seismicity = elevated
+  284  SET windspeed = high
+  285  RULE IF duchy = stable THEN treaty = signed
+  286  SET windspeed = high
+  287  SET realm = prosperous
+  288  UNSET realm
+  289  SET barometer = falling
+  290  RULE IF windspeed = high THEN warning = issued
+  291  RULE IF pressure = rising THEN advisory = issued
+  292  SET pressure = rising
+  293  SET marinade = rested
+  294  RULE IF oven = hot AND dough = ready THEN bread = baking
+  295  SET windspeed = high
+  296  RULE IF lint = passing THEN staging = approved
+  297  RULE IF barometer = falling THEN shelter = ordered
+  298  SET barometer = falling
+  299  SET pressure = rising
+  300  SET dough = ready
+  301  RULE IF realm = prosperous THEN treasury = full
+  302  SET lint = passing
+  303  RULE IF pressure = rising THEN advisory = issued
+  304  SET typecheck = green
+  305  SET lint = passing
+  306  SET barometer = falling
+  307  RULE IF oven = hot AND dough = ready THEN bread = baking
+  308  RULE IF pressure = rising THEN advisory = issued
+  309  RULE IF garrison = mobilized THEN alliance = formed
+  310  SET typecheck = green
+  311  RULE IF pressure = rising THEN advisory = issued
+  312  RULE IF smoker = heated THEN roast = cooking
+  313  SET seismicity = elevated
+  314  SET cloudcover = overcast
+  315  SET oven = hot
+  316  RULE IF smoker = heated THEN roast = cooking
+  317  RULE IF petition = served THEN hearing = scheduled
+  318  SET lint = passing
+  319  SET cloudcover = overcast
+  320  RULE IF lint = passing THEN staging = approved
+  321  SET complaint = filed
+  322  RULE IF petition = served THEN hearing = scheduled
+  323  SET humidity = high
+  324  SET complaint = filed
+  325  SET marinade = rested
+  326  RULE IF petition = served THEN hearing = scheduled
+  327  SET cloudcover = overcast
+  328  RULE IF windspeed = high THEN warning = issued
+  329  RULE IF lint = passing THEN staging = approved
+  330  SET oven = hot
+  331  RULE IF typecheck = green THEN canary = healthy
+  332  RULE IF pressure = rising THEN advisory = issued
+  333  SET armory = stocked
+  334  RULE IF seismicity = elevated THEN alert = red
+  335  RULE IF complaint = filed THEN discovery = open
+  336  SET duchy = stable
+  337  RULE IF smoker = heated THEN roast = cooking
+  338  RULE IF garrison = mobilized THEN alliance = formed
+  339  RULE IF seismicity = elevated THEN alert = red
+  340  RULE IF var_a_0 = 93810 THEN var_a_1 = 93810  <<<< SIGNAL
+  341  RULE IF seismicity = elevated THEN alert = red
+  342  SET humidity = high
+  343  RULE IF complaint = filed THEN discovery = open
+  344  SET petition = served
+  345  SET marinade = rested
+  346  RULE IF windspeed = high THEN warning = issued
+  347  RULE IF realm = prosperous THEN treasury = full
+  348  RULE IF windspeed = high THEN warning = issued
+  349  RULE IF smoker = heated THEN roast = cooking
+  350  SET petition = served
+  351  SET marinade = rested
+  352  SET humidity = high
+  353  SET dough = ready
+  354  SET windspeed = high
+  355  SET complaint = filed
+  356  SET windspeed = high
+  357  RULE IF pressure = rising THEN advisory = issued
+  358  SET oven = hot
+  359  SET barometer = falling
+  360  RULE IF smoker = heated THEN roast = cooking
+  361  SET smoker = heated
+  362  SET barometer = falling
+  363  SET dough = ready
+  364  RULE IF typecheck = green THEN canary = healthy
+  365  RULE IF complaint = filed THEN discovery = open
+  366  SET windspeed = high
+  367  RULE IF pressure = rising THEN advisory = issued
+  368  SET barometer = falling
+  369  SET pressure = rising
+  370  RULE IF complaint = filed THEN discovery = open
+  371  SET typecheck = green
+  372  SET barometer = falling
+  373  RULE IF realm = prosperous THEN treasury = full
+  374  SET marinade = rested
+  375  SET smoker = heated
+  376  SET dough = ready
+  377  RULE IF garrison = mobilized THEN alliance = formed
+  378  RULE IF garrison = mobilized THEN alliance = formed
+  379  RULE IF petition = served THEN hearing = scheduled
+  380  SET smoker = heated
+  381  SET petition = served
+  382  SET garrison = mobilized
+  383  RULE IF oven = hot AND dough = ready THEN bread = baking
+  384  RULE IF complaint = filed THEN discovery = open
+  385  RULE IF petition = served THEN hearing = scheduled
+  386  RULE IF typecheck = green THEN canary = healthy
+  387  SET complaint = filed
+  388  RULE IF garrison = mobilized THEN alliance = formed
+  389  SET petition = served
+  390  SET pressure = rising
+  391  RULE IF garrison = mobilized THEN alliance = formed
+  392  SET garrison = mobilized
+  393  SET seismicity = elevated
+  394  SET barometer = falling
+  395  SET smoker = heated
+  396  SET duchy = stable
+  397  RULE IF barometer = falling THEN shelter = ordered
+  398  RULE IF barometer = falling THEN shelter = ordered
+  399  SET seismicity = elevated
+  400  SET armory = stocked
+  401  RULE IF lint = passing THEN staging = approved
+  402  UNSET realm
+  403  SET garrison = mobilized
+  404  SET marinade = rested
+  405  UNSET realm
+  406  SET cloudcover = overcast
+  407  RULE IF garrison = mobilized THEN alliance = formed
+  408  RULE IF seismicity = elevated THEN alert = red
+  409  RULE IF complaint = filed THEN discovery = open
+  410  SET lint = passing
+  411  SET humidity = high
+  412  RULE IF pressure = rising THEN advisory = issued
+  413  SET cloudcover = overcast
+  414  SET armory = stocked
+  415  RULE IF realm = prosperous THEN treasury = full
+  416  SET duchy = stable
+  417  RULE IF petition = served THEN hearing = scheduled
+  418  RULE IF complaint = filed THEN discovery = open
+  419  RULE IF typecheck = green THEN canary = healthy
+  420  RULE IF duchy = stable THEN treaty = signed
+  421  SET petition = served
+  422  SET cloudcover = overcast
+  423  SET lint = passing
+  424  SET pressure = rising
+  425  SET oven = hot
+  426  SET barometer = falling
+  427  RULE IF seismicity = elevated THEN alert = red
+  428  SET complaint = filed
+  429  SET duchy = stable
+  430  SET realm = prosperous
+  431  SET cloudcover = overcast
+  432  SET dough = ready
+  433  SET duchy = stable
+  434  RULE IF oven = hot AND dough = ready THEN bread = baking
+  435  SET duchy = stable
+  436  SET smoker = heated
+  437  RULE IF barometer = falling THEN shelter = ordered
+  438  SET barometer = falling
+  439  RULE IF barometer = falling THEN shelter = ordered
+  440  RULE IF lint = passing THEN staging = approved
+  441  SET armory = stocked
+  442  RULE IF barometer = falling THEN shelter = ordered
+  443  SET windspeed = high
+  444  SET cloudcover = overcast
+  445  RULE IF windspeed = high THEN warning = issued
+  446  RULE IF duchy = stable THEN treaty = signed
+  447  SET cloudcover = overcast
+  448  RULE IF windspeed = high THEN warning = issued
+  449  RULE IF barometer = falling THEN shelter = ordered
+  450  RULE IF realm = prosperous THEN treasury = full
+  451  SET garrison = mobilized
+  452  SET cloudcover = overcast
+  453  RULE IF windspeed = high THEN warning = issued
+  454  SET marinade = rested
+  455  SET smoker = heated
+  456  UNSET realm
+  457  RULE IF oven = hot AND dough = ready THEN bread = baking
+  458  SET lint = passing
+  459  RULE IF seismicity = elevated THEN alert = red
+  460  RULE IF typecheck = green THEN canary = healthy
+  461  SET lint = passing
+  462  SET seismicity = elevated
+  463  RULE IF realm = prosperous THEN treasury = full
+  464  RULE IF petition = served THEN hearing = scheduled
+  465  RULE IF petition = served THEN hearing = scheduled
+  466  SET marinade = rested
+  467  SET duchy = stable
+  468  RULE IF petition = served THEN hearing = scheduled
+  469  SET realm = prosperous
+  470  SET seismicity = elevated
+  471  RULE IF petition = served THEN hearing = scheduled
+  472  RULE IF typecheck = green THEN canary = healthy
+  473  SET humidity = high
+  474  RULE IF typecheck = green THEN canary = healthy
+  475  SET armory = stocked
+  476  SET pressure = rising
+  477  RULE IF smoker = heated THEN roast = cooking
+  478  RULE IF garrison = mobilized THEN alliance = formed
+  479  RULE IF typecheck = green THEN canary = healthy
+  480  RULE IF petition = served THEN hearing = scheduled
+  481  RULE IF seismicity = elevated THEN alert = red
+  482  RULE IF duchy = stable THEN treaty = signed
+  483  RULE IF seismicity = elevated THEN alert = red
+  484  RULE IF windspeed = high THEN warning = issued
+  485  SET barometer = falling
+  486  RULE IF duchy = stable THEN treaty = signed
+  487  SET humidity = high
+  488  RULE IF typecheck = green THEN canary = healthy
+  489  SET marinade = rested
+  490  SET petition = served
+  491  RULE IF lint = passing THEN staging = approved
+  492  SET duchy = stable
+  493  RULE IF oven = hot AND dough = ready THEN bread = baking
+  494  SET humidity = high
+  495  SET petition = served
+  496  SET humidity = high
+  497  UNSET realm
+  498  SET barometer = falling
+  499  RULE IF oven = hot AND dough = ready THEN bread = baking
+  500  SET duchy = stable
+  501  SET complaint = filed
+  502  SET realm = prosperous
+  503  SET windspeed = high
+  504  RULE IF typecheck = green THEN canary = healthy
+  505  SET smoker = heated
+  506  SET seismicity = elevated
+  507  SET duchy = stable
+  508  SET smoker = heated
+  509  SET marinade = rested
+  510  RULE IF var_a_1 = 93810 THEN var_a_2 = 93810  <<<< SIGNAL
+  511  RULE IF typecheck = green THEN canary = healthy
+  512  RULE IF windspeed = high THEN warning = issued
+  513  RULE IF petition = served THEN hearing = scheduled
+  514  SET windspeed = high
+  515  UNSET realm
+  516  SET armory = stocked
+  517  SET humidity = high
+  518  SET realm = prosperous
+  519  RULE IF smoker = heated THEN roast = cooking
+  520  RULE IF seismicity = elevated THEN alert = red
+  521  RULE IF realm = prosperous THEN treasury = full
+  522  RULE IF pressure = rising THEN advisory = issued
+  523  SET humidity = high
+  524  SET cloudcover = overcast
+  525  RULE IF complaint = filed THEN discovery = open
+  526  SET humidity = high
+  527  SET lint = passing
+  528  SET cloudcover = overcast
+  529  RULE IF oven = hot AND dough = ready THEN bread = baking
+  530  SET armory = stocked
+  531  SET dough = ready
+  532  SET seismicity = elevated
+  533  SET duchy = stable
+  534  SET windspeed = high
+  535  SET typecheck = green
+  536  RULE IF lint = passing THEN staging = approved
+  537  SET dough = ready
+  538  RULE IF lint = passing THEN staging = approved
+  539  RULE IF garrison = mobilized THEN alliance = formed
+  540  SET oven = hot
+  541  SET humidity = high
+  542  RULE IF garrison = mobilized THEN alliance = formed
+  543  RULE IF typecheck = green THEN canary = healthy
+  544  SET petition = served
+  545  RULE IF complaint = filed THEN discovery = open
+  546  RULE IF realm = prosperous THEN treasury = full
+  547  SET cloudcover = overcast
+  548  SET oven = hot
+  549  RULE IF garrison = mobilized THEN alliance = formed
+  550  SET dough = ready
+  551  RULE IF pressure = rising THEN advisory = issued
+  552  RULE IF smoker = heated THEN roast = cooking
+  553  SET barometer = falling
+  554  SET typecheck = green
+  555  RULE IF realm = prosperous THEN treasury = full
+  556  SET marinade = rested
+  557  SET pressure = rising
+  558  RULE IF petition = served THEN hearing = scheduled
+  559  RULE IF duchy = stable THEN treaty = signed
+  560  SET oven = hot
+  561  SET barometer = falling
+  562  SET typecheck = green
+  563  SET duchy = stable
+  564  SET lint = passing
+  565  SET barometer = falling
+  566  SET complaint = filed
+  567  RULE IF windspeed = high THEN warning = issued
+  568  SET armory = stocked
+  569  SET duchy = stable
+  570  SET barometer = falling
+  571  RULE IF windspeed = high THEN warning = issued
+  572  SET smoker = heated
+  573  SET cloudcover = overcast
+  574  UNSET realm
+  575  RULE IF windspeed = high THEN warning = issued
+  576  RULE IF barometer = falling THEN shelter = ordered
+  577  SET cloudcover = overcast
+  578  SET duchy = stable
+  579  RULE IF typecheck = green THEN canary = healthy
+  580  SET marinade = rested
+  581  SET humidity = high
+  582  RULE IF duchy = stable THEN treaty = signed
+  583  SET smoker = heated
+  584  SET complaint = filed
+  585  RULE IF duchy = stable THEN treaty = signed
+  586  SET seismicity = elevated
+  587  RULE IF smoker = heated THEN roast = cooking
+  588  SET windspeed = high
+  589  SET marinade = rested
+  590  RULE IF windspeed = high THEN warning = issued
+  591  RULE IF windspeed = high THEN warning = issued
+  592  SET pressure = rising
+  593  RULE IF complaint = filed THEN discovery = open
+  594  UNSET realm
+  595  SET cloudcover = overcast
+  596  RULE IF petition = served THEN hearing = scheduled
+  597  RULE IF duchy = stable THEN treaty = signed
+  598  SET cloudcover = overcast
+  599  SET armory = stocked
+  600  RULE IF duchy = stable THEN treaty = signed
+  601  RULE IF barometer = falling THEN shelter = ordered
+  602  SET humidity = high
+  603  UNSET realm
+  604  SET garrison = mobilized
+  605  RULE IF seismicity = elevated THEN alert = red
+  606  SET petition = served
+  607  SET cloudcover = overcast
+  608  RULE IF garrison = mobilized THEN alliance = formed
+  609  SET typecheck = green
+  610  SET armory = stocked
+  611  RULE IF smoker = heated THEN roast = cooking
+  612  SET barometer = falling
+  613  SET marinade = rested
+  614  RULE IF smoker = heated THEN roast = cooking
+  615  SET duchy = stable
+  616  RULE IF windspeed = high THEN warning = issued
+  617  RULE IF garrison = mobilized THEN alliance = formed
+  618  SET windspeed = high
+  619  RULE IF seismicity = elevated THEN alert = red
+  620  SET dough = ready
+  621  RULE IF complaint = filed THEN discovery = open
+  622  SET smoker = heated
+  623  SET dough = ready
+  624  SET complaint = filed
+  625  RULE IF complaint = filed THEN discovery = open
+  626  SET seismicity = elevated
+  627  SET armory = stocked
+  628  RULE IF windspeed = high THEN warning = issued
+  629  SET garrison = mobilized
+  630  SET oven = hot
+  631  RULE IF complaint = filed THEN discovery = open
+  632  SET garrison = mobilized
+  633  RULE IF seismicity = elevated THEN alert = red
+  634  SET typecheck = green
+  635  SET complaint = filed
+  636  RULE IF garrison = mobilized THEN alliance = formed
+  637  SET pressure = rising
+  638  RULE IF oven = hot AND dough = ready THEN bread = baking
+  639  RULE IF windspeed = high THEN warning = issued
+  640  RULE IF pressure = rising THEN advisory = issued
+  641  SET realm = prosperous
+  642  SET garrison = mobilized
+  643  RULE IF oven = hot AND dough = ready THEN bread = baking
+  644  RULE IF duchy = stable THEN treaty = signed
+  645  SET oven = hot
+  646  SET pressure = rising
+  647  SET garrison = mobilized
+  648  SET armory = stocked
+  649  SET armory = stocked
+  650  RULE IF barometer = falling THEN shelter = ordered
+  651  SET marinade = rested
+  652  SET complaint = filed
+  653  SET realm = prosperous
+  654  SET windspeed = high
+  655  SET armory = stocked
+  656  SET dough = ready
+  657  RULE IF realm = prosperous THEN treasury = full
+  658  SET petition = served
+  659  RULE IF duchy = stable THEN treaty = signed
+  660  RULE IF realm = prosperous THEN treasury = full
+  661  SET realm = prosperous
+  662  SET lint = passing
+  663  SET lint = passing
+  664  RULE IF garrison = mobilized THEN alliance = formed
+  665  UNSET realm
+  666  SET cloudcover = overcast
+  667  SET dough = ready
+  668  RULE IF petition = served THEN hearing = scheduled
+  669  RULE IF seismicity = elevated THEN alert = red
+  670  RULE IF typecheck = green THEN canary = healthy
+  671  RULE IF barometer = falling THEN shelter = ordered
+  672  RULE IF barometer = falling THEN shelter = ordered
+  673  RULE IF garrison = mobilized THEN alliance = formed
+  674  SET barometer = falling
+  675  RULE IF garrison = mobilized THEN alliance = formed
+  676  SET realm = prosperous
+  677  SET oven = hot
+  678  SET seismicity = elevated
+  679  SET seismicity = elevated
+  680  SET windspeed = high
+  681  RULE IF var_a_2 = 93810 THEN var_a_3 = 93810  <<<< SIGNAL
+  682  UNSET realm
+  683  RULE IF lint = passing THEN staging = approved
+  684  SET cloudcover = overcast
+  685  SET complaint = filed
+  686  RULE IF realm = prosperous THEN treasury = full
+  687  RULE IF lint = passing THEN staging = approved
+  688  SET pressure = rising
+  689  RULE IF petition = served THEN hearing = scheduled
+  690  RULE IF barometer = falling THEN shelter = ordered
+  691  SET armory = stocked
+  692  SET garrison = mobilized
+  693  RULE IF pressure = rising THEN advisory = issued
+  694  RULE IF seismicity = elevated THEN alert = red
+  695  SET garrison = mobilized
+  696  SET garrison = mobilized
+  697  SET duchy = stable
+  698  RULE IF realm = prosperous THEN treasury = full
+  699  RULE IF seismicity = elevated THEN alert = red
+  700  SET windspeed = high
+  701  RULE IF complaint = filed THEN discovery = open
+  702  SET barometer = falling
+  703  SET dough = ready
+  704  RULE IF seismicity = elevated THEN alert = red
+  705  SET lint = passing
+  706  RULE IF windspeed = high THEN warning = issued
+  707  SET lint = passing
+  708  RULE IF realm = prosperous THEN treasury = full
+  709  SET realm = prosperous
+  710  RULE IF lint = passing THEN staging = approved
+  711  RULE IF garrison = mobilized THEN alliance = formed
+  712  SET garrison = mobilized
+  713  RULE IF barometer = falling THEN shelter = ordered
+  714  SET dough = ready
+  715  SET duchy = stable
+  716  RULE IF garrison = mobilized THEN alliance = formed
+  717  SET petition = served
+  718  RULE IF windspeed = high THEN warning = issued
+  719  RULE IF duchy = stable THEN treaty = signed
+  720  RULE IF barometer = falling THEN shelter = ordered
+  721  UNSET realm
+  722  RULE IF pressure = rising THEN advisory = issued
+  723  SET barometer = falling
+  724  SET smoker = heated
+  725  SET windspeed = high
+  726  SET humidity = high
+  727  UNSET realm
+  728  RULE IF seismicity = elevated THEN alert = red
+  729  SET humidity = high
+  730  RULE IF windspeed = high THEN warning = issued
+  731  RULE IF pressure = rising THEN advisory = issued
+  732  SET complaint = filed
+  733  SET armory = stocked
+  734  RULE IF barometer = falling THEN shelter = ordered
+  735  RULE IF windspeed = high THEN warning = issued
+  736  SET complaint = filed
+  737  SET barometer = falling
+  738  RULE IF duchy = stable THEN treaty = signed
+  739  UNSET realm
+  740  SET armory = stocked
+  741  RULE IF smoker = heated THEN roast = cooking
+  742  RULE IF petition = served THEN hearing = scheduled
+  743  SET marinade = rested
+  744  SET smoker = heated
+  745  SET oven = hot
+  746  RULE IF lint = passing THEN staging = approved
+  747  SET marinade = rested
+  748  RULE IF petition = served THEN hearing = scheduled
+  749  RULE IF duchy = stable THEN treaty = signed
+  750  SET garrison = mobilized
+  751  SET petition = served
+  752  RULE IF pressure = rising THEN advisory = issued
+  753  SET duchy = stable
+  754  UNSET realm
+  755  SET smoker = heated
+  756  SET windspeed = high
+  757  SET smoker = heated
+  758  SET dough = ready
+  759  SET petition = served
+  760  SET pressure = rising
+  761  SET duchy = stable
+  762  RULE IF petition = served THEN hearing = scheduled
+  763  SET realm = prosperous
+  764  RULE IF complaint = filed THEN discovery = open
+  765  SET typecheck = green
+  766  RULE IF duchy = stable THEN treaty = signed
+  767  RULE IF barometer = falling THEN shelter = ordered
+  768  SET realm = prosperous
+  769  SET seismicity = elevated
+  770  RULE IF windspeed = high THEN warning = issued
+  771  RULE IF oven = hot AND dough = ready THEN bread = baking
+  772  SET garrison = mobilized
+  773  RULE IF barometer = falling THEN shelter = ordered
+  774  RULE IF duchy = stable THEN treaty = signed
+  775  SET dough = ready
+  776  SET humidity = high
+  777  SET cloudcover = overcast
+  778  RULE IF lint = passing THEN staging = approved
+  779  RULE IF garrison = mobilized THEN alliance = formed
+  780  SET pressure = rising
+  781  RULE IF petition = served THEN hearing = scheduled
+  782  UNSET realm
+  783  RULE IF seismicity = elevated THEN alert = red
+  784  SET dough = ready
+  785  SET duchy = stable
+  786  SET dough = ready
+  787  SET lint = passing
+  788  RULE IF duchy = stable THEN treaty = signed
+  789  SET garrison = mobilized
+  790  RULE IF windspeed = high THEN warning = issued
+  791  RULE IF petition = served THEN hearing = scheduled
+  792  SET armory = stocked
+  793  SET armory = stocked
+  794  SET cloudcover = overcast
+  795  SET duchy = stable
+  796  SET lint = passing
+  797  RULE IF typecheck = green THEN canary = healthy
+  798  RULE IF complaint = filed THEN discovery = open
+  799  RULE IF oven = hot AND dough = ready THEN bread = baking
+  800  RULE IF realm = prosperous THEN treasury = full
+  801  RULE IF windspeed = high THEN warning = issued
+  802  RULE IF petition = served THEN hearing = scheduled
+  803  SET marinade = rested
+  804  RULE IF windspeed = high THEN warning = issued
+  805  SET pressure = rising
+  806  SET garrison = mobilized
+  807  RULE IF garrison = mobilized THEN alliance = formed
+  808  RULE IF duchy = stable THEN treaty = signed
+  809  SET lint = passing
+  810  RULE IF barometer = falling THEN shelter = ordered
+  811  SET armory = stocked
+  812  RULE IF smoker = heated THEN roast = cooking
+  813  SET marinade = rested
+  814  RULE IF typecheck = green THEN canary = healthy
+  815  SET duchy = stable
+  816  SET smoker = heated
+  817  RULE IF complaint = filed THEN discovery = open
+  818  SET cloudcover = overcast
+  819  RULE IF typecheck = green THEN canary = healthy
+  820  RULE IF seismicity = elevated THEN alert = red
+  821  RULE IF petition = served THEN hearing = scheduled
+  822  RULE IF pressure = rising THEN advisory = issued
+  823  SET smoker = heated
+  824  SET armory = stocked
+  825  RULE IF typecheck = green THEN canary = healthy
+  826  RULE IF typecheck = green THEN canary = healthy
+  827  SET lint = passing
+  828  RULE IF duchy = stable THEN treaty = signed
+  829  RULE IF pressure = rising THEN advisory = issued
+  830  RULE IF oven = hot AND dough = ready THEN bread = baking
+  831  SET marinade = rested
+  832  SET oven = hot
+  833  RULE IF barometer = falling THEN shelter = ordered
+  834  SET oven = hot
+  835  SET duchy = stable
+  836  SET pressure = rising
+  837  SET lint = passing
+  838  RULE IF petition = served THEN hearing = scheduled
+  839  SET lint = passing
+  840  RULE IF realm = prosperous THEN treasury = full
+  841  SET armory = stocked
+  842  SET windspeed = high
+  843  SET marinade = rested
+  844  SET petition = served
+  845  UNSET realm
+  846  SET marinade = rested
+  847  RULE IF typecheck = green THEN canary = healthy
+  848  SET smoker = heated
+  849  RULE IF duchy = stable THEN treaty = signed
+  850  RULE IF pressure = rising THEN advisory = issued
+  851  RULE IF var_a_3 = 93810 THEN var_a_4 = 93810  <<<< SIGNAL
+  852  RULE IF realm = prosperous THEN treasury = full
+  853  SET cloudcover = overcast
+  854  SET garrison = mobilized
+  855  RULE IF seismicity = elevated THEN alert = red
+  856  UNSET realm
+  857  SET barometer = falling
+  858  SET oven = hot
+  859  SET oven = hot
+  860  RULE IF barometer = falling THEN shelter = ordered
+  861  RULE IF lint = passing THEN staging = approved
+  862  RULE IF garrison = mobilized THEN alliance = formed
+  863  SET humidity = high
+  864  RULE IF pressure = rising THEN advisory = issued
+  865  SET smoker = heated
+  866  SET realm = prosperous
+  867  SET garrison = mobilized
+  868  RULE IF smoker = heated THEN roast = cooking
+  869  SET typecheck = green
+  870  SET barometer = falling
+  871  SET lint = passing
+  872  SET cloudcover = overcast
+  873  RULE IF petition = served THEN hearing = scheduled
+  874  SET complaint = filed
+  875  RULE IF lint = passing THEN staging = approved
+  876  SET complaint = filed
+  877  UNSET realm
+  878  RULE IF typecheck = green THEN canary = healthy
+  879  SET cloudcover = overcast
+  880  RULE IF duchy = stable THEN treaty = signed
+  881  SET lint = passing
+  882  RULE IF seismicity = elevated THEN alert = red
+  883  SET duchy = stable
+  884  SET windspeed = high
+  885  SET duchy = stable
+  886  SET windspeed = high
+  887  SET pressure = rising
+  888  SET duchy = stable
+  889  SET garrison = mobilized
+  890  RULE IF lint = passing THEN staging = approved
+  891  RULE IF realm = prosperous THEN treasury = full
+  892  RULE IF barometer = falling THEN shelter = ordered
+  893  RULE IF smoker = heated THEN roast = cooking
+  894  RULE IF garrison = mobilized THEN alliance = formed
+  895  SET barometer = falling
+  896  SET windspeed = high
+  897  SET duchy = stable
+  898  RULE IF garrison = mobilized THEN alliance = formed
+  899  RULE IF complaint = filed THEN discovery = open
+  900  RULE IF typecheck = green THEN canary = healthy
+  901  SET armory = stocked
+  902  SET oven = hot
+  903  SET cloudcover = overcast
+  904  RULE IF typecheck = green THEN canary = healthy
+  905  RULE IF smoker = heated THEN roast = cooking
+  906  SET garrison = mobilized
+  907  SET garrison = mobilized
+  908  SET humidity = high
+  909  SET petition = served
+  910  RULE IF windspeed = high THEN warning = issued
+  911  SET pressure = rising
+  912  SET realm = prosperous
+  913  RULE IF duchy = stable THEN treaty = signed
+  914  SET garrison = mobilized
+  915  RULE IF seismicity = elevated THEN alert = red
+  916  RULE IF smoker = heated THEN roast = cooking
+  917  RULE IF seismicity = elevated THEN alert = red
+  918  RULE IF complaint = filed THEN discovery = open
+  919  SET windspeed = high
+  920  RULE IF oven = hot AND dough = ready THEN bread = baking
+  921  SET oven = hot
+  922  RULE IF pressure = rising THEN advisory = issued
+  923  RULE IF garrison = mobilized THEN alliance = formed
+  924  RULE IF barometer = falling THEN shelter = ordered
+  925  RULE IF pressure = rising THEN advisory = issued
+  926  SET typecheck = green
+  927  RULE IF oven = hot AND dough = ready THEN bread = baking
+  928  UNSET realm
+  929  SET garrison = mobilized
+  930  SET smoker = heated
+  931  RULE IF petition = served THEN hearing = scheduled
+  932  SET complaint = filed
+  933  RULE IF complaint = filed THEN discovery = open
+  934  RULE IF oven = hot AND dough = ready THEN bread = baking
+  935  SET typecheck = green
+  936  RULE IF windspeed = high THEN warning = issued
+  937  RULE IF lint = passing THEN staging = approved
+  938  SET windspeed = high
+  939  SET armory = stocked
+  940  SET garrison = mobilized
+  941  SET marinade = rested
+  942  SET dough = ready
+  943  SET duchy = stable
+  944  RULE IF realm = prosperous THEN treasury = full
+  945  SET lint = passing
+  946  RULE IF seismicity = elevated THEN alert = red
+  947  SET petition = served
+  948  SET typecheck = green
+  949  UNSET realm
+  950  SET petition = served
+  951  SET pressure = rising
+  952  SET windspeed = high
+  953  SET dough = ready
+  954  SET duchy = stable
+  955  SET typecheck = green
+  956  SET windspeed = high
+  957  RULE IF typecheck = green THEN canary = healthy
+  958  SET typecheck = green
+  959  SET oven = hot
+  960  RULE IF seismicity = elevated THEN alert = red
+  961  SET armory = stocked
+  962  SET humidity = high
+  963  SET smoker = heated
+  964  RULE IF seismicity = elevated THEN alert = red
+  965  RULE IF realm = prosperous THEN treasury = full
+  966  SET duchy = stable
+  967  RULE IF garrison = mobilized THEN alliance = formed
+  968  RULE IF petition = served THEN hearing = scheduled
+  969  SET dough = ready
+  970  RULE IF oven = hot AND dough = ready THEN bread = baking
+  971  RULE IF pressure = rising THEN advisory = issued
+  972  RULE IF pressure = rising THEN advisory = issued
+  973  RULE IF garrison = mobilized THEN alliance = formed
+  974  RULE IF duchy = stable THEN treaty = signed
+  975  SET dough = ready
+  976  SET oven = hot
+  977  SET cloudcover = overcast
+  978  RULE IF oven = hot AND dough = ready THEN bread = baking
+  979  RULE IF typecheck = green THEN canary = healthy
+  980  SET duchy = stable
+  981  SET typecheck = green
+  982  RULE IF petition = served THEN hearing = scheduled
+  983  SET lint = passing
+  984  RULE IF petition = served THEN hearing = scheduled
+  985  SET oven = hot
+  986  RULE IF duchy = stable THEN treaty = signed
+  987  RULE IF petition = served THEN hearing = scheduled
+  988  RULE IF windspeed = high THEN warning = issued
+  989  RULE IF pressure = rising THEN advisory = issued
+  990  SET typecheck = green
+  991  SET seismicity = elevated
+  992  RULE IF barometer = falling THEN shelter = ordered
+  993  RULE IF barometer = falling THEN shelter = ordered
+  994  SET cloudcover = overcast
+  995  SET typecheck = green
+  996  SET oven = hot
+  997  SET typecheck = green
+  998  RULE IF smoker = heated THEN roast = cooking
+  999  SET realm = prosperous
+ 1000  SET petition = served
+ 1001  RULE IF windspeed = high THEN warning = issued
+ 1002  RULE IF complaint = filed THEN discovery = open
+ 1003  SET dough = ready
+ 1004  SET duchy = stable
+ 1005  UNSET realm
+ 1006  SET seismicity = elevated
+ 1007  SET humidity = high
+ 1008  SET realm = prosperous
+ 1009  SET marinade = rested
+ 1010  SET cloudcover = overcast
+ 1011  RULE IF oven = hot AND dough = ready THEN bread = baking
+ 1012  SET seismicity = elevated
+ 1013  RULE IF realm = prosperous THEN treasury = full
+ 1014  SET seismicity = elevated
+ 1015  SET seismicity = elevated
+ 1016  RULE IF seismicity = elevated THEN alert = red
+ 1017  SET marinade = rested
+ 1018  SET lint = passing
+ 1019  SET pressure = rising
+ 1020  RULE IF windspeed = high THEN warning = issued
+ 1021  SET lint = passing
+ 1022  ASK var_a_4 = 93810  <<<< ASK

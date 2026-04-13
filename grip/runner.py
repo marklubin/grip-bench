@@ -30,14 +30,17 @@ def run_messages(
     model: str,
     temperature: float = 0.0,
     max_tokens: int = 256,
-    api_key: str = "not-needed",
+    api_key: str | None = None,
 ) -> RunResult:
     """
     Send a chat completion request and return the response.
 
     Auto-detects Ollama (port 11434) and uses its native API.
     Otherwise uses the OpenAI-compatible endpoint.
+    API key falls back to ANTHROPIC_API_KEY or OPENAI_API_KEY env vars.
     """
+    import os
+
     parsed = urlparse(base_url)
     is_ollama = "11434" in str(parsed.port or parsed.netloc)
 
@@ -45,6 +48,13 @@ def run_messages(
         return _run_ollama(messages, base_url=base_url, model=model,
                            temperature=temperature, max_tokens=max_tokens)
     else:
+        if not api_key:
+            if "openai.com" in (parsed.hostname or ""):
+                api_key = os.environ.get("OPENAI_API_KEY") or os.environ.get("ANTHROPIC_API_KEY") or "not-needed"
+            elif "anthropic.com" in (parsed.hostname or ""):
+                api_key = os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("OPENAI_API_KEY") or "not-needed"
+            else:
+                api_key = os.environ.get("OPENAI_API_KEY") or os.environ.get("ANTHROPIC_API_KEY") or "not-needed"
         return _run_openai(messages, base_url=base_url, model=model,
                            temperature=temperature, max_tokens=max_tokens,
                            api_key=api_key)
@@ -68,7 +78,7 @@ def _run_ollama(
         "model": model,
         "messages": messages,
         "stream": False,
-        # think: True allows reasoning, but we cap total tokens with num_predict
+        "think": True,  # Separate thinking from content in response
         "options": {
             "temperature": temperature,
             "num_predict": max_tokens,
@@ -117,11 +127,16 @@ def _run_openai(
 
     client = OpenAI(base_url=base_url, api_key=api_key)
 
-    response = client.chat.completions.create(
-        model=model,
-        messages=messages,
-        temperature=temperature,
-        max_tokens=max_tokens,
+    # GPT-5+/o-series use max_completion_tokens and don't support temperature=0
+    is_new_api = any(p in model for p in ["gpt-5", "o3", "o4"])
+    kwargs = {
+        "model": model,
+        "messages": messages,
+        "max_completion_tokens" if is_new_api else "max_tokens": max_tokens,
+    }
+    if not is_new_api:
+        kwargs["temperature"] = temperature
+    response = client.chat.completions.create(**kwargs,
     )
 
     choice = response.choices[0]

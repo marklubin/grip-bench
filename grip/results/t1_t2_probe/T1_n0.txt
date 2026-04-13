@@ -1,0 +1,10 @@
+Task: T1
+Distractors: 0
+Tokens: 9
+Ground truth: true
+Model output: true
+Correct: True
+
+--- PROGRAM (2 lines) ---
+   0  SET status = omega  <<<< FINAL WRITE
+   1  ASK status = omega  <<<< ASK

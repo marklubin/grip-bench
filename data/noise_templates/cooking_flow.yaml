@@ -1,0 +1,35 @@
+id: cooking_flow
+structural_shape: chain_with_conjunction
+tokens_estimate: 40
+
+placeholders:
+  APPLIANCE:
+    pool: [oven, grill, smoker, fryer, steamer, broiler, wok, griddle, rotisserie, tandoor]
+  APPLIANCE_STATE:
+    pool: [hot, preheated, ready, heated, warmed, ignited, seasoned]
+  INGREDIENT:
+    pool: [dough, batter, marinade, filling, mixture, roux, custard, meringue, ganache]
+  INGREDIENT_STATE:
+    pool: [ready, prepared, rested, chilled, proofed, whisked, folded]
+  DISH:
+    pool: [bread, cake, roast, stew, souffle, casserole, pie, tart, quiche, gratin]
+  DISH_STATE:
+    pool: [baking, cooking, simmering, rising, browning, caramelizing, setting]
+  TOPPING:
+    pool: [crust, frosting, drizzle, crumble, garnish, dusting, sprinkle]
+  TOPPING_STATE:
+    pool: [applied, golden, crispy, set, finished, caramelized]
+
+steps:
+  - dsl: "SET {APPLIANCE} = {APPLIANCE_STATE}"
+  - dsl: "SET {INGREDIENT} = {INGREDIENT_STATE}"
+  - dsl: "RULE IF {APPLIANCE} = {APPLIANCE_STATE} AND {INGREDIENT} = {INGREDIENT_STATE} THEN {DISH} = {DISH_STATE}"
+  - dsl: "RULE IF {DISH} = {DISH_STATE} THEN {TOPPING} = {TOPPING_STATE}"
+
+optional_mutation:
+  probability: 0.3
+  steps:
+    - dsl: "UNSET {INGREDIENT}"
+
+resolved_ask:
+  dsl: "ASK {TOPPING} = {TOPPING_STATE}"

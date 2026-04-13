@@ -1,0 +1,14 @@
+Task: T1-buried
+Writes: 5
+Final write position: 3/5
+Tokens: 29
+Truth: true
+Model: true
+Correct: True
+
+   0  SET status = psi
+   1  SET status = delta
+   2  SET status = alpha
+   3  SET status = omega  <<<< FINAL WRITE
+   4  SET stage = theta
+   5  ASK status = omega  <<<< ASK

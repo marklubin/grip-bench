@@ -1,0 +1,85 @@
+{"compressor": "oracle", "rate": 0.0, "seed": 3, "tokens": 132, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "oracle", "rate": 0.0, "seed": 0, "tokens": 132, "correct": true, "answer": "yellow", "expected": "yellow", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "drop", "rate": 0.0, "seed": 0, "tokens": 132, "correct": true, "answer": "yellow", "expected": "yellow", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "drop", "rate": 0.0, "seed": 2, "tokens": 132, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "drop", "rate": 0.0, "seed": 3, "tokens": 132, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "oracle", "rate": 0.0, "seed": 1, "tokens": 132, "correct": true, "answer": "orange", "expected": "orange", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "oracle", "rate": 0.0, "seed": 4, "tokens": 132, "correct": true, "answer": "black", "expected": "black", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "oracle", "rate": 0.0, "seed": 2, "tokens": 132, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "drop", "rate": 0.0, "seed": 4, "tokens": 132, "correct": true, "answer": "black", "expected": "black", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "drop", "rate": 0.05, "seed": 3, "tokens": 132, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "drop", "rate": 0.05, "seed": 0, "tokens": 122, "correct": false, "answer": "q has not been assigned a value.", "expected": "yellow", "model": "claude-haiku-4-5-20251001", "n_lines": 24}
+{"compressor": "drop", "rate": 0.05, "seed": 4, "tokens": 122, "correct": true, "answer": "black", "expected": "black", "model": "claude-haiku-4-5-20251001", "n_lines": 24}
+{"compressor": "drop", "rate": 0.0, "seed": 1, "tokens": 132, "correct": true, "answer": "orange", "expected": "orange", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "drop", "rate": 0.1, "seed": 0, "tokens": 127, "correct": true, "answer": "yellow", "expected": "yellow", "model": "claude-haiku-4-5-20251001", "n_lines": 25}
+{"compressor": "drop", "rate": 0.05, "seed": 1, "tokens": 127, "correct": true, "answer": "orange", "expected": "orange", "model": "claude-haiku-4-5-20251001", "n_lines": 25}
+{"compressor": "drop", "rate": 0.1, "seed": 1, "tokens": 122, "correct": true, "answer": "orange", "expected": "orange", "model": "claude-haiku-4-5-20251001", "n_lines": 24}
+{"compressor": "drop", "rate": 0.1, "seed": 3, "tokens": 122, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 24}
+{"compressor": "drop", "rate": 0.2, "seed": 0, "tokens": 117, "correct": true, "answer": "yellow", "expected": "yellow", "model": "claude-haiku-4-5-20251001", "n_lines": 23}
+{"compressor": "drop", "rate": 0.1, "seed": 4, "tokens": 132, "correct": true, "answer": "black", "expected": "black", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "drop", "rate": 0.2, "seed": 2, "tokens": 112, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 22}
+{"compressor": "drop", "rate": 0.2, "seed": 1, "tokens": 87, "correct": false, "answer": "i don't have a value for q. no set statement has assigned a value to variable q.", "expected": "orange", "model": "claude-haiku-4-5-20251001", "n_lines": 17}
+{"compressor": "drop", "rate": 0.3, "seed": 0, "tokens": 87, "correct": true, "answer": "yellow", "expected": "yellow", "model": "claude-haiku-4-5-20251001", "n_lines": 17}
+{"compressor": "drop", "rate": 0.05, "seed": 2, "tokens": 112, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 22}
+{"compressor": "drop", "rate": 0.1, "seed": 2, "tokens": 127, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 25}
+{"compressor": "drop", "rate": 0.2, "seed": 4, "tokens": 107, "correct": false, "answer": "q has not been assigned a value.", "expected": "black", "model": "claude-haiku-4-5-20251001", "n_lines": 21}
+{"compressor": "drop", "rate": 0.3, "seed": 1, "tokens": 102, "correct": true, "answer": "orange", "expected": "orange", "model": "claude-haiku-4-5-20251001", "n_lines": 20}
+{"compressor": "drop", "rate": 0.3, "seed": 2, "tokens": 102, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 20}
+{"compressor": "drop", "rate": 0.3, "seed": 3, "tokens": 87, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 17}
+{"compressor": "drop", "rate": 0.5, "seed": 0, "tokens": 77, "correct": false, "answer": "i don't have a value for variable q. it has not been assigned.", "expected": "yellow", "model": "claude-haiku-4-5-20251001", "n_lines": 15}
+{"compressor": "drop", "rate": 0.5, "seed": 3, "tokens": 77, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 15}
+{"compressor": "drop", "rate": 0.5, "seed": 2, "tokens": 102, "correct": false, "answer": "q has not been assigned a value.", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 20}
+{"compressor": "drop", "rate": 0.5, "seed": 1, "tokens": 67, "correct": false, "answer": "i don't have a value for variable q. it has not been set.", "expected": "orange", "model": "claude-haiku-4-5-20251001", "n_lines": 13}
+{"compressor": "drop", "rate": 0.3, "seed": 4, "tokens": 102, "correct": true, "answer": "black", "expected": "black", "model": "claude-haiku-4-5-20251001", "n_lines": 20}
+{"compressor": "drop", "rate": 0.7, "seed": 1, "tokens": 47, "correct": true, "answer": "orange", "expected": "orange", "model": "claude-haiku-4-5-20251001", "n_lines": 9}
+{"compressor": "drop", "rate": 0.5, "seed": 4, "tokens": 87, "correct": true, "answer": "black", "expected": "black", "model": "claude-haiku-4-5-20251001", "n_lines": 17}
+{"compressor": "drop", "rate": 0.7, "seed": 0, "tokens": 37, "correct": false, "answer": "i don't have a value for q. it has not been set.", "expected": "yellow", "model": "claude-haiku-4-5-20251001", "n_lines": 7}
+{"compressor": "drop", "rate": 0.9, "seed": 0, "tokens": 12, "correct": false, "answer": "undefined", "expected": "yellow", "model": "claude-haiku-4-5-20251001", "n_lines": 2}
+{"compressor": "drop", "rate": 0.9, "seed": 1, "tokens": 7, "correct": false, "answer": "undefined", "expected": "orange", "model": "claude-haiku-4-5-20251001", "n_lines": 1}
+{"compressor": "drop", "rate": 0.7, "seed": 2, "tokens": 27, "correct": false, "answer": "i don't have a value for q. it has not been set.", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 5}
+{"compressor": "drop", "rate": 0.7, "seed": 3, "tokens": 47, "correct": false, "answer": "i don't have a value for variable q. it has not been set.", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 9}
+{"compressor": "drop", "rate": 0.9, "seed": 2, "tokens": 22, "correct": false, "answer": "undefined", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 4}
+{"compressor": "drop", "rate": 0.9, "seed": 3, "tokens": 17, "correct": false, "answer": "undefined", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 3}
+{"compressor": "substitute", "rate": 0.0, "seed": 0, "tokens": 132, "correct": true, "answer": "yellow", "expected": "yellow", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "drop", "rate": 0.7, "seed": 4, "tokens": 37, "correct": false, "answer": "i don't have a value for q. it has not been set.", "expected": "black", "model": "claude-haiku-4-5-20251001", "n_lines": 7}
+{"compressor": "substitute", "rate": 0.0, "seed": 1, "tokens": 132, "correct": true, "answer": "orange", "expected": "orange", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "drop", "rate": 0.9, "seed": 4, "tokens": 17, "correct": false, "answer": "undefined", "expected": "black", "model": "claude-haiku-4-5-20251001", "n_lines": 3}
+{"compressor": "substitute", "rate": 0.0, "seed": 4, "tokens": 132, "correct": true, "answer": "black", "expected": "black", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.05, "seed": 0, "tokens": 132, "correct": true, "answer": "yellow", "expected": "yellow", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.0, "seed": 3, "tokens": 132, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.05, "seed": 2, "tokens": 132, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "drop", "rate": 0.2, "seed": 3, "tokens": 112, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 22}
+{"compressor": "substitute", "rate": 0.05, "seed": 3, "tokens": 132, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.05, "seed": 1, "tokens": 132, "correct": true, "answer": "orange", "expected": "orange", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.05, "seed": 4, "tokens": 132, "correct": true, "answer": "black", "expected": "black", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.1, "seed": 1, "tokens": 132, "correct": true, "answer": "orange", "expected": "orange", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.1, "seed": 0, "tokens": 132, "correct": true, "answer": "yellow", "expected": "yellow", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.1, "seed": 2, "tokens": 132, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.1, "seed": 4, "tokens": 132, "correct": true, "answer": "black", "expected": "black", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.1, "seed": 3, "tokens": 132, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.2, "seed": 0, "tokens": 132, "correct": true, "answer": "yellow", "expected": "yellow", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.2, "seed": 2, "tokens": 132, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.2, "seed": 1, "tokens": 132, "correct": true, "answer": "orange", "expected": "orange", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.2, "seed": 3, "tokens": 132, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.2, "seed": 4, "tokens": 132, "correct": true, "answer": "black", "expected": "black", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.3, "seed": 0, "tokens": 132, "correct": true, "answer": "yellow", "expected": "yellow", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.3, "seed": 3, "tokens": 132, "correct": false, "answer": "purple", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.3, "seed": 1, "tokens": 132, "correct": true, "answer": "orange", "expected": "orange", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.5, "seed": 0, "tokens": 132, "correct": true, "answer": "yellow", "expected": "yellow", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.3, "seed": 4, "tokens": 132, "correct": true, "answer": "black", "expected": "black", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.5, "seed": 1, "tokens": 132, "correct": false, "answer": "black", "expected": "orange", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.7, "seed": 0, "tokens": 132, "correct": true, "answer": "yellow", "expected": "yellow", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.5, "seed": 2, "tokens": 132, "correct": false, "answer": "crimson", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.5, "seed": 4, "tokens": 132, "correct": true, "answer": "black", "expected": "black", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.7, "seed": 1, "tokens": 132, "correct": true, "answer": "orange", "expected": "orange", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.5, "seed": 3, "tokens": 132, "correct": false, "answer": "blue", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.7, "seed": 3, "tokens": 132, "correct": false, "answer": "teal", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.7, "seed": 2, "tokens": 132, "correct": false, "answer": "white", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.7, "seed": 4, "tokens": 132, "correct": false, "answer": "navy", "expected": "black", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.9, "seed": 1, "tokens": 132, "correct": false, "answer": "bronze", "expected": "orange", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.9, "seed": 3, "tokens": 132, "correct": false, "answer": "crimson", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.9, "seed": 4, "tokens": 132, "correct": false, "answer": "orange", "expected": "black", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.9, "seed": 2, "tokens": 132, "correct": false, "answer": "navy", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.9, "seed": 0, "tokens": 132, "correct": false, "answer": "crimson", "expected": "yellow", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.0, "seed": 2, "tokens": 132, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}
+{"compressor": "substitute", "rate": 0.3, "seed": 2, "tokens": 132, "correct": true, "answer": "coral", "expected": "coral", "model": "claude-haiku-4-5-20251001", "n_lines": 26}

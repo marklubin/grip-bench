@@ -1,0 +1,55 @@
+Signal: s3_permit_to_occupancy (S3)
+Target: 500 tokens
+Actual: 520 tokens
+Ground truth: true
+Model output: true
+Correct: True
+Signal positions: ['22%', '48%', '72%', '85%']
+
+--- SOURCE MAP (54 lines) ---
+   0  [     noise]  SET oven = ignited
+   1  [     noise]  SET mixture = prepared
+   2  [     noise]  RULE IF oven = ignited AND mixture = prepared THEN stew = cooking
+   3  [     noise]  RULE IF stew = cooking THEN dusting = applied
+   4  [ noise_ask]  ASK dusting = applied  [noise Q]
+   6  [     noise]  SET rotisserie = warmed
+   7  [     noise]  SET batter = proofed
+   8  [     noise]  RULE IF rotisserie = warmed AND batter = proofed THEN cake = setting
+   9  [     noise]  RULE IF cake = setting THEN drizzle = caramelized
+  10  [ noise_ask]  ASK drizzle = caramelized  [noise Q]
+  12  [    signal]  SET permit = approved  <<<< SIGNAL
+  13  [     noise]  SET pressure = moderate
+  14  [     noise]  RULE IF pressure = moderate THEN bulletin = issued
+  15  [     noise]  RULE IF bulletin = issued THEN shelter = ordered
+  16  [     noise]  SET pressure = moderate
+  17  [ noise_ask]  ASK shelter = ordered  [noise Q]
+  19  [     noise]  SET barony = prosperous
+  20  [     noise]  SET treasury = replenished
+  21  [     noise]  RULE IF barony = prosperous THEN alliance = signed
+  22  [     noise]  RULE IF treasury = replenished THEN alliance = signed
+  23  [     noise]  UNSET barony
+  24  [ noise_ask]  ASK alliance = signed  [noise Q]
+  26  [    signal]  RULE IF permit = approved THEN project = started  <<<< SIGNAL
+  27  [     noise]  SET cloudcover = rising
+  28  [     noise]  RULE IF cloudcover = rising THEN outlook = posted
+  29  [     noise]  RULE IF outlook = posted THEN lockdown = pending
+  30  [     noise]  SET cloudcover = moderate
+  31  [ noise_ask]  ASK lockdown = pending  [noise Q]
+  33  [     noise]  SET griddle = ready
+  34  [     noise]  SET roux = chilled
+  35  [     noise]  RULE IF griddle = ready AND roux = chilled THEN souffle = browning
+  36  [     noise]  RULE IF souffle = browning THEN crumble = crispy
+  37  [ noise_ask]  ASK crumble = crispy  [noise Q]
+  39  [    signal]  RULE IF project = started THEN site = active  <<<< SIGNAL
+  40  [     noise]  SET dewpoint = falling
+  41  [     noise]  RULE IF dewpoint = falling THEN warning = extended
+  42  [     noise]  RULE IF warning = extended THEN detour = enacted
+  43  [     noise]  SET dewpoint = moderate
+  44  [ noise_ask]  ASK detour = enacted  [noise Q]
+  46  [    signal]  RULE IF site = active THEN inspection = scheduled  <<<< SIGNAL
+  47  [     noise]  SET coverage = passing
+  48  [     noise]  RULE IF coverage = passing THEN staging = promoted
+  49  [     noise]  RULE IF staging = promoted THEN release = active
+  50  [     noise]  RULE IF release = active THEN uptime = stable
+  51  [ noise_ask]  ASK uptime = stable  [noise Q]
+  53  [signal_ask]  ASK inspection = scheduled  <<<< SIGNAL ASK

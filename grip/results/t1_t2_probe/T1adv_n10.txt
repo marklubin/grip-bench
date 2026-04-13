@@ -1,0 +1,18 @@
+Task: T1-adversarial
+Total writes: 10
+Tokens: 54
+Truth: true
+Model: true
+Correct: True
+
+   0  SET status = delta
+   1  SET status = alpha
+   2  SET status = iota
+   3  SET status = theta
+   4  SET status = theta
+   5  SET status = epsilon
+   6  SET status = delta
+   7  SET status = phi
+   8  SET status = gamma
+   9  SET status = omega  <<<< FINAL WRITE
+  10  ASK status = omega  <<<< ASK

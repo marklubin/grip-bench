@@ -1,0 +1,3872 @@
+[
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 0,
+    "target_tokens": null,
+    "actual_tokens": 162,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.3473210334777832
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 0,
+    "target_tokens": 500,
+    "actual_tokens": 607,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.686561107635498,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 20,
+        "fraction": 0.312
+      },
+      {
+        "step": 1,
+        "line_index": 35,
+        "fraction": 0.547
+      },
+      {
+        "step": 2,
+        "line_index": 48,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 0,
+    "target_tokens": 2000,
+    "actual_tokens": 2318,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.7382960319519043,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 60,
+        "fraction": 0.265
+      },
+      {
+        "step": 1,
+        "line_index": 122,
+        "fraction": 0.54
+      },
+      {
+        "step": 2,
+        "line_index": 170,
+        "fraction": 0.752
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 0,
+    "target_tokens": 8000,
+    "actual_tokens": 9141,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.9001820087432861,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 196,
+        "fraction": 0.254
+      },
+      {
+        "step": 1,
+        "line_index": 390,
+        "fraction": 0.505
+      },
+      {
+        "step": 2,
+        "line_index": 580,
+        "fraction": 0.751
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 0,
+    "target_tokens": 32000,
+    "actual_tokens": 36135,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.7341067790985107,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 727,
+        "fraction": 0.25
+      },
+      {
+        "step": 1,
+        "line_index": 1456,
+        "fraction": 0.5
+      },
+      {
+        "step": 2,
+        "line_index": 2184,
+        "fraction": 0.751
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 0,
+    "target_tokens": 64000,
+    "actual_tokens": 72213,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 2.69411301612854,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1444,
+        "fraction": 0.249
+      },
+      {
+        "step": 1,
+        "line_index": 2901,
+        "fraction": 0.5
+      },
+      {
+        "step": 2,
+        "line_index": 4347,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 0,
+    "target_tokens": 128000,
+    "actual_tokens": 112120,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 4.114781141281128,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 2237,
+        "fraction": 0.249
+      },
+      {
+        "step": 1,
+        "line_index": 4498,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 6729,
+        "fraction": 0.749
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 1,
+    "target_tokens": null,
+    "actual_tokens": 162,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.6705999374389648
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 1,
+    "target_tokens": 500,
+    "actual_tokens": 608,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.5772700309753418,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 19,
+        "fraction": 0.317
+      },
+      {
+        "step": 1,
+        "line_index": 32,
+        "fraction": 0.533
+      },
+      {
+        "step": 2,
+        "line_index": 44,
+        "fraction": 0.733
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 1,
+    "target_tokens": 2000,
+    "actual_tokens": 2300,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.5662541389465332,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 52,
+        "fraction": 0.252
+      },
+      {
+        "step": 1,
+        "line_index": 102,
+        "fraction": 0.495
+      },
+      {
+        "step": 2,
+        "line_index": 154,
+        "fraction": 0.748
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 1,
+    "target_tokens": 8000,
+    "actual_tokens": 9109,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.0057899951934814,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 194,
+        "fraction": 0.257
+      },
+      {
+        "step": 1,
+        "line_index": 380,
+        "fraction": 0.504
+      },
+      {
+        "step": 2,
+        "line_index": 567,
+        "fraction": 0.752
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 1,
+    "target_tokens": 32000,
+    "actual_tokens": 36105,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.6278667449951172,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 733,
+        "fraction": 0.253
+      },
+      {
+        "step": 1,
+        "line_index": 1454,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 2179,
+        "fraction": 0.751
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 1,
+    "target_tokens": 64000,
+    "actual_tokens": 72113,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 2.7042088508605957,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1425,
+        "fraction": 0.248
+      },
+      {
+        "step": 1,
+        "line_index": 2863,
+        "fraction": 0.497
+      },
+      {
+        "step": 2,
+        "line_index": 4312,
+        "fraction": 0.749
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 1,
+    "target_tokens": 128000,
+    "actual_tokens": 112883,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 3.4902820587158203,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 2231,
+        "fraction": 0.248
+      },
+      {
+        "step": 1,
+        "line_index": 4487,
+        "fraction": 0.498
+      },
+      {
+        "step": 2,
+        "line_index": 6758,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 2,
+    "target_tokens": null,
+    "actual_tokens": 162,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.5708661079406738
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 2,
+    "target_tokens": 500,
+    "actual_tokens": 604,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 2.928835153579712,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 18,
+        "fraction": 0.29
+      },
+      {
+        "step": 1,
+        "line_index": 31,
+        "fraction": 0.5
+      },
+      {
+        "step": 2,
+        "line_index": 46,
+        "fraction": 0.742
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 2,
+    "target_tokens": 2000,
+    "actual_tokens": 2391,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.5755810737609863,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 57,
+        "fraction": 0.245
+      },
+      {
+        "step": 1,
+        "line_index": 118,
+        "fraction": 0.506
+      },
+      {
+        "step": 2,
+        "line_index": 180,
+        "fraction": 0.773
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 2,
+    "target_tokens": 8000,
+    "actual_tokens": 9131,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.7703778743743896,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 195,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 392,
+        "fraction": 0.505
+      },
+      {
+        "step": 2,
+        "line_index": 587,
+        "fraction": 0.756
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 2,
+    "target_tokens": 32000,
+    "actual_tokens": 36135,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.4521198272705078,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 734,
+        "fraction": 0.252
+      },
+      {
+        "step": 1,
+        "line_index": 1468,
+        "fraction": 0.504
+      },
+      {
+        "step": 2,
+        "line_index": 2197,
+        "fraction": 0.754
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 2,
+    "target_tokens": 64000,
+    "actual_tokens": 72193,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 3.5539538860321045,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1451,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 2897,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 4337,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 2,
+    "target_tokens": 128000,
+    "actual_tokens": 110493,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 5.255780220031738,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 2225,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 4432,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 6642,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 3,
+    "target_tokens": null,
+    "actual_tokens": 162,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.6284117698669434
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 3,
+    "target_tokens": 500,
+    "actual_tokens": 623,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.6367480754852295,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 20,
+        "fraction": 0.312
+      },
+      {
+        "step": 1,
+        "line_index": 34,
+        "fraction": 0.531
+      },
+      {
+        "step": 2,
+        "line_index": 49,
+        "fraction": 0.766
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 3,
+    "target_tokens": 2000,
+    "actual_tokens": 2311,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.5474989414215088,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 50,
+        "fraction": 0.24
+      },
+      {
+        "step": 1,
+        "line_index": 101,
+        "fraction": 0.486
+      },
+      {
+        "step": 2,
+        "line_index": 154,
+        "fraction": 0.74
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 3,
+    "target_tokens": 8000,
+    "actual_tokens": 9076,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 1.0079970359802246,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 188,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 373,
+        "fraction": 0.498
+      },
+      {
+        "step": 2,
+        "line_index": 558,
+        "fraction": 0.745
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 3,
+    "target_tokens": 32000,
+    "actual_tokens": 36126,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.5380232334136963,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 738,
+        "fraction": 0.252
+      },
+      {
+        "step": 1,
+        "line_index": 1461,
+        "fraction": 0.499
+      },
+      {
+        "step": 2,
+        "line_index": 2189,
+        "fraction": 0.748
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 3,
+    "target_tokens": 64000,
+    "actual_tokens": 72125,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 2.4021799564361572,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1455,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 2891,
+        "fraction": 0.499
+      },
+      {
+        "step": 2,
+        "line_index": 4340,
+        "fraction": 0.749
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 3,
+    "target_tokens": 128000,
+    "actual_tokens": 111103,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 4.075135946273804,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 2226,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 4437,
+        "fraction": 0.5
+      },
+      {
+        "step": 2,
+        "line_index": 6662,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 4,
+    "target_tokens": null,
+    "actual_tokens": 162,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.8512799739837646
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 4,
+    "target_tokens": 500,
+    "actual_tokens": 586,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.4709000587463379,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 14,
+        "fraction": 0.246
+      },
+      {
+        "step": 1,
+        "line_index": 27,
+        "fraction": 0.474
+      },
+      {
+        "step": 2,
+        "line_index": 42,
+        "fraction": 0.737
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 4,
+    "target_tokens": 2000,
+    "actual_tokens": 2371,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 1.2087609767913818,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 58,
+        "fraction": 0.26
+      },
+      {
+        "step": 1,
+        "line_index": 114,
+        "fraction": 0.511
+      },
+      {
+        "step": 2,
+        "line_index": 169,
+        "fraction": 0.758
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 4,
+    "target_tokens": 8000,
+    "actual_tokens": 9123,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.7205302715301514,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 187,
+        "fraction": 0.248
+      },
+      {
+        "step": 1,
+        "line_index": 376,
+        "fraction": 0.498
+      },
+      {
+        "step": 2,
+        "line_index": 569,
+        "fraction": 0.754
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 4,
+    "target_tokens": 32000,
+    "actual_tokens": 36152,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.6902940273284912,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 721,
+        "fraction": 0.248
+      },
+      {
+        "step": 1,
+        "line_index": 1459,
+        "fraction": 0.502
+      },
+      {
+        "step": 2,
+        "line_index": 2174,
+        "fraction": 0.749
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 4,
+    "target_tokens": 64000,
+    "actual_tokens": 72150,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 2.7694451808929443,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1449,
+        "fraction": 0.25
+      },
+      {
+        "step": 1,
+        "line_index": 2898,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 4336,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s1_kitchen_inventory",
+    "signal_family": "S1",
+    "seed": 4,
+    "target_tokens": 128000,
+    "actual_tokens": 117818,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 3.7653589248657227,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 2356,
+        "fraction": 0.25
+      },
+      {
+        "step": 1,
+        "line_index": 4716,
+        "fraction": 0.5
+      },
+      {
+        "step": 2,
+        "line_index": 7068,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 0,
+    "target_tokens": null,
+    "actual_tokens": 182,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.5772826671600342
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 0,
+    "target_tokens": 500,
+    "actual_tokens": 575,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 1.0083599090576172,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 14,
+        "fraction": 0.241
+      },
+      {
+        "step": 1,
+        "line_index": 29,
+        "fraction": 0.5
+      },
+      {
+        "step": 2,
+        "line_index": 42,
+        "fraction": 0.724
+      },
+      {
+        "step": 3,
+        "line_index": 50,
+        "fraction": 0.862
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 0,
+    "target_tokens": 2000,
+    "actual_tokens": 2312,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.7812590599060059,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 43,
+        "fraction": 0.195
+      },
+      {
+        "step": 1,
+        "line_index": 90,
+        "fraction": 0.409
+      },
+      {
+        "step": 2,
+        "line_index": 136,
+        "fraction": 0.618
+      },
+      {
+        "step": 3,
+        "line_index": 177,
+        "fraction": 0.805
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 0,
+    "target_tokens": 8000,
+    "actual_tokens": 9090,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 1.8046579360961914,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 155,
+        "fraction": 0.204
+      },
+      {
+        "step": 1,
+        "line_index": 302,
+        "fraction": 0.397
+      },
+      {
+        "step": 2,
+        "line_index": 450,
+        "fraction": 0.591
+      },
+      {
+        "step": 3,
+        "line_index": 605,
+        "fraction": 0.795
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 0,
+    "target_tokens": 32000,
+    "actual_tokens": 36108,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 1.626702070236206,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 581,
+        "fraction": 0.201
+      },
+      {
+        "step": 1,
+        "line_index": 1166,
+        "fraction": 0.402
+      },
+      {
+        "step": 2,
+        "line_index": 1739,
+        "fraction": 0.6
+      },
+      {
+        "step": 3,
+        "line_index": 2318,
+        "fraction": 0.8
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 0,
+    "target_tokens": 64000,
+    "actual_tokens": 72188,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 2.758354902267456,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1156,
+        "fraction": 0.2
+      },
+      {
+        "step": 1,
+        "line_index": 2322,
+        "fraction": 0.401
+      },
+      {
+        "step": 2,
+        "line_index": 3484,
+        "fraction": 0.602
+      },
+      {
+        "step": 3,
+        "line_index": 4628,
+        "fraction": 0.8
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 0,
+    "target_tokens": 128000,
+    "actual_tokens": 112009,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 3.861691951751709,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1794,
+        "fraction": 0.2
+      },
+      {
+        "step": 1,
+        "line_index": 3600,
+        "fraction": 0.402
+      },
+      {
+        "step": 2,
+        "line_index": 5390,
+        "fraction": 0.601
+      },
+      {
+        "step": 3,
+        "line_index": 7172,
+        "fraction": 0.8
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 1,
+    "target_tokens": null,
+    "actual_tokens": 182,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.7120649814605713
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 1,
+    "target_tokens": 500,
+    "actual_tokens": 597,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 1.2108139991760254,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 12,
+        "fraction": 0.214
+      },
+      {
+        "step": 1,
+        "line_index": 25,
+        "fraction": 0.446
+      },
+      {
+        "step": 2,
+        "line_index": 39,
+        "fraction": 0.696
+      },
+      {
+        "step": 3,
+        "line_index": 47,
+        "fraction": 0.839
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 1,
+    "target_tokens": 2000,
+    "actual_tokens": 2306,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.5508930683135986,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 37,
+        "fraction": 0.193
+      },
+      {
+        "step": 1,
+        "line_index": 75,
+        "fraction": 0.391
+      },
+      {
+        "step": 2,
+        "line_index": 114,
+        "fraction": 0.594
+      },
+      {
+        "step": 3,
+        "line_index": 153,
+        "fraction": 0.797
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 1,
+    "target_tokens": 8000,
+    "actual_tokens": 9088,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.7835922241210938,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 145,
+        "fraction": 0.196
+      },
+      {
+        "step": 1,
+        "line_index": 294,
+        "fraction": 0.397
+      },
+      {
+        "step": 2,
+        "line_index": 441,
+        "fraction": 0.596
+      },
+      {
+        "step": 3,
+        "line_index": 591,
+        "fraction": 0.799
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 1,
+    "target_tokens": 32000,
+    "actual_tokens": 36057,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 4.839794874191284,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 574,
+        "fraction": 0.199
+      },
+      {
+        "step": 1,
+        "line_index": 1140,
+        "fraction": 0.396
+      },
+      {
+        "step": 2,
+        "line_index": 1720,
+        "fraction": 0.597
+      },
+      {
+        "step": 3,
+        "line_index": 2305,
+        "fraction": 0.8
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 1,
+    "target_tokens": 64000,
+    "actual_tokens": 72066,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 2.991231918334961,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1150,
+        "fraction": 0.201
+      },
+      {
+        "step": 1,
+        "line_index": 2289,
+        "fraction": 0.399
+      },
+      {
+        "step": 2,
+        "line_index": 3437,
+        "fraction": 0.6
+      },
+      {
+        "step": 3,
+        "line_index": 4595,
+        "fraction": 0.802
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 1,
+    "target_tokens": 128000,
+    "actual_tokens": 111987,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 3.9725799560546875,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1779,
+        "fraction": 0.199
+      },
+      {
+        "step": 1,
+        "line_index": 3556,
+        "fraction": 0.399
+      },
+      {
+        "step": 2,
+        "line_index": 5344,
+        "fraction": 0.599
+      },
+      {
+        "step": 3,
+        "line_index": 7138,
+        "fraction": 0.8
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 2,
+    "target_tokens": null,
+    "actual_tokens": 182,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.5422141551971436
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 2,
+    "target_tokens": 500,
+    "actual_tokens": 576,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.8159990310668945,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 11,
+        "fraction": 0.193
+      },
+      {
+        "step": 1,
+        "line_index": 26,
+        "fraction": 0.456
+      },
+      {
+        "step": 2,
+        "line_index": 41,
+        "fraction": 0.719
+      },
+      {
+        "step": 3,
+        "line_index": 49,
+        "fraction": 0.86
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 2,
+    "target_tokens": 2000,
+    "actual_tokens": 2355,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.6716010570526123,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 44,
+        "fraction": 0.197
+      },
+      {
+        "step": 1,
+        "line_index": 92,
+        "fraction": 0.413
+      },
+      {
+        "step": 2,
+        "line_index": 141,
+        "fraction": 0.632
+      },
+      {
+        "step": 3,
+        "line_index": 185,
+        "fraction": 0.83
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 2,
+    "target_tokens": 8000,
+    "actual_tokens": 9116,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.872302770614624,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 153,
+        "fraction": 0.2
+      },
+      {
+        "step": 1,
+        "line_index": 307,
+        "fraction": 0.402
+      },
+      {
+        "step": 2,
+        "line_index": 465,
+        "fraction": 0.609
+      },
+      {
+        "step": 3,
+        "line_index": 616,
+        "fraction": 0.806
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 2,
+    "target_tokens": 32000,
+    "actual_tokens": 36145,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 1.8995962142944336,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 582,
+        "fraction": 0.201
+      },
+      {
+        "step": 1,
+        "line_index": 1154,
+        "fraction": 0.398
+      },
+      {
+        "step": 2,
+        "line_index": 1739,
+        "fraction": 0.599
+      },
+      {
+        "step": 3,
+        "line_index": 2317,
+        "fraction": 0.799
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 2,
+    "target_tokens": 64000,
+    "actual_tokens": 72203,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 3.4708189964294434,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1153,
+        "fraction": 0.2
+      },
+      {
+        "step": 1,
+        "line_index": 2296,
+        "fraction": 0.398
+      },
+      {
+        "step": 2,
+        "line_index": 3455,
+        "fraction": 0.599
+      },
+      {
+        "step": 3,
+        "line_index": 4612,
+        "fraction": 0.799
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 2,
+    "target_tokens": 128000,
+    "actual_tokens": 109414,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 3.5157971382141113,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1745,
+        "fraction": 0.199
+      },
+      {
+        "step": 1,
+        "line_index": 3480,
+        "fraction": 0.398
+      },
+      {
+        "step": 2,
+        "line_index": 5240,
+        "fraction": 0.599
+      },
+      {
+        "step": 3,
+        "line_index": 7000,
+        "fraction": 0.8
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 3,
+    "target_tokens": null,
+    "actual_tokens": 182,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.7978842258453369
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 3,
+    "target_tokens": 500,
+    "actual_tokens": 586,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.9251067638397217,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 13,
+        "fraction": 0.22
+      },
+      {
+        "step": 1,
+        "line_index": 28,
+        "fraction": 0.475
+      },
+      {
+        "step": 2,
+        "line_index": 43,
+        "fraction": 0.729
+      },
+      {
+        "step": 3,
+        "line_index": 50,
+        "fraction": 0.847
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 3,
+    "target_tokens": 2000,
+    "actual_tokens": 2331,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.6826150417327881,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 45,
+        "fraction": 0.215
+      },
+      {
+        "step": 1,
+        "line_index": 91,
+        "fraction": 0.435
+      },
+      {
+        "step": 2,
+        "line_index": 133,
+        "fraction": 0.636
+      },
+      {
+        "step": 3,
+        "line_index": 168,
+        "fraction": 0.804
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 3,
+    "target_tokens": 8000,
+    "actual_tokens": 9096,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.8645989894866943,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 153,
+        "fraction": 0.204
+      },
+      {
+        "step": 1,
+        "line_index": 303,
+        "fraction": 0.404
+      },
+      {
+        "step": 2,
+        "line_index": 457,
+        "fraction": 0.609
+      },
+      {
+        "step": 3,
+        "line_index": 604,
+        "fraction": 0.805
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 3,
+    "target_tokens": 32000,
+    "actual_tokens": 36077,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 1.7560977935791016,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 595,
+        "fraction": 0.204
+      },
+      {
+        "step": 1,
+        "line_index": 1183,
+        "fraction": 0.405
+      },
+      {
+        "step": 2,
+        "line_index": 1769,
+        "fraction": 0.606
+      },
+      {
+        "step": 3,
+        "line_index": 2346,
+        "fraction": 0.803
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 3,
+    "target_tokens": 64000,
+    "actual_tokens": 72145,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 2.474199056625366,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1180,
+        "fraction": 0.204
+      },
+      {
+        "step": 1,
+        "line_index": 2334,
+        "fraction": 0.403
+      },
+      {
+        "step": 2,
+        "line_index": 3491,
+        "fraction": 0.602
+      },
+      {
+        "step": 3,
+        "line_index": 4643,
+        "fraction": 0.801
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 3,
+    "target_tokens": 128000,
+    "actual_tokens": 111123,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 6.803903102874756,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1800,
+        "fraction": 0.203
+      },
+      {
+        "step": 1,
+        "line_index": 3581,
+        "fraction": 0.403
+      },
+      {
+        "step": 2,
+        "line_index": 5348,
+        "fraction": 0.602
+      },
+      {
+        "step": 3,
+        "line_index": 7116,
+        "fraction": 0.801
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 4,
+    "target_tokens": null,
+    "actual_tokens": 182,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.5162172317504883
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 4,
+    "target_tokens": 500,
+    "actual_tokens": 607,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.7165470123291016,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 14,
+        "fraction": 0.237
+      },
+      {
+        "step": 1,
+        "line_index": 27,
+        "fraction": 0.458
+      },
+      {
+        "step": 2,
+        "line_index": 42,
+        "fraction": 0.712
+      },
+      {
+        "step": 3,
+        "line_index": 50,
+        "fraction": 0.847
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 4,
+    "target_tokens": 2000,
+    "actual_tokens": 2321,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 1.148024082183838,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 46,
+        "fraction": 0.213
+      },
+      {
+        "step": 1,
+        "line_index": 92,
+        "fraction": 0.426
+      },
+      {
+        "step": 2,
+        "line_index": 134,
+        "fraction": 0.62
+      },
+      {
+        "step": 3,
+        "line_index": 173,
+        "fraction": 0.801
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 4,
+    "target_tokens": 8000,
+    "actual_tokens": 9061,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 0.6924667358398438,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 148,
+        "fraction": 0.198
+      },
+      {
+        "step": 1,
+        "line_index": 298,
+        "fraction": 0.399
+      },
+      {
+        "step": 2,
+        "line_index": 451,
+        "fraction": 0.604
+      },
+      {
+        "step": 3,
+        "line_index": 593,
+        "fraction": 0.794
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 4,
+    "target_tokens": 32000,
+    "actual_tokens": 36126,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 2.4448256492614746,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 589,
+        "fraction": 0.202
+      },
+      {
+        "step": 1,
+        "line_index": 1180,
+        "fraction": 0.405
+      },
+      {
+        "step": 2,
+        "line_index": 1760,
+        "fraction": 0.605
+      },
+      {
+        "step": 3,
+        "line_index": 2332,
+        "fraction": 0.801
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 4,
+    "target_tokens": 64000,
+    "actual_tokens": 72150,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 2.359616994857788,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1173,
+        "fraction": 0.203
+      },
+      {
+        "step": 1,
+        "line_index": 2332,
+        "fraction": 0.403
+      },
+      {
+        "step": 2,
+        "line_index": 3484,
+        "fraction": 0.602
+      },
+      {
+        "step": 3,
+        "line_index": 4638,
+        "fraction": 0.801
+      }
+    ]
+  },
+  {
+    "signal_id": "s3_permit_to_occupancy",
+    "signal_family": "S3",
+    "seed": 4,
+    "target_tokens": 128000,
+    "actual_tokens": 120624,
+    "ground_truth": "true",
+    "model_output": "false",
+    "correct": false,
+    "failure_type": "wrong_answer",
+    "elapsed_s": 3.5828211307525635,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1947,
+        "fraction": 0.202
+      },
+      {
+        "step": 1,
+        "line_index": 3884,
+        "fraction": 0.403
+      },
+      {
+        "step": 2,
+        "line_index": 5811,
+        "fraction": 0.603
+      },
+      {
+        "step": 3,
+        "line_index": 7737,
+        "fraction": 0.802
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 0,
+    "target_tokens": null,
+    "actual_tokens": 166,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.6998999118804932
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 0,
+    "target_tokens": 500,
+    "actual_tokens": 611,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 2.363887071609497,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 20,
+        "fraction": 0.312
+      },
+      {
+        "step": 1,
+        "line_index": 35,
+        "fraction": 0.547
+      },
+      {
+        "step": 2,
+        "line_index": 48,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 0,
+    "target_tokens": 2000,
+    "actual_tokens": 2376,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.6526079177856445,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 61,
+        "fraction": 0.27
+      },
+      {
+        "step": 1,
+        "line_index": 122,
+        "fraction": 0.54
+      },
+      {
+        "step": 2,
+        "line_index": 173,
+        "fraction": 0.765
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 0,
+    "target_tokens": 8000,
+    "actual_tokens": 9074,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.198685884475708,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 195,
+        "fraction": 0.257
+      },
+      {
+        "step": 1,
+        "line_index": 385,
+        "fraction": 0.507
+      },
+      {
+        "step": 2,
+        "line_index": 575,
+        "fraction": 0.757
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 0,
+    "target_tokens": 32000,
+    "actual_tokens": 36092,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.7369379997253418,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 727,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 1451,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 2177,
+        "fraction": 0.752
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 0,
+    "target_tokens": 64000,
+    "actual_tokens": 72172,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 3.155336856842041,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1444,
+        "fraction": 0.25
+      },
+      {
+        "step": 1,
+        "line_index": 2896,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 4346,
+        "fraction": 0.752
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 0,
+    "target_tokens": 128000,
+    "actual_tokens": 111993,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 3.635685920715332,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 2237,
+        "fraction": 0.25
+      },
+      {
+        "step": 1,
+        "line_index": 4493,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 6722,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 1,
+    "target_tokens": null,
+    "actual_tokens": 166,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.6561388969421387
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 1,
+    "target_tokens": 500,
+    "actual_tokens": 581,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.7214510440826416,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 13,
+        "fraction": 0.236
+      },
+      {
+        "step": 1,
+        "line_index": 26,
+        "fraction": 0.473
+      },
+      {
+        "step": 2,
+        "line_index": 39,
+        "fraction": 0.709
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 1,
+    "target_tokens": 2000,
+    "actual_tokens": 2290,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.9153990745544434,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 48,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 100,
+        "fraction": 0.524
+      },
+      {
+        "step": 2,
+        "line_index": 143,
+        "fraction": 0.749
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 1,
+    "target_tokens": 8000,
+    "actual_tokens": 9072,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.9838509559631348,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 186,
+        "fraction": 0.252
+      },
+      {
+        "step": 1,
+        "line_index": 372,
+        "fraction": 0.503
+      },
+      {
+        "step": 2,
+        "line_index": 555,
+        "fraction": 0.751
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 1,
+    "target_tokens": 32000,
+    "actual_tokens": 36123,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.7210547924041748,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 722,
+        "fraction": 0.25
+      },
+      {
+        "step": 1,
+        "line_index": 1447,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 2166,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 1,
+    "target_tokens": 64000,
+    "actual_tokens": 72050,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 3.003715991973877,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1438,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 2887,
+        "fraction": 0.504
+      },
+      {
+        "step": 2,
+        "line_index": 4319,
+        "fraction": 0.754
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 1,
+    "target_tokens": 128000,
+    "actual_tokens": 111971,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 4.54496169090271,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 2243,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 4488,
+        "fraction": 0.503
+      },
+      {
+        "step": 2,
+        "line_index": 6711,
+        "fraction": 0.752
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 2,
+    "target_tokens": null,
+    "actual_tokens": 166,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.6521031856536865
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 2,
+    "target_tokens": 500,
+    "actual_tokens": 608,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.6132960319519043,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 18,
+        "fraction": 0.29
+      },
+      {
+        "step": 1,
+        "line_index": 31,
+        "fraction": 0.5
+      },
+      {
+        "step": 2,
+        "line_index": 46,
+        "fraction": 0.742
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 2,
+    "target_tokens": 2000,
+    "actual_tokens": 2339,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 2.0325002670288086,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 57,
+        "fraction": 0.257
+      },
+      {
+        "step": 1,
+        "line_index": 115,
+        "fraction": 0.518
+      },
+      {
+        "step": 2,
+        "line_index": 168,
+        "fraction": 0.757
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 2,
+    "target_tokens": 8000,
+    "actual_tokens": 9100,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.381667137145996,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 192,
+        "fraction": 0.252
+      },
+      {
+        "step": 1,
+        "line_index": 382,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 578,
+        "fraction": 0.758
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 2,
+    "target_tokens": 32000,
+    "actual_tokens": 36129,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 3.5693411827087402,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 731,
+        "fraction": 0.252
+      },
+      {
+        "step": 1,
+        "line_index": 1445,
+        "fraction": 0.498
+      },
+      {
+        "step": 2,
+        "line_index": 2174,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 2,
+    "target_tokens": 64000,
+    "actual_tokens": 72187,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 2.654217004776001,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1442,
+        "fraction": 0.25
+      },
+      {
+        "step": 1,
+        "line_index": 2893,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 4339,
+        "fraction": 0.752
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 2,
+    "target_tokens": 128000,
+    "actual_tokens": 109398,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 3.449007749557495,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 2186,
+        "fraction": 0.25
+      },
+      {
+        "step": 1,
+        "line_index": 4375,
+        "fraction": 0.5
+      },
+      {
+        "step": 2,
+        "line_index": 6577,
+        "fraction": 0.751
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 3,
+    "target_tokens": null,
+    "actual_tokens": 166,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.7606430053710938
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 3,
+    "target_tokens": 500,
+    "actual_tokens": 629,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.5112922191619873,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 20,
+        "fraction": 0.312
+      },
+      {
+        "step": 1,
+        "line_index": 34,
+        "fraction": 0.531
+      },
+      {
+        "step": 2,
+        "line_index": 49,
+        "fraction": 0.766
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 3,
+    "target_tokens": 2000,
+    "actual_tokens": 2315,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.6539280414581299,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 50,
+        "fraction": 0.24
+      },
+      {
+        "step": 1,
+        "line_index": 101,
+        "fraction": 0.486
+      },
+      {
+        "step": 2,
+        "line_index": 154,
+        "fraction": 0.74
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 3,
+    "target_tokens": 8000,
+    "actual_tokens": 9080,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.0945672988891602,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 188,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 373,
+        "fraction": 0.498
+      },
+      {
+        "step": 2,
+        "line_index": 558,
+        "fraction": 0.745
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 3,
+    "target_tokens": 32000,
+    "actual_tokens": 36130,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.6561522483825684,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 738,
+        "fraction": 0.252
+      },
+      {
+        "step": 1,
+        "line_index": 1461,
+        "fraction": 0.499
+      },
+      {
+        "step": 2,
+        "line_index": 2189,
+        "fraction": 0.748
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 3,
+    "target_tokens": 64000,
+    "actual_tokens": 72129,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 2.7324459552764893,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1455,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 2891,
+        "fraction": 0.499
+      },
+      {
+        "step": 2,
+        "line_index": 4340,
+        "fraction": 0.749
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 3,
+    "target_tokens": 128000,
+    "actual_tokens": 111107,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 4.253076791763306,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 2226,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 4437,
+        "fraction": 0.5
+      },
+      {
+        "step": 2,
+        "line_index": 6662,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 4,
+    "target_tokens": null,
+    "actual_tokens": 166,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.7832660675048828
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 4,
+    "target_tokens": 500,
+    "actual_tokens": 591,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.5246949195861816,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 14,
+        "fraction": 0.241
+      },
+      {
+        "step": 1,
+        "line_index": 27,
+        "fraction": 0.466
+      },
+      {
+        "step": 2,
+        "line_index": 42,
+        "fraction": 0.724
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 4,
+    "target_tokens": 2000,
+    "actual_tokens": 2305,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.6316688060760498,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 54,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 109,
+        "fraction": 0.507
+      },
+      {
+        "step": 2,
+        "line_index": 163,
+        "fraction": 0.758
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 4,
+    "target_tokens": 8000,
+    "actual_tokens": 9045,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.0777487754821777,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 192,
+        "fraction": 0.257
+      },
+      {
+        "step": 1,
+        "line_index": 381,
+        "fraction": 0.511
+      },
+      {
+        "step": 2,
+        "line_index": 566,
+        "fraction": 0.759
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 4,
+    "target_tokens": 32000,
+    "actual_tokens": 36110,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 2.133732318878174,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 732,
+        "fraction": 0.252
+      },
+      {
+        "step": 1,
+        "line_index": 1451,
+        "fraction": 0.499
+      },
+      {
+        "step": 2,
+        "line_index": 2182,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 4,
+    "target_tokens": 64000,
+    "actual_tokens": 72196,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 2.547775983810425,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1450,
+        "fraction": 0.25
+      },
+      {
+        "step": 1,
+        "line_index": 2899,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 4345,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_account_revoked",
+    "signal_family": "S4",
+    "seed": 4,
+    "target_tokens": 128000,
+    "actual_tokens": 120608,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 3.775754928588867,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 2409,
+        "fraction": 0.25
+      },
+      {
+        "step": 1,
+        "line_index": 4812,
+        "fraction": 0.499
+      },
+      {
+        "step": 2,
+        "line_index": 7226,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 0,
+    "target_tokens": null,
+    "actual_tokens": 167,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.5381231307983398
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 0,
+    "target_tokens": 500,
+    "actual_tokens": 612,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.821882963180542,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 20,
+        "fraction": 0.312
+      },
+      {
+        "step": 1,
+        "line_index": 35,
+        "fraction": 0.547
+      },
+      {
+        "step": 2,
+        "line_index": 48,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 0,
+    "target_tokens": 2000,
+    "actual_tokens": 2297,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.7576110363006592,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 61,
+        "fraction": 0.279
+      },
+      {
+        "step": 1,
+        "line_index": 115,
+        "fraction": 0.525
+      },
+      {
+        "step": 2,
+        "line_index": 166,
+        "fraction": 0.758
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 0,
+    "target_tokens": 8000,
+    "actual_tokens": 9075,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.0236430168151855,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 195,
+        "fraction": 0.257
+      },
+      {
+        "step": 1,
+        "line_index": 385,
+        "fraction": 0.507
+      },
+      {
+        "step": 2,
+        "line_index": 575,
+        "fraction": 0.757
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 0,
+    "target_tokens": 32000,
+    "actual_tokens": 36093,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.5556929111480713,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 727,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 1451,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 2177,
+        "fraction": 0.752
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 0,
+    "target_tokens": 64000,
+    "actual_tokens": 72173,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 2.2354371547698975,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1444,
+        "fraction": 0.25
+      },
+      {
+        "step": 1,
+        "line_index": 2896,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 4346,
+        "fraction": 0.752
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 0,
+    "target_tokens": 128000,
+    "actual_tokens": 111994,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 3.3260908126831055,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 2237,
+        "fraction": 0.25
+      },
+      {
+        "step": 1,
+        "line_index": 4493,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 6722,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 1,
+    "target_tokens": null,
+    "actual_tokens": 167,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.100947380065918
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 1,
+    "target_tokens": 500,
+    "actual_tokens": 582,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.5120720863342285,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 13,
+        "fraction": 0.236
+      },
+      {
+        "step": 1,
+        "line_index": 26,
+        "fraction": 0.473
+      },
+      {
+        "step": 2,
+        "line_index": 39,
+        "fraction": 0.709
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 1,
+    "target_tokens": 2000,
+    "actual_tokens": 2291,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.5956411361694336,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 48,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 100,
+        "fraction": 0.524
+      },
+      {
+        "step": 2,
+        "line_index": 143,
+        "fraction": 0.749
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 1,
+    "target_tokens": 8000,
+    "actual_tokens": 9073,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.9901087284088135,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 186,
+        "fraction": 0.252
+      },
+      {
+        "step": 1,
+        "line_index": 372,
+        "fraction": 0.503
+      },
+      {
+        "step": 2,
+        "line_index": 555,
+        "fraction": 0.751
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 1,
+    "target_tokens": 32000,
+    "actual_tokens": 36124,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.480858325958252,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 722,
+        "fraction": 0.25
+      },
+      {
+        "step": 1,
+        "line_index": 1447,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 2166,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 1,
+    "target_tokens": 64000,
+    "actual_tokens": 72051,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 2.5476222038269043,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1438,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 2887,
+        "fraction": 0.504
+      },
+      {
+        "step": 2,
+        "line_index": 4319,
+        "fraction": 0.754
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 1,
+    "target_tokens": 128000,
+    "actual_tokens": 111972,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 5.66162896156311,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 2243,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 4488,
+        "fraction": 0.503
+      },
+      {
+        "step": 2,
+        "line_index": 6711,
+        "fraction": 0.752
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 2,
+    "target_tokens": null,
+    "actual_tokens": 167,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.7824299335479736
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 2,
+    "target_tokens": 500,
+    "actual_tokens": 609,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.5756809711456299,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 18,
+        "fraction": 0.29
+      },
+      {
+        "step": 1,
+        "line_index": 31,
+        "fraction": 0.5
+      },
+      {
+        "step": 2,
+        "line_index": 46,
+        "fraction": 0.742
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 2,
+    "target_tokens": 2000,
+    "actual_tokens": 2340,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.6956450939178467,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 57,
+        "fraction": 0.257
+      },
+      {
+        "step": 1,
+        "line_index": 115,
+        "fraction": 0.518
+      },
+      {
+        "step": 2,
+        "line_index": 168,
+        "fraction": 0.757
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 2,
+    "target_tokens": 8000,
+    "actual_tokens": 9101,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.0300190448760986,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 192,
+        "fraction": 0.252
+      },
+      {
+        "step": 1,
+        "line_index": 382,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 578,
+        "fraction": 0.758
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 2,
+    "target_tokens": 32000,
+    "actual_tokens": 36130,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 2.3943958282470703,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 731,
+        "fraction": 0.252
+      },
+      {
+        "step": 1,
+        "line_index": 1445,
+        "fraction": 0.498
+      },
+      {
+        "step": 2,
+        "line_index": 2174,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 2,
+    "target_tokens": 64000,
+    "actual_tokens": 72188,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 3.0709948539733887,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1442,
+        "fraction": 0.25
+      },
+      {
+        "step": 1,
+        "line_index": 2893,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 4339,
+        "fraction": 0.752
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 2,
+    "target_tokens": 128000,
+    "actual_tokens": 109399,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 7.683957099914551,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 2186,
+        "fraction": 0.25
+      },
+      {
+        "step": 1,
+        "line_index": 4375,
+        "fraction": 0.5
+      },
+      {
+        "step": 2,
+        "line_index": 6577,
+        "fraction": 0.751
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 3,
+    "target_tokens": null,
+    "actual_tokens": 167,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.6014289855957031
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 3,
+    "target_tokens": 500,
+    "actual_tokens": 630,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.310802936553955,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 20,
+        "fraction": 0.312
+      },
+      {
+        "step": 1,
+        "line_index": 34,
+        "fraction": 0.531
+      },
+      {
+        "step": 2,
+        "line_index": 49,
+        "fraction": 0.766
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 3,
+    "target_tokens": 2000,
+    "actual_tokens": 2316,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.63913893699646,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 50,
+        "fraction": 0.24
+      },
+      {
+        "step": 1,
+        "line_index": 101,
+        "fraction": 0.486
+      },
+      {
+        "step": 2,
+        "line_index": 154,
+        "fraction": 0.74
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 3,
+    "target_tokens": 8000,
+    "actual_tokens": 9081,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.495365858078003,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 188,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 373,
+        "fraction": 0.498
+      },
+      {
+        "step": 2,
+        "line_index": 558,
+        "fraction": 0.745
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 3,
+    "target_tokens": 32000,
+    "actual_tokens": 36131,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.7335450649261475,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 738,
+        "fraction": 0.252
+      },
+      {
+        "step": 1,
+        "line_index": 1461,
+        "fraction": 0.499
+      },
+      {
+        "step": 2,
+        "line_index": 2189,
+        "fraction": 0.748
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 3,
+    "target_tokens": 64000,
+    "actual_tokens": 72130,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 2.457300901412964,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1455,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 2891,
+        "fraction": 0.499
+      },
+      {
+        "step": 2,
+        "line_index": 4340,
+        "fraction": 0.749
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 3,
+    "target_tokens": 128000,
+    "actual_tokens": 111108,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 3.7006139755249023,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 2226,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 4437,
+        "fraction": 0.5
+      },
+      {
+        "step": 2,
+        "line_index": 6662,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 4,
+    "target_tokens": null,
+    "actual_tokens": 167,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.8135769367218018
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 4,
+    "target_tokens": 500,
+    "actual_tokens": 592,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.8656148910522461,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 14,
+        "fraction": 0.241
+      },
+      {
+        "step": 1,
+        "line_index": 27,
+        "fraction": 0.466
+      },
+      {
+        "step": 2,
+        "line_index": 42,
+        "fraction": 0.724
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 4,
+    "target_tokens": 2000,
+    "actual_tokens": 2306,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 1.123175859451294,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 54,
+        "fraction": 0.251
+      },
+      {
+        "step": 1,
+        "line_index": 109,
+        "fraction": 0.507
+      },
+      {
+        "step": 2,
+        "line_index": 163,
+        "fraction": 0.758
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 4,
+    "target_tokens": 8000,
+    "actual_tokens": 9046,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 0.8354761600494385,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 192,
+        "fraction": 0.257
+      },
+      {
+        "step": 1,
+        "line_index": 381,
+        "fraction": 0.511
+      },
+      {
+        "step": 2,
+        "line_index": 566,
+        "fraction": 0.759
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 4,
+    "target_tokens": 32000,
+    "actual_tokens": 36111,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 2.314110279083252,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 732,
+        "fraction": 0.252
+      },
+      {
+        "step": 1,
+        "line_index": 1451,
+        "fraction": 0.499
+      },
+      {
+        "step": 2,
+        "line_index": 2182,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 4,
+    "target_tokens": 64000,
+    "actual_tokens": 72197,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 2.570288896560669,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 1450,
+        "fraction": 0.25
+      },
+      {
+        "step": 1,
+        "line_index": 2899,
+        "fraction": 0.501
+      },
+      {
+        "step": 2,
+        "line_index": 4345,
+        "fraction": 0.75
+      }
+    ]
+  },
+  {
+    "signal_id": "s4_weather_breaks_picnic",
+    "signal_family": "S4",
+    "seed": 4,
+    "target_tokens": 128000,
+    "actual_tokens": 120609,
+    "ground_truth": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "elapsed_s": 5.255947113037109,
+    "signal_positions": [
+      {
+        "step": 0,
+        "line_index": 2409,
+        "fraction": 0.25
+      },
+      {
+        "step": 1,
+        "line_index": 4812,
+        "fraction": 0.499
+      },
+      {
+        "step": 2,
+        "line_index": 7226,
+        "fraction": 0.75
+      }
+    ]
+  }
+]

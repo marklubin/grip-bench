@@ -1,0 +1,15 @@
+Task: T1
+Distractors: 5
+Tokens: 34
+Ground truth: true
+Model output: true
+Correct: True
+
+--- PROGRAM (7 lines) ---
+   0  SET status = two  (distractor)
+   1  SET status = theta  (distractor)
+   2  SET status = beta  (distractor)
+   3  SET status = sigma  (distractor)
+   4  SET status = pi_  (distractor)
+   5  SET status = omega  <<<< FINAL WRITE
+   6  ASK status = omega  <<<< ASK

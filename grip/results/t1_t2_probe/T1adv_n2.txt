@@ -1,0 +1,10 @@
+Task: T1-adversarial
+Total writes: 2
+Tokens: 14
+Truth: true
+Model: true
+Correct: True
+
+   0  SET status = delta
+   1  SET status = omega  <<<< FINAL WRITE
+   2  ASK status = omega  <<<< ASK

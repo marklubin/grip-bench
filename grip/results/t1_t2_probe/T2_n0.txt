@@ -1,0 +1,13 @@
+Task: T2
+Distractors: 0
+Tokens: 37
+Ground truth: true
+Model output: true
+Correct: True
+
+--- PROGRAM (5 lines) ---
+   0  SET fuel = loaded
+   1  SET crew = ready
+   2  SET weather = clear
+   3  RULE IF fuel = loaded AND crew = ready AND weather = clear THEN launch = go
+   4  ASK launch = go  <<<< ASK

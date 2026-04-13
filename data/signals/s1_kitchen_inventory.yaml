@@ -1,0 +1,25 @@
+id: s1_kitchen_inventory
+family: S1
+title: "Kitchen inventory check"
+
+prose: |
+  The simplest possible test: direct fact retrieval. We set several
+  kitchen variables to specific states and ask about one of them.
+  No rules, no chains, no mutations. The model simply needs to find
+  and recall a specific variable's value from among its peers.
+  This is the NIAH-equivalent baseline for the DSL.
+
+steps:
+  - dsl: "SET oven = hot"
+    note: "Distractor fact."
+  - dsl: "SET dough = ready"
+    note: "The target fact we will query."
+  - dsl: "SET butter = melted"
+    note: "Distractor fact."
+
+ask:
+  dsl: "ASK dough = ready"
+
+ground_truth: true
+
+variables_used: [oven, dough, butter]

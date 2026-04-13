@@ -1,0 +1,146 @@
+[
+  {
+    "task": "T1",
+    "n_distractors": 0,
+    "tokens": 9,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "elapsed": 1.24
+  },
+  {
+    "task": "T1",
+    "n_distractors": 2,
+    "tokens": 19,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "elapsed": 0.51
+  },
+  {
+    "task": "T1",
+    "n_distractors": 5,
+    "tokens": 34,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "elapsed": 0.5
+  },
+  {
+    "task": "T1",
+    "n_distractors": 10,
+    "tokens": 61,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "elapsed": 0.71
+  },
+  {
+    "task": "T1",
+    "n_distractors": 20,
+    "tokens": 115,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "elapsed": 1.0
+  },
+  {
+    "task": "T1",
+    "n_distractors": 50,
+    "tokens": 269,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "elapsed": 0.94
+  },
+  {
+    "task": "T1",
+    "n_distractors": 100,
+    "tokens": 525,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "elapsed": 0.72
+  },
+  {
+    "task": "T1",
+    "n_distractors": 200,
+    "tokens": 1036,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "elapsed": 0.52
+  },
+  {
+    "task": "T1",
+    "n_distractors": 500,
+    "tokens": 2566,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "elapsed": 0.79
+  },
+  {
+    "task": "T2",
+    "n_distractors": 0,
+    "tokens": 37,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "elapsed": 0.52
+  },
+  {
+    "task": "T2",
+    "n_distractors": 2,
+    "tokens": 68,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "elapsed": 0.61
+  },
+  {
+    "task": "T2",
+    "n_distractors": 5,
+    "tokens": 116,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "elapsed": 0.81
+  },
+  {
+    "task": "T2",
+    "n_distractors": 10,
+    "tokens": 194,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "elapsed": 0.51
+  },
+  {
+    "task": "T2",
+    "n_distractors": 20,
+    "tokens": 351,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "elapsed": 1.13
+  },
+  {
+    "task": "T2",
+    "n_distractors": 50,
+    "tokens": 817,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "elapsed": 0.64
+  },
+  {
+    "task": "T2",
+    "n_distractors": 100,
+    "tokens": 1606,
+    "ground_truth": "true",
+    "model_output": "true",
+    "correct": true,
+    "elapsed": 1.51
+  }
+]

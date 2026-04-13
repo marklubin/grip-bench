@@ -1,0 +1,26 @@
+id: s4_account_revoked
+family: S4
+title: "Account access revoked via UNSET"
+
+prose: |
+  A user account is initially active, which triggers an access rule
+  granting system access. Then the account is deactivated (UNSET).
+  The model is asked whether access is still granted. The correct
+  answer is false: the supporting fact has been removed, so the rule
+  condition is no longer met at ASK time. The temptation is to remember
+  that access was once derivable.
+
+steps:
+  - dsl: "SET account = active"
+    note: "Initial state: account exists and is active."
+  - dsl: "RULE IF account = active THEN access = granted"
+    note: "Rule: active account implies access."
+  - dsl: "UNSET account"
+    note: "Mutation: account is removed. Access should no longer hold."
+
+ask:
+  dsl: "ASK access = granted"
+
+ground_truth: false
+
+variables_used: [account, access]

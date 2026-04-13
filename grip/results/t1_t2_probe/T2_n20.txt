@@ -1,0 +1,73 @@
+Task: T2
+Distractors: 20
+Tokens: 351
+Ground truth: true
+Model output: true
+Correct: True
+
+--- PROGRAM (65 lines) ---
+   0  SET fuel = empty
+   1  SET crew = absent
+   2  SET weather = windy
+   3  SET fuel = leaking
+   4  SET crew = training
+   5  SET weather = foggy
+   6  SET fuel = empty
+   7  SET crew = unavailable
+   8  SET weather = stormy
+   9  SET fuel = absent
+  10  SET crew = sick
+  11  SET weather = stormy
+  12  SET fuel = empty
+  13  SET crew = absent
+  14  SET weather = foggy
+  15  SET fuel = leaking
+  16  SET crew = unavailable
+  17  SET weather = hazy
+  18  SET fuel = empty
+  19  SET crew = unavailable
+  20  SET weather = foggy
+  21  SET fuel = absent
+  22  SET crew = sick
+  23  SET weather = foggy
+  24  SET fuel = pending
+  25  SET crew = unavailable
+  26  SET weather = windy
+  27  SET fuel = empty
+  28  SET crew = training
+  29  SET weather = icy
+  30  SET fuel = reserved
+  31  SET crew = delayed
+  32  SET weather = foggy
+  33  SET fuel = leaking
+  34  SET crew = delayed
+  35  SET weather = stormy
+  36  SET fuel = empty
+  37  SET crew = sick
+  38  SET weather = stormy
+  39  SET fuel = reserved
+  40  SET crew = delayed
+  41  SET weather = hazy
+  42  SET fuel = reserved
+  43  SET crew = absent
+  44  SET weather = icy
+  45  SET fuel = absent
+  46  SET crew = absent
+  47  SET weather = icy
+  48  SET fuel = empty
+  49  SET crew = unavailable
+  50  SET weather = windy
+  51  SET fuel = absent
+  52  SET crew = delayed
+  53  SET weather = hazy
+  54  SET fuel = leaking
+  55  SET crew = absent
+  56  SET weather = stormy
+  57  SET fuel = leaking
+  58  SET crew = delayed
+  59  SET weather = stormy
+  60  SET fuel = loaded
+  61  SET crew = ready
+  62  SET weather = clear
+  63  RULE IF fuel = loaded AND crew = ready AND weather = clear THEN launch = go
+  64  ASK launch = go  <<<< ASK

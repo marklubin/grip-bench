@@ -1,0 +1,31 @@
+id: kingdom_politics
+structural_shape: multi_support
+tokens_estimate: 55
+
+placeholders:
+  REALM:
+    pool: [realm, province, duchy, barony, principality, canton, shire, fief]
+  REALM_STATE:
+    pool: [prosperous, stable, thriving, fortified, unified, peaceful]
+  RESOURCE:
+    pool: [treasury, granary, armory, stockpile, reserve, vault, coffers]
+  RESOURCE_STATE:
+    pool: [full, abundant, stocked, overflowing, secure, replenished]
+  MILITARY:
+    pool: [garrison, militia, cavalry, fleet, regiment, guard, legion]
+  MILITARY_STATE:
+    pool: [mobilized, ready, deployed, reinforced, trained, equipped]
+  OUTCOME:
+    pool: [alliance, treaty, tribute, conquest, federation, pact, accord]
+  OUTCOME_STATE:
+    pool: [formed, signed, ratified, sealed, proclaimed, enacted]
+
+steps:
+  - dsl: "SET {REALM} = {REALM_STATE}"
+  - dsl: "SET {RESOURCE} = {RESOURCE_STATE}"
+  - dsl: "RULE IF {REALM} = {REALM_STATE} THEN {OUTCOME} = {OUTCOME_STATE}"
+  - dsl: "RULE IF {RESOURCE} = {RESOURCE_STATE} THEN {OUTCOME} = {OUTCOME_STATE}"
+  - dsl: "UNSET {REALM}"
+
+resolved_ask:
+  dsl: "ASK {OUTCOME} = {OUTCOME_STATE}"

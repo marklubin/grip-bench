@@ -1,0 +1,28 @@
+id: s3_permit_to_occupancy
+family: S3
+title: "Construction permit chain to occupancy"
+
+prose: |
+  A construction project follows a strict approval chain. The permit
+  must be approved, which starts the project, which activates the site,
+  which schedules the inspection. The model must trace this 3-hop
+  forward chain: permit -> project -> site -> inspection.
+  Each hop depends on the previous hop firing, and the entire chain
+  depends on the root fact (permit approved) being present.
+
+steps:
+  - dsl: "SET permit = approved"
+    note: "Root fact. The chain starts here."
+  - dsl: "RULE IF permit = approved THEN project = started"
+    note: "First hop: permit triggers project start."
+  - dsl: "RULE IF project = started THEN site = active"
+    note: "Second hop: project start activates the site."
+  - dsl: "RULE IF site = active THEN inspection = scheduled"
+    note: "Third hop: active site triggers inspection."
+
+ask:
+  dsl: "ASK inspection = scheduled"
+
+ground_truth: true
+
+variables_used: [permit, project, site, inspection]

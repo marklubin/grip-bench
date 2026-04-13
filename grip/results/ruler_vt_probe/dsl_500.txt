@@ -1,0 +1,72 @@
+Noise: dsl, Target: 500, Actual: 603
+Truth: true, Model: true, Correct: True
+
+    0  SET dough = ready
+    1  SET humidity = high
+    2  RULE IF windspeed = high THEN warning = issued
+    3  SET cloudcover = overcast
+    4  RULE IF seismicity = elevated THEN alert = red
+    5  RULE IF oven = hot AND dough = ready THEN bread = baking
+    6  SET oven = hot
+    7  UNSET realm
+    8  SET barometer = falling
+    9  RULE IF pressure = rising THEN advisory = issued
+   10  SET var_a_0 = 93810  <<<< SIGNAL
+   11  SET humidity = high
+   12  UNSET realm
+   13  SET seismicity = elevated
+   14  RULE IF seismicity = elevated THEN alert = red
+   15  SET humidity = high
+   16  RULE IF complaint = filed THEN discovery = open
+   17  RULE IF petition = served THEN hearing = scheduled
+   18  RULE IF seismicity = elevated THEN alert = red
+   19  RULE IF barometer = falling THEN shelter = ordered
+   20  RULE IF windspeed = high THEN warning = issued
+   21  SET pressure = rising
+   22  RULE IF var_a_0 = 93810 THEN var_a_1 = 93810  <<<< SIGNAL
+   23  RULE IF lint = passing THEN staging = approved
+   24  SET barometer = falling
+   25  SET marinade = rested
+   26  RULE IF windspeed = high THEN warning = issued
+   27  SET lint = passing
+   28  SET seismicity = elevated
+   29  SET marinade = rested
+   30  SET oven = hot
+   31  UNSET realm
+   32  RULE IF typecheck = green THEN canary = healthy
+   33  RULE IF var_a_1 = 93810 THEN var_a_2 = 93810  <<<< SIGNAL
+   34  SET oven = hot
+   35  RULE IF smoker = heated THEN roast = cooking
+   36  RULE IF smoker = heated THEN roast = cooking
+   37  SET windspeed = high
+   38  RULE IF pressure = rising THEN advisory = issued
+   39  SET duchy = stable
+   40  SET dough = ready
+   41  RULE IF typecheck = green THEN canary = healthy
+   42  UNSET realm
+   43  SET garrison = mobilized
+   44  SET typecheck = green
+   45  RULE IF var_a_2 = 93810 THEN var_a_3 = 93810  <<<< SIGNAL
+   46  RULE IF complaint = filed THEN discovery = open
+   47  RULE IF realm = prosperous THEN treasury = full
+   48  RULE IF pressure = rising THEN advisory = issued
+   49  RULE IF seismicity = elevated THEN alert = red
+   50  SET garrison = mobilized
+   51  UNSET realm
+   52  RULE IF seismicity = elevated THEN alert = red
+   53  SET oven = hot
+   54  RULE IF typecheck = green THEN canary = healthy
+   55  RULE IF windspeed = high THEN warning = issued
+   56  RULE IF var_a_3 = 93810 THEN var_a_4 = 93810  <<<< SIGNAL
+   57  SET duchy = stable
+   58  SET typecheck = green
+   59  RULE IF lint = passing THEN staging = approved
+   60  SET typecheck = green
+   61  RULE IF smoker = heated THEN roast = cooking
+   62  SET seismicity = elevated
+   63  RULE IF windspeed = high THEN warning = issued
+   64  RULE IF realm = prosperous THEN treasury = full
+   65  RULE IF lint = passing THEN staging = approved
+   66  SET cloudcover = overcast
+   67  RULE IF lint = passing THEN staging = approved
+   68  ASK var_a_4 = 93810  <<<< ASK

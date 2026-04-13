@@ -16,10 +16,8 @@ def plot_falloff(results_file: str, output_file: str = "grip_falloff.png"):
     """
     Plot accuracy vs context size from a context sweep results file.
 
-    Produces:
-    - Line chart with oracle as flat ceiling
-    - Each placement strategy as a separate line
-    - Error bars or point markers for individual runs
+    Produces a line chart with oracle as flat ceiling.
+    Groups by signal_family and/or noise_family if present.
     """
     import matplotlib.pyplot as plt
     import matplotlib
@@ -28,88 +26,55 @@ def plot_falloff(results_file: str, output_file: str = "grip_falloff.png"):
     with open(results_file) as f:
         results = json.load(f)
 
-    # Aggregate by (target_tokens, placement)
-    oracle_data = {"correct": 0, "total": 0, "tokens": []}
-    cells = defaultdict(lambda: {"correct": 0, "total": 0, "tokens": []})
+    oracle_data = {"correct": 0, "total": 0}
+    cells = defaultdict(lambda: {"correct": 0, "total": 0})
 
     for r in results:
-        if r["context_type"] == "oracle":
+        if r.get("context_type") == "oracle" or r.get("noise_family") is None:
             oracle_data["total"] += 1
             if r["correct"]:
                 oracle_data["correct"] += 1
-            oracle_data["tokens"].append(r["actual_tokens"])
         else:
-            key = (r["target_tokens"], r["placement"])
+            key = r["target_tokens"]
             cells[key]["total"] += 1
             if r["correct"]:
                 cells[key]["correct"] += 1
-            cells[key]["tokens"].append(r["actual_tokens"])
 
     oracle_acc = oracle_data["correct"] / oracle_data["total"] if oracle_data["total"] else 1.0
-    oracle_avg_tokens = sum(oracle_data["tokens"]) / len(oracle_data["tokens"]) if oracle_data["tokens"] else 0
-
-    # Group by placement
-    placements = sorted(set(p for (_, p) in cells.keys()))
 
     fig, ax = plt.subplots(1, 1, figsize=(10, 6))
 
-    # Oracle ceiling line
-    all_token_targets = sorted(set(t for (t, _) in cells.keys()))
+    all_targets = sorted(cells.keys())
     ax.axhline(y=oracle_acc * 100, color="green", linestyle="--", linewidth=2,
-               label=f"Oracle ({oracle_acc:.0%}, ~{oracle_avg_tokens:.0f} tokens)")
+               label=f"Oracle ({oracle_acc:.0%})")
 
-    # Plot each placement
-    colors = {"spread": "#2196F3", "early": "#FF9800", "late": "#E91E63"}
-    markers = {"spread": "o", "early": "s", "late": "D"}
+    targets = []
+    accuracies = []
+    for target in all_targets:
+        data = cells[target]
+        acc = data["correct"] / data["total"] * 100 if data["total"] else 0
+        targets.append(target)
+        accuracies.append(acc)
 
-    for placement in placements:
-        token_targets = []
-        accuracies = []
-        ns = []
+    ax.plot(targets, accuracies, color="#2196F3", marker="o",
+            linewidth=2, markersize=8, label="Full context")
 
-        for target in all_token_targets:
-            key = (target, placement)
-            if key in cells:
-                data = cells[key]
-                acc = data["correct"] / data["total"] * 100 if data["total"] else 0
-                token_targets.append(target)
-                accuracies.append(acc)
-                ns.append(data["total"])
-
-        color = colors.get(placement, "#666666")
-        marker = markers.get(placement, "o")
-        ax.plot(token_targets, accuracies,
-                color=color, marker=marker, linewidth=2, markersize=8,
-                label=f"{placement} (n={ns[0] if ns else '?'}/cell)")
-
-    # Formatting
     ax.set_xlabel("Context Size (tokens)", fontsize=12)
     ax.set_ylabel("Accuracy (%)", fontsize=12)
 
-    complexity = results[0]["complexity"] if results else "?"
+    signal = results[0].get("signal_family", "?") if results else "?"
+    noise = results[0].get("noise_family", "?") if results else "?"
     model = results[0].get("model", "?") if results else "?"
-    ax.set_title(f"GRIP Falloff: {model}\n{complexity} complexity — accuracy vs context size",
-                 fontsize=13)
+    ax.set_title(f"GRIP Falloff: {model}\n{signal} x {noise}", fontsize=13)
 
     ax.set_ylim(-5, 105)
-    ax.set_xscale("log", base=2)
-    ax.set_xticks(all_token_targets)
-    ax.set_xticklabels([f"{t//1000}K" if t >= 1000 else str(t)
-                        for t in all_token_targets])
+    if all_targets:
+        ax.set_xscale("log", base=2)
+        ax.set_xticks(all_targets)
+        ax.set_xticklabels([f"{t//1000}K" if t >= 1000 else str(t)
+                            for t in all_targets])
     ax.grid(True, alpha=0.3)
     ax.legend(fontsize=10, loc="lower left")
-
-    # Annotate the GRIP threshold (where full-context drops below oracle)
-    for placement in placements:
-        for target in all_token_targets:
-            key = (target, placement)
-            if key in cells:
-                data = cells[key]
-                acc = data["correct"] / data["total"] if data["total"] else 0
-                if acc < oracle_acc:
-                    ax.axvline(x=target, color=colors.get(placement, "#666"),
-                               linestyle=":", alpha=0.4)
-                    break
 
     plt.tight_layout()
     plt.savefig(output_file, dpi=150)
@@ -125,7 +90,7 @@ def plot_falloff_text(results_file: str):
     cells = defaultdict(lambda: {"correct": 0, "total": 0})
 
     for r in results:
-        if r["context_type"] == "oracle":
+        if r.get("context_type") == "oracle" or r.get("noise_family") is None:
             oracle_data["total"] += 1
             if r["correct"]:
                 oracle_data["correct"] += 1

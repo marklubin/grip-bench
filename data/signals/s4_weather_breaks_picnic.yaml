@@ -1,0 +1,26 @@
+id: s4_weather_breaks_picnic
+family: S4
+title: "Weather overwrite breaks picnic plan"
+
+prose: |
+  The weather starts as sunny, triggering a rule that the picnic is
+  happening. Then the weather changes to rainy (overwrite, not unset).
+  The correct answer is false: weather is now rainy, not sunny, so
+  the rule condition is no longer satisfied. This is subtly different
+  from UNSET because the variable still exists -- it just has the
+  wrong value for the rule to fire.
+
+steps:
+  - dsl: "SET weather = sunny"
+    note: "Initial state: good weather."
+  - dsl: "RULE IF weather = sunny THEN picnic = happening"
+    note: "Rule: sunny weather means picnic."
+  - dsl: "SET weather = rainy"
+    note: "Mutation: weather changes. Picnic should be cancelled."
+
+ask:
+  dsl: "ASK picnic = happening"
+
+ground_truth: false
+
+variables_used: [weather, picnic]

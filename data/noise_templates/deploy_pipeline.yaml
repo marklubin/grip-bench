@@ -1,0 +1,35 @@
+id: deploy_pipeline
+structural_shape: chain_3
+tokens_estimate: 45
+
+placeholders:
+  CHECK:
+    pool: [lint, typecheck, unittest, integration, security_scan, coverage, benchmark, smoke_test]
+  CHECK_STATE:
+    pool: [passing, green, clear, validated, complete, approved]
+  GATE:
+    pool: [staging, canary, review, signoff, qa_gate, compliance, preflight]
+  GATE_STATE:
+    pool: [approved, passed, cleared, promoted, accepted]
+  DEPLOY:
+    pool: [release, rollout, shipment, push, cutover, publish, propagation]
+  DEPLOY_STATE:
+    pool: [live, complete, active, deployed, running, executing]
+  MONITOR:
+    pool: [alerting, dashboard, healthcheck, telemetry, sentry, metrics, uptime]
+  MONITOR_STATE:
+    pool: [green, nominal, stable, healthy, clean, ok]
+
+steps:
+  - dsl: "SET {CHECK} = {CHECK_STATE}"
+  - dsl: "RULE IF {CHECK} = {CHECK_STATE} THEN {GATE} = {GATE_STATE}"
+  - dsl: "RULE IF {GATE} = {GATE_STATE} THEN {DEPLOY} = {DEPLOY_STATE}"
+  - dsl: "RULE IF {DEPLOY} = {DEPLOY_STATE} THEN {MONITOR} = {MONITOR_STATE}"
+
+optional_mutation:
+  probability: 0.25
+  steps:
+    - dsl: "SET {CHECK} = failing"
+
+resolved_ask:
+  dsl: "ASK {MONITOR} = {MONITOR_STATE}"

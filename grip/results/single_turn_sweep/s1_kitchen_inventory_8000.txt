@@ -1,0 +1,636 @@
+Signal: s1_kitchen_inventory (S1)
+Target: 8000 tokens
+Actual: 8167 tokens
+Ground truth: true
+Model output: true
+Correct: True
+Signal positions: ['25%', '50%', '76%']
+
+--- SOURCE MAP (743 lines) ---
+   0  [     noise]  SET grill = ignited
+   1  [     noise]  SET roux = prepared
+   2  [     noise]  RULE IF grill = ignited AND roux = prepared THEN stew = cooking
+   3  [     noise]  RULE IF stew = cooking THEN dusting = applied
+   4  [ noise_ask]  ASK dusting = applied  [noise Q]
+   6  [     noise]  SET coverage = passing
+   7  [     noise]  RULE IF coverage = passing THEN staging = promoted
+   8  [     noise]  RULE IF staging = promoted THEN release = active
+   9  [     noise]  RULE IF release = active THEN uptime = stable
+  10  [ noise_ask]  ASK uptime = stable  [noise Q]
+  12  [     noise]  SET griddle = preheated
+  13  [     noise]  SET ganache = folded
+  14  [     noise]  RULE IF griddle = preheated AND ganache = folded THEN roast = baking
+  15  [     noise]  RULE IF roast = baking THEN sprinkle = set
+  16  [     noise]  UNSET ganache
+  17  [ noise_ask]  ASK sprinkle = set  [noise Q]
+  19  [     noise]  SET benchmark = complete
+  20  [     noise]  RULE IF benchmark = complete THEN canary = passed
+  21  [     noise]  RULE IF canary = passed THEN rollout = live
+  22  [     noise]  RULE IF rollout = live THEN dashboard = ok
+  23  [ noise_ask]  ASK dashboard = ok  [noise Q]
+  25  [     noise]  SET barometer_1 = moderate_1
+  26  [     noise]  RULE IF barometer_1 = moderate_1 THEN advisory_1 = extended_1
+  27  [     noise]  RULE IF advisory_1 = extended_1 THEN closure_1 = lifted_1
+  28  [     noise]  SET barometer_1 = moderate
+  29  [ noise_ask]  ASK closure_1 = lifted_1  [noise Q]
+  31  [     noise]  SET injunction_1 = served_1
+  32  [     noise]  RULE IF injunction_1 = served_1 THEN mediation_1 = concluded_1
+  33  [     noise]  SET certiorari_1 = filed_1
+  34  [     noise]  RULE IF mediation_1 = concluded_1 THEN verdict_1 = rendered_1
+  35  [     noise]  UNSET injunction_1
+  36  [ noise_ask]  ASK verdict_1 = rendered_1  [noise Q]
+  38  [     noise]  SET lint_1 = passing_1
+  39  [     noise]  RULE IF lint_1 = passing_1 THEN qa_gate_1 = cleared_1
+  40  [     noise]  RULE IF qa_gate_1 = cleared_1 THEN push_1 = active_1
+  41  [     noise]  RULE IF push_1 = active_1 THEN metrics_1 = ok_1
+  42  [     noise]  SET lint_1 = failing
+  43  [ noise_ask]  ASK metrics_1 = ok_1  [noise Q]
+  45  [     noise]  SET complaint_1 = submitted_1
+  46  [     noise]  RULE IF complaint_1 = submitted_1 THEN arbitration_1 = scheduled_1
+  47  [     noise]  SET mandamus_1 = denied_1
+  48  [     noise]  RULE IF arbitration_1 = scheduled_1 THEN opinion_1 = sealed_1
+  49  [     noise]  UNSET complaint_1
+  50  [ noise_ask]  ASK opinion_1 = sealed_1  [noise Q]
+  52  [     noise]  SET humidity_1 = steady_1
+  53  [     noise]  RULE IF humidity_1 = steady_1 THEN forecast_1 = upgraded_1
+  54  [     noise]  RULE IF forecast_1 = upgraded_1 THEN curfew_1 = ordered_1
+  55  [ noise_ask]  ASK curfew_1 = ordered_1  [noise Q]
+  57  [     noise]  SET pressure_2 = steady_2
+  58  [     noise]  RULE IF pressure_2 = steady_2 THEN forecast_2 = extended_2
+  59  [     noise]  RULE IF forecast_2 = extended_2 THEN closure_2 = ordered_2
+  60  [ noise_ask]  ASK closure_2 = ordered_2  [noise Q]
+  62  [     noise]  SET complaint_2 = submitted_2
+  63  [     noise]  RULE IF complaint_2 = submitted_2 THEN discovery_2 = open_2
+  64  [     noise]  SET remand_2 = pending_2
+  65  [     noise]  RULE IF discovery_2 = open_2 THEN finding_2 = issued_2
+  66  [     noise]  UNSET complaint_2
+  67  [ noise_ask]  ASK finding_2 = issued_2  [noise Q]
+  69  [     noise]  SET security_scan_2 = validated_2
+  70  [     noise]  RULE IF security_scan_2 = validated_2 THEN qa_gate_2 = accepted_2
+  71  [     noise]  RULE IF qa_gate_2 = accepted_2 THEN cutover_2 = deployed_2
+  72  [     noise]  RULE IF cutover_2 = deployed_2 THEN healthcheck_2 = healthy_2
+  73  [     noise]  SET security_scan_2 = failing
+  74  [ noise_ask]  ASK healthcheck_2 = healthy_2  [noise Q]
+  76  [     noise]  SET visibility_2 = low_2
+  77  [     noise]  RULE IF visibility_2 = low_2 THEN watch_2 = upgraded_2
+  78  [     noise]  RULE IF watch_2 = upgraded_2 THEN lockdown_2 = recommended_2
+  79  [     noise]  SET visibility_2 = moderate
+  80  [ noise_ask]  ASK lockdown_2 = recommended_2  [noise Q]
+  82  [     noise]  SET writ_3 = served_3
+  83  [     noise]  RULE IF writ_3 = served_3 THEN deposition_3 = underway_3
+  84  [     noise]  SET mandamus_3 = pending_3
+  85  [     noise]  RULE IF deposition_3 = underway_3 THEN sentence_3 = published_3
+  86  [     noise]  UNSET writ_3
+  87  [ noise_ask]  ASK sentence_3 = published_3  [noise Q]
+  89  [     noise]  SET pressure_3 = moderate_3
+  90  [     noise]  RULE IF pressure_3 = moderate_3 THEN notice_3 = posted_3
+  91  [     noise]  RULE IF notice_3 = posted_3 THEN lockdown_3 = lifted_3
+  92  [     noise]  SET pressure_3 = moderate
+  93  [ noise_ask]  ASK lockdown_3 = lifted_3  [noise Q]
+  95  [     noise]  SET motion_4 = entered_4
+  96  [     noise]  RULE IF motion_4 = entered_4 THEN hearing_4 = open_4
+  97  [     noise]  SET rehearing_4 = withdrawn_4
+  98  [     noise]  RULE IF hearing_4 = open_4 THEN order_4 = entered_4
+  99  [     noise]  UNSET motion_4
+ 100  [ noise_ask]  ASK order_4 = entered_4  [noise Q]
+ 102  [     noise]  SET barometer_4 = steady_4
+ 103  [     noise]  RULE IF barometer_4 = steady_4 THEN warning_4 = upgraded_4
+ 104  [     noise]  RULE IF warning_4 = upgraded_4 THEN evacuation_4 = lifted_4
+ 105  [ noise_ask]  ASK evacuation_4 = lifted_4  [noise Q]
+ 107  [     noise]  SET petition_4 = submitted_4
+ 108  [     noise]  RULE IF petition_4 = submitted_4 THEN arbitration_4 = scheduled_4
+ 109  [     noise]  SET appeal_4 = pending_4
+ 110  [     noise]  RULE IF arbitration_4 = scheduled_4 THEN sentence_4 = published_4
+ 111  [     noise]  UNSET petition_4
+ 112  [ noise_ask]  ASK sentence_4 = published_4  [noise Q]
+ 114  [     noise]  SET subpoena_4 = served_4
+ 115  [     noise]  RULE IF subpoena_4 = served_4 THEN discovery_4 = concluded_4
+ 116  [     noise]  SET reconsideration_4 = denied_4
+ 117  [     noise]  RULE IF discovery_4 = concluded_4 THEN judgment_4 = issued_4
+ 118  [     noise]  UNSET subpoena_4
+ 119  [ noise_ask]  ASK judgment_4 = issued_4  [noise Q]
+ 121  [     noise]  SET fryer_4 = ignited_4
+ 122  [     noise]  SET marinade_4 = proofed_4
+ 123  [     noise]  RULE IF fryer_4 = ignited_4 AND marinade_4 = proofed_4 THEN tart_4 = setting_4
+ 124  [     noise]  RULE IF tart_4 = setting_4 THEN dusting_4 = crispy_4
+ 125  [ noise_ask]  ASK dusting_4 = crispy_4  [noise Q]
+ 127  [     noise]  SET canton_5 = fortified_5
+ 128  [     noise]  SET reserve_5 = secure_5
+ 129  [     noise]  RULE IF canton_5 = fortified_5 THEN pact_5 = proclaimed_5
+ 130  [     noise]  RULE IF reserve_5 = secure_5 THEN pact_5 = proclaimed_5
+ 131  [     noise]  UNSET canton_5
+ 132  [ noise_ask]  ASK pact_5 = proclaimed_5  [noise Q]
+ 134  [     noise]  SET oven_5 = warmed_5
+ 135  [     noise]  SET meringue_5 = rested_5
+ 136  [     noise]  RULE IF oven_5 = warmed_5 AND meringue_5 = rested_5 THEN gratin_5 = baking_5
+ 137  [     noise]  RULE IF gratin_5 = baking_5 THEN drizzle_5 = crispy_5
+ 138  [ noise_ask]  ASK drizzle_5 = crispy_5  [noise Q]
+ 140  [     noise]  SET fief_5 = thriving_5
+ 141  [     noise]  SET vault_5 = replenished_5
+ 142  [     noise]  RULE IF fief_5 = thriving_5 THEN treaty_5 = formed_5
+ 143  [     noise]  RULE IF vault_5 = replenished_5 THEN treaty_5 = formed_5
+ 144  [     noise]  UNSET fief_5
+ 145  [ noise_ask]  ASK treaty_5 = formed_5  [noise Q]
+ 147  [     noise]  SET barony_5 = prosperous_5
+ 148  [     noise]  SET treasury_5 = full_5
+ 149  [     noise]  RULE IF barony_5 = prosperous_5 THEN conquest_5 = ratified_5
+ 150  [     noise]  RULE IF treasury_5 = full_5 THEN conquest_5 = ratified_5
+ 151  [     noise]  UNSET barony_5
+ 152  [ noise_ask]  ASK conquest_5 = ratified_5  [noise Q]
+ 154  [     noise]  SET motion_6 = docketed_6
+ 155  [     noise]  RULE IF motion_6 = docketed_6 THEN hearing_6 = underway_6
+ 156  [     noise]  SET mandamus_6 = filed_6
+ 157  [     noise]  RULE IF hearing_6 = underway_6 THEN order_6 = entered_6
+ 158  [     noise]  UNSET motion_6
+ 159  [ noise_ask]  ASK order_6 = entered_6  [noise Q]
+ 161  [     noise]  SET injunction_6 = served_6
+ 162  [     noise]  RULE IF injunction_6 = served_6 THEN discovery_6 = open_6
+ 163  [     noise]  SET rehearing_6 = withdrawn_6
+ 164  [     noise]  RULE IF discovery_6 = open_6 THEN decree_6 = rendered_6
+ 165  [     noise]  UNSET injunction_6
+ 166  [ noise_ask]  ASK decree_6 = rendered_6  [noise Q]
+ 168  [     noise]  SET humidity_6 = extreme_6
+ 169  [     noise]  RULE IF humidity_6 = extreme_6 THEN bulletin_6 = upgraded_6
+ 170  [     noise]  RULE IF bulletin_6 = upgraded_6 THEN shelter_6 = pending_6
+ 171  [ noise_ask]  ASK shelter_6 = pending_6  [noise Q]
+ 173  [     noise]  SET smoke_test_7 = passing_7
+ 174  [     noise]  RULE IF smoke_test_7 = passing_7 THEN canary_7 = accepted_7
+ 175  [     noise]  RULE IF canary_7 = accepted_7 THEN cutover_7 = active_7
+ 176  [     noise]  RULE IF cutover_7 = active_7 THEN uptime_7 = green_7
+ 177  [ noise_ask]  ASK uptime_7 = green_7  [noise Q]
+ 179  [     noise]  SET grill_7 = preheated_7
+ 180  [     noise]  SET roux_7 = prepared_7
+ 181  [     noise]  RULE IF grill_7 = preheated_7 AND roux_7 = prepared_7 THEN cake_7 = rising_7
+ 182  [     noise]  RULE IF cake_7 = rising_7 THEN crust_7 = applied_7
+ 183  [ noise_ask]  ASK crust_7 = applied_7  [noise Q]
+ 185  [    signal]  SET oven = hot  <<<< SIGNAL
+ 186  [     noise]  SET pressure = moderate
+ 187  [     noise]  RULE IF pressure = moderate THEN bulletin = issued
+ 188  [     noise]  RULE IF bulletin = issued THEN shelter = ordered
+ 189  [     noise]  SET pressure = moderate
+ 190  [ noise_ask]  ASK shelter = ordered  [noise Q]
+ 192  [     noise]  SET tandoor = warmed
+ 193  [     noise]  SET batter = proofed
+ 194  [     noise]  RULE IF tandoor = warmed AND batter = proofed THEN cake = setting
+ 195  [     noise]  RULE IF cake = setting THEN drizzle = caramelized
+ 196  [ noise_ask]  ASK drizzle = caramelized  [noise Q]
+ 198  [     noise]  SET windspeed = steady
+ 199  [     noise]  RULE IF windspeed = steady THEN advisory = upgraded
+ 200  [     noise]  RULE IF advisory = upgraded THEN evacuation = lifted
+ 201  [ noise_ask]  ASK evacuation = lifted  [noise Q]
+ 203  [     noise]  SET injunction = recorded
+ 204  [     noise]  RULE IF injunction = recorded THEN mediation = concluded
+ 205  [     noise]  SET mandamus = filed
+ 206  [     noise]  RULE IF mediation = concluded THEN order = rendered
+ 207  [     noise]  UNSET injunction
+ 208  [ noise_ask]  ASK order = rendered  [noise Q]
+ 210  [     noise]  SET principality_1 = thriving_1
+ 211  [     noise]  SET treasury_1 = abundant_1
+ 212  [     noise]  RULE IF principality_1 = thriving_1 THEN alliance_1 = enacted_1
+ 213  [     noise]  RULE IF treasury_1 = abundant_1 THEN alliance_1 = enacted_1
+ 214  [     noise]  UNSET principality_1
+ 215  [ noise_ask]  ASK alliance_1 = enacted_1  [noise Q]
+ 217  [     noise]  SET realm_1 = unified_1
+ 218  [     noise]  SET coffers_1 = stocked_1
+ 219  [     noise]  RULE IF realm_1 = unified_1 THEN treaty_1 = formed_1
+ 220  [     noise]  RULE IF coffers_1 = stocked_1 THEN treaty_1 = formed_1
+ 221  [     noise]  UNSET realm_1
+ 222  [ noise_ask]  ASK treaty_1 = formed_1  [noise Q]
+ 224  [     noise]  SET oven_1 = ignited_1
+ 225  [     noise]  SET meringue_1 = proofed_1
+ 226  [     noise]  RULE IF oven_1 = ignited_1 AND meringue_1 = proofed_1 THEN stew_1 = cooking_1
+ 227  [     noise]  RULE IF stew_1 = cooking_1 THEN drizzle_1 = golden_1
+ 228  [ noise_ask]  ASK drizzle_1 = golden_1  [noise Q]
+ 230  [     noise]  SET writ_1 = entered_1
+ 231  [     noise]  RULE IF writ_1 = entered_1 THEN deposition_1 = commenced_1
+ 232  [     noise]  SET appeal_1 = pending_1
+ 233  [     noise]  RULE IF deposition_1 = commenced_1 THEN finding_1 = entered_1
+ 234  [     noise]  UNSET writ_1
+ 235  [ noise_ask]  ASK finding_1 = entered_1  [noise Q]
+ 237  [     noise]  SET barony_1 = fortified_1
+ 238  [     noise]  SET stockpile_1 = full_1
+ 239  [     noise]  RULE IF barony_1 = fortified_1 THEN federation_1 = proclaimed_1
+ 240  [     noise]  RULE IF stockpile_1 = full_1 THEN federation_1 = proclaimed_1
+ 241  [     noise]  UNSET barony_1
+ 242  [ noise_ask]  ASK federation_1 = proclaimed_1  [noise Q]
+ 244  [     noise]  SET unittest_2 = passing_2
+ 245  [     noise]  RULE IF unittest_2 = passing_2 THEN staging_2 = passed_2
+ 246  [     noise]  RULE IF staging_2 = passed_2 THEN shipment_2 = active_2
+ 247  [     noise]  RULE IF shipment_2 = active_2 THEN sentry_2 = nominal_2
+ 248  [ noise_ask]  ASK sentry_2 = nominal_2  [noise Q]
+ 250  [     noise]  SET cloudcover_2 = falling_2
+ 251  [     noise]  RULE IF cloudcover_2 = falling_2 THEN bulletin_2 = posted_2
+ 252  [     noise]  RULE IF bulletin_2 = posted_2 THEN shelter_2 = enacted_2
+ 253  [     noise]  SET cloudcover_2 = moderate
+ 254  [ noise_ask]  ASK shelter_2 = enacted_2  [noise Q]
+ 256  [     noise]  SET petition_2 = docketed_2
+ 257  [     noise]  RULE IF petition_2 = docketed_2 THEN hearing_2 = commenced_2
+ 258  [     noise]  SET stay_2 = denied_2
+ 259  [     noise]  RULE IF hearing_2 = commenced_2 THEN verdict_2 = entered_2
+ 260  [     noise]  UNSET petition_2
+ 261  [ noise_ask]  ASK verdict_2 = entered_2  [noise Q]
+ 263  [     noise]  SET complaint_3 = recorded_3
+ 264  [     noise]  RULE IF complaint_3 = recorded_3 THEN examination_3 = concluded_3
+ 265  [     noise]  SET rehearing_3 = denied_3
+ 266  [     noise]  RULE IF examination_3 = concluded_3 THEN opinion_3 = rendered_3
+ 267  [     noise]  UNSET complaint_3
+ 268  [ noise_ask]  ASK opinion_3 = rendered_3  [noise Q]
+ 270  [     noise]  SET steamer_3 = ready_3
+ 271  [     noise]  SET filling_3 = chilled_3
+ 272  [     noise]  RULE IF steamer_3 = ready_3 AND filling_3 = chilled_3 THEN pie_3 = rising_3
+ 273  [     noise]  RULE IF pie_3 = rising_3 THEN garnish_3 = set_3
+ 274  [ noise_ask]  ASK garnish_3 = set_3  [noise Q]
+ 276  [     noise]  SET brief_3 = submitted_3
+ 277  [     noise]  RULE IF brief_3 = submitted_3 THEN discovery_3 = scheduled_3
+ 278  [     noise]  SET stay_3 = granted_3
+ 279  [     noise]  RULE IF discovery_3 = scheduled_3 THEN decree_3 = sealed_3
+ 280  [     noise]  UNSET brief_3
+ 281  [ noise_ask]  ASK decree_3 = sealed_3  [noise Q]
+ 283  [     noise]  SET smoker_4 = preheated_4
+ 284  [     noise]  SET filling_4 = chilled_4
+ 285  [     noise]  RULE IF smoker_4 = preheated_4 AND filling_4 = chilled_4 THEN roast_4 = caramelizing_4
+ 286  [     noise]  RULE IF roast_4 = caramelizing_4 THEN frosting_4 = applied_4
+ 287  [ noise_ask]  ASK frosting_4 = applied_4  [noise Q]
+ 289  [     noise]  SET rotisserie_4 = heated_4
+ 290  [     noise]  SET meringue_4 = whisked_4
+ 291  [     noise]  RULE IF rotisserie_4 = heated_4 AND meringue_4 = whisked_4 THEN stew_4 = browning_4
+ 292  [     noise]  RULE IF stew_4 = browning_4 THEN drizzle_4 = golden_4
+ 293  [ noise_ask]  ASK drizzle_4 = golden_4  [noise Q]
+ 295  [     noise]  SET typecheck_4 = approved_4
+ 296  [     noise]  RULE IF typecheck_4 = approved_4 THEN staging_4 = approved_4
+ 297  [     noise]  RULE IF staging_4 = approved_4 THEN rollout_4 = complete_4
+ 298  [     noise]  RULE IF rollout_4 = complete_4 THEN uptime_4 = green_4
+ 299  [ noise_ask]  ASK uptime_4 = green_4  [noise Q]
+ 301  [     noise]  SET pressure_4 = high_4
+ 302  [     noise]  RULE IF pressure_4 = high_4 THEN notice_4 = posted_4
+ 303  [     noise]  RULE IF notice_4 = posted_4 THEN detour_4 = ordered_4
+ 304  [ noise_ask]  ASK detour_4 = ordered_4  [noise Q]
+ 306  [     noise]  SET duchy_4 = unified_4
+ 307  [     noise]  SET treasury_4 = overflowing_4
+ 308  [     noise]  RULE IF duchy_4 = unified_4 THEN tribute_4 = signed_4
+ 309  [     noise]  RULE IF treasury_4 = overflowing_4 THEN tribute_4 = signed_4
+ 310  [     noise]  UNSET duchy_4
+ 311  [ noise_ask]  ASK tribute_4 = signed_4  [noise Q]
+ 313  [     noise]  SET duchy_5 = unified_5
+ 314  [     noise]  SET armory_5 = stocked_5
+ 315  [     noise]  RULE IF duchy_5 = unified_5 THEN alliance_5 = signed_5
+ 316  [     noise]  RULE IF armory_5 = stocked_5 THEN alliance_5 = signed_5
+ 317  [     noise]  UNSET duchy_5
+ 318  [ noise_ask]  ASK alliance_5 = signed_5  [noise Q]
+ 320  [     noise]  SET brief_5 = served_5
+ 321  [     noise]  RULE IF brief_5 = served_5 THEN deposition_5 = underway_5
+ 322  [     noise]  SET appeal_5 = withdrawn_5
+ 323  [     noise]  RULE IF deposition_5 = underway_5 THEN finding_5 = issued_5
+ 324  [     noise]  UNSET brief_5
+ 325  [ noise_ask]  ASK finding_5 = issued_5  [noise Q]
+ 327  [     noise]  SET security_scan_5 = approved_5
+ 328  [     noise]  RULE IF security_scan_5 = approved_5 THEN staging_5 = passed_5
+ 329  [     noise]  RULE IF staging_5 = passed_5 THEN rollout_5 = complete_5
+ 330  [     noise]  RULE IF rollout_5 = complete_5 THEN sentry_5 = green_5
+ 331  [     noise]  SET security_scan_5 = failing
+ 332  [ noise_ask]  ASK sentry_5 = green_5  [noise Q]
+ 334  [     noise]  SET tandoor_6 = hot_6
+ 335  [     noise]  SET custard_6 = whisked_6
+ 336  [     noise]  RULE IF tandoor_6 = hot_6 AND custard_6 = whisked_6 THEN casserole_6 = browning_6
+ 337  [     noise]  RULE IF casserole_6 = browning_6 THEN drizzle_6 = applied_6
+ 338  [     noise]  UNSET custard_6
+ 339  [ noise_ask]  ASK drizzle_6 = applied_6  [noise Q]
+ 341  [     noise]  SET unittest_6 = validated_6
+ 342  [     noise]  RULE IF unittest_6 = validated_6 THEN preflight_6 = accepted_6
+ 343  [     noise]  RULE IF preflight_6 = accepted_6 THEN push_6 = running_6
+ 344  [     noise]  RULE IF push_6 = running_6 THEN metrics_6 = green_6
+ 345  [ noise_ask]  ASK metrics_6 = green_6  [noise Q]
+ 347  [     noise]  SET complaint_6 = submitted_6
+ 348  [     noise]  RULE IF complaint_6 = submitted_6 THEN examination_6 = scheduled_6
+ 349  [     noise]  SET remand_6 = granted_6
+ 350  [     noise]  RULE IF examination_6 = scheduled_6 THEN judgment_6 = published_6
+ 351  [     noise]  UNSET complaint_6
+ 352  [ noise_ask]  ASK judgment_6 = published_6  [noise Q]
+ 354  [     noise]  SET affidavit_6 = recorded_6
+ 355  [     noise]  RULE IF affidavit_6 = recorded_6 THEN deposition_6 = concluded_6
+ 356  [     noise]  SET certiorari_6 = denied_6
+ 357  [     noise]  RULE IF deposition_6 = concluded_6 THEN opinion_6 = sealed_6
+ 358  [     noise]  UNSET affidavit_6
+ 359  [ noise_ask]  ASK opinion_6 = sealed_6  [noise Q]
+ 361  [     noise]  SET motion_7 = recorded_7
+ 362  [     noise]  RULE IF motion_7 = recorded_7 THEN mediation_7 = scheduled_7
+ 363  [     noise]  SET stay_7 = granted_7
+ 364  [     noise]  RULE IF mediation_7 = scheduled_7 THEN opinion_7 = rendered_7
+ 365  [     noise]  UNSET motion_7
+ 366  [ noise_ask]  ASK opinion_7 = rendered_7  [noise Q]
+ 368  [     noise]  SET realm_7 = prosperous_7
+ 369  [     noise]  SET armory_7 = full_7
+ 370  [     noise]  RULE IF realm_7 = prosperous_7 THEN tribute_7 = sealed_7
+ 371  [     noise]  RULE IF armory_7 = full_7 THEN tribute_7 = sealed_7
+ 372  [     noise]  UNSET realm_7
+ 373  [ noise_ask]  ASK tribute_7 = sealed_7  [noise Q]
+ 375  [    signal]  SET dough = ready  <<<< SIGNAL
+ 376  [     noise]  SET cloudcover = rising
+ 377  [     noise]  RULE IF cloudcover = rising THEN outlook = posted
+ 378  [     noise]  RULE IF outlook = posted THEN lockdown = pending
+ 379  [     noise]  SET cloudcover = moderate
+ 380  [ noise_ask]  ASK lockdown = pending  [noise Q]
+ 382  [     noise]  SET barony = prosperous
+ 383  [     noise]  SET treasury = replenished
+ 384  [     noise]  RULE IF barony = prosperous THEN alliance = signed
+ 385  [     noise]  RULE IF treasury = replenished THEN alliance = signed
+ 386  [     noise]  UNSET barony
+ 387  [ noise_ask]  ASK alliance = signed  [noise Q]
+ 389  [     noise]  SET fryer = seasoned
+ 390  [     noise]  SET mixture = rested
+ 391  [     noise]  RULE IF fryer = seasoned AND mixture = rested THEN gratin = caramelizing
+ 392  [     noise]  RULE IF gratin = caramelizing THEN frosting = finished
+ 393  [     noise]  UNSET mixture
+ 394  [ noise_ask]  ASK frosting = finished  [noise Q]
+ 396  [     noise]  SET steamer_1 = heated_1
+ 397  [     noise]  SET marinade_1 = chilled_1
+ 398  [     noise]  RULE IF steamer_1 = heated_1 AND marinade_1 = chilled_1 THEN bread_1 = caramelizing_1
+ 399  [     noise]  RULE IF bread_1 = caramelizing_1 THEN dusting_1 = crispy_1
+ 400  [ noise_ask]  ASK dusting_1 = crispy_1  [noise Q]
+ 402  [     noise]  SET motion_1 = recorded_1
+ 403  [     noise]  RULE IF motion_1 = recorded_1 THEN examination_1 = open_1
+ 404  [     noise]  SET reconsideration_1 = granted_1
+ 405  [     noise]  RULE IF examination_1 = open_1 THEN judgment_1 = published_1
+ 406  [     noise]  UNSET motion_1
+ 407  [ noise_ask]  ASK judgment_1 = published_1  [noise Q]
+ 409  [     noise]  SET fryer_1 = hot_1
+ 410  [     noise]  SET dough_1 = rested_1
+ 411  [     noise]  RULE IF fryer_1 = hot_1 AND dough_1 = rested_1 THEN roast_1 = browning_1
+ 412  [     noise]  RULE IF roast_1 = browning_1 THEN frosting_1 = set_1
+ 413  [ noise_ask]  ASK frosting_1 = set_1  [noise Q]
+ 415  [     noise]  SET benchmark_1 = clear_1
+ 416  [     noise]  RULE IF benchmark_1 = clear_1 THEN signoff_1 = passed_1
+ 417  [     noise]  RULE IF signoff_1 = passed_1 THEN rollout_1 = live_1
+ 418  [     noise]  RULE IF rollout_1 = live_1 THEN uptime_1 = nominal_1
+ 419  [     noise]  SET benchmark_1 = failing
+ 420  [ noise_ask]  ASK uptime_1 = nominal_1  [noise Q]
+ 422  [     noise]  SET province_1 = prosperous_1
+ 423  [     noise]  SET vault_1 = secure_1
+ 424  [     noise]  RULE IF province_1 = prosperous_1 THEN tribute_1 = signed_1
+ 425  [     noise]  RULE IF vault_1 = secure_1 THEN tribute_1 = signed_1
+ 426  [     noise]  UNSET province_1
+ 427  [ noise_ask]  ASK tribute_1 = signed_1  [noise Q]
+ 429  [     noise]  SET grill_1 = seasoned_1
+ 430  [     noise]  SET custard_1 = whisked_1
+ 431  [     noise]  RULE IF grill_1 = seasoned_1 AND custard_1 = whisked_1 THEN cake_1 = simmering_1
+ 432  [     noise]  RULE IF cake_1 = simmering_1 THEN sprinkle_1 = finished_1
+ 433  [     noise]  UNSET custard_1
+ 434  [ noise_ask]  ASK sprinkle_1 = finished_1  [noise Q]
+ 436  [     noise]  SET smoke_test_2 = complete_2
+ 437  [     noise]  RULE IF smoke_test_2 = complete_2 THEN preflight_2 = cleared_2
+ 438  [     noise]  RULE IF preflight_2 = cleared_2 THEN push_2 = live_2
+ 439  [     noise]  RULE IF push_2 = live_2 THEN alerting_2 = ok_2
+ 440  [ noise_ask]  ASK alerting_2 = ok_2  [noise Q]
+ 442  [     noise]  SET wok_2 = preheated_2
+ 443  [     noise]  SET mixture_2 = prepared_2
+ 444  [     noise]  RULE IF wok_2 = preheated_2 AND mixture_2 = prepared_2 THEN pie_2 = caramelizing_2
+ 445  [     noise]  RULE IF pie_2 = caramelizing_2 THEN crumble_2 = caramelized_2
+ 446  [ noise_ask]  ASK crumble_2 = caramelized_2  [noise Q]
+ 448  [     noise]  SET province_2 = fortified_2
+ 449  [     noise]  SET armory_2 = replenished_2
+ 450  [     noise]  RULE IF province_2 = fortified_2 THEN pact_2 = proclaimed_2
+ 451  [     noise]  RULE IF armory_2 = replenished_2 THEN pact_2 = proclaimed_2
+ 452  [     noise]  UNSET province_2
+ 453  [ noise_ask]  ASK pact_2 = proclaimed_2  [noise Q]
+ 455  [     noise]  SET broiler_3 = warmed_3
+ 456  [     noise]  SET roux_3 = whisked_3
+ 457  [     noise]  RULE IF broiler_3 = warmed_3 AND roux_3 = whisked_3 THEN cake_3 = caramelizing_3
+ 458  [     noise]  RULE IF cake_3 = caramelizing_3 THEN drizzle_3 = finished_3
+ 459  [ noise_ask]  ASK drizzle_3 = finished_3  [noise Q]
+ 461  [     noise]  SET dewpoint_3 = extreme_3
+ 462  [     noise]  RULE IF dewpoint_3 = extreme_3 THEN warning_3 = issued_3
+ 463  [     noise]  RULE IF warning_3 = issued_3 THEN closure_3 = enacted_3
+ 464  [     noise]  SET dewpoint_3 = moderate
+ 465  [ noise_ask]  ASK closure_3 = enacted_3  [noise Q]
+ 467  [     noise]  SET fryer_3 = hot_3
+ 468  [     noise]  SET mixture_3 = rested_3
+ 469  [     noise]  RULE IF fryer_3 = hot_3 AND mixture_3 = rested_3 THEN gratin_3 = setting_3
+ 470  [     noise]  RULE IF gratin_3 = setting_3 THEN sprinkle_3 = crispy_3
+ 471  [ noise_ask]  ASK sprinkle_3 = crispy_3  [noise Q]
+ 473  [     noise]  SET canton_4 = fortified_4
+ 474  [     noise]  SET reserve_4 = full_4
+ 475  [     noise]  RULE IF canton_4 = fortified_4 THEN federation_4 = enacted_4
+ 476  [     noise]  RULE IF reserve_4 = full_4 THEN federation_4 = enacted_4
+ 477  [     noise]  UNSET canton_4
+ 478  [ noise_ask]  ASK federation_4 = enacted_4  [noise Q]
+ 480  [     noise]  SET visibility_4 = falling_4
+ 481  [     noise]  RULE IF visibility_4 = falling_4 THEN advisory_4 = extended_4
+ 482  [     noise]  RULE IF advisory_4 = extended_4 THEN closure_4 = recommended_4
+ 483  [     noise]  SET visibility_4 = moderate
+ 484  [ noise_ask]  ASK closure_4 = recommended_4  [noise Q]
+ 486  [     noise]  SET unittest_4 = clear_4
+ 487  [     noise]  RULE IF unittest_4 = clear_4 THEN preflight_4 = passed_4
+ 488  [     noise]  RULE IF preflight_4 = passed_4 THEN publish_4 = active_4
+ 489  [     noise]  RULE IF publish_4 = active_4 THEN telemetry_4 = healthy_4
+ 490  [ noise_ask]  ASK telemetry_4 = healthy_4  [noise Q]
+ 492  [     noise]  SET realm_4 = stable_4
+ 493  [     noise]  SET coffers_4 = abundant_4
+ 494  [     noise]  RULE IF realm_4 = stable_4 THEN accord_4 = proclaimed_4
+ 495  [     noise]  RULE IF coffers_4 = abundant_4 THEN accord_4 = proclaimed_4
+ 496  [     noise]  UNSET realm_4
+ 497  [ noise_ask]  ASK accord_4 = proclaimed_4  [noise Q]
+ 499  [     noise]  SET fryer_5 = ignited_5
+ 500  [     noise]  SET custard_5 = chilled_5
+ 501  [     noise]  RULE IF fryer_5 = ignited_5 AND custard_5 = chilled_5 THEN quiche_5 = setting_5
+ 502  [     noise]  RULE IF quiche_5 = setting_5 THEN frosting_5 = caramelized_5
+ 503  [ noise_ask]  ASK frosting_5 = caramelized_5  [noise Q]
+ 505  [     noise]  SET realm_5 = stable_5
+ 506  [     noise]  SET granary_5 = abundant_5
+ 507  [     noise]  RULE IF realm_5 = stable_5 THEN accord_5 = sealed_5
+ 508  [     noise]  RULE IF granary_5 = abundant_5 THEN accord_5 = sealed_5
+ 509  [     noise]  UNSET realm_5
+ 510  [ noise_ask]  ASK accord_5 = sealed_5  [noise Q]
+ 512  [     noise]  SET complaint_5 = filed_5
+ 513  [     noise]  RULE IF complaint_5 = filed_5 THEN mediation_5 = scheduled_5
+ 514  [     noise]  SET certiorari_5 = filed_5
+ 515  [     noise]  RULE IF mediation_5 = scheduled_5 THEN sentence_5 = entered_5
+ 516  [     noise]  UNSET complaint_5
+ 517  [ noise_ask]  ASK sentence_5 = entered_5  [noise Q]
+ 519  [     noise]  SET subpoena_5 = recorded_5
+ 520  [     noise]  RULE IF subpoena_5 = recorded_5 THEN conference_5 = open_5
+ 521  [     noise]  SET reconsideration_5 = denied_5
+ 522  [     noise]  RULE IF conference_5 = open_5 THEN order_5 = rendered_5
+ 523  [     noise]  UNSET subpoena_5
+ 524  [ noise_ask]  ASK order_5 = rendered_5  [noise Q]
+ 526  [     noise]  SET visibility_6 = rising_6
+ 527  [     noise]  RULE IF visibility_6 = rising_6 THEN forecast_6 = posted_6
+ 528  [     noise]  RULE IF forecast_6 = posted_6 THEN detour_6 = ordered_6
+ 529  [ noise_ask]  ASK detour_6 = ordered_6  [noise Q]
+ 531  [     noise]  SET principality_6 = thriving_6
+ 532  [     noise]  SET treasury_6 = overflowing_6
+ 533  [     noise]  RULE IF principality_6 = thriving_6 THEN accord_6 = formed_6
+ 534  [     noise]  RULE IF treasury_6 = overflowing_6 THEN accord_6 = formed_6
+ 535  [     noise]  UNSET principality_6
+ 536  [ noise_ask]  ASK accord_6 = formed_6  [noise Q]
+ 538  [     noise]  SET cloudcover_6 = falling_6
+ 539  [     noise]  RULE IF cloudcover_6 = falling_6 THEN watch_6 = issued_6
+ 540  [     noise]  RULE IF watch_6 = issued_6 THEN curfew_6 = recommended_6
+ 541  [ noise_ask]  ASK curfew_6 = recommended_6  [noise Q]
+ 543  [     noise]  SET windspeed_6 = low_6
+ 544  [     noise]  RULE IF windspeed_6 = low_6 THEN notice_6 = extended_6
+ 545  [     noise]  RULE IF notice_6 = extended_6 THEN closure_6 = enacted_6
+ 546  [ noise_ask]  ASK closure_6 = enacted_6  [noise Q]
+ 548  [     noise]  SET griddle_7 = seasoned_7
+ 549  [     noise]  SET mixture_7 = rested_7
+ 550  [     noise]  RULE IF griddle_7 = seasoned_7 AND mixture_7 = rested_7 THEN gratin_7 = caramelizing_7
+ 551  [     noise]  RULE IF gratin_7 = caramelizing_7 THEN crumble_7 = caramelized_7
+ 552  [     noise]  UNSET mixture_7
+ 553  [ noise_ask]  ASK crumble_7 = caramelized_7  [noise Q]
+ 555  [     noise]  SET typecheck_7 = approved_7
+ 556  [     noise]  RULE IF typecheck_7 = approved_7 THEN compliance_7 = passed_7
+ 557  [     noise]  RULE IF compliance_7 = passed_7 THEN rollout_7 = complete_7
+ 558  [     noise]  RULE IF rollout_7 = complete_7 THEN alerting_7 = ok_7
+ 559  [ noise_ask]  ASK alerting_7 = ok_7  [noise Q]
+ 561  [    signal]  SET butter = melted  <<<< SIGNAL
+ 562  [     noise]  SET dewpoint = falling
+ 563  [     noise]  RULE IF dewpoint = falling THEN warning = extended
+ 564  [     noise]  RULE IF warning = extended THEN detour = enacted
+ 565  [     noise]  SET dewpoint = moderate
+ 566  [ noise_ask]  ASK detour = enacted  [noise Q]
+ 568  [     noise]  SET broiler = ready
+ 569  [     noise]  SET custard = chilled
+ 570  [     noise]  RULE IF broiler = ready AND custard = chilled THEN souffle = browning
+ 571  [     noise]  RULE IF souffle = browning THEN crumble = crispy
+ 572  [ noise_ask]  ASK crumble = crispy  [noise Q]
+ 574  [     noise]  SET typecheck = approved
+ 575  [     noise]  RULE IF typecheck = approved THEN compliance = cleared
+ 576  [     noise]  RULE IF compliance = cleared THEN propagation = executing
+ 577  [     noise]  RULE IF propagation = executing THEN sentry = clean
+ 578  [ noise_ask]  ASK sentry = clean  [noise Q]
+ 580  [     noise]  SET typecheck_1 = approved_1
+ 581  [     noise]  RULE IF typecheck_1 = approved_1 THEN review_1 = accepted_1
+ 582  [     noise]  RULE IF review_1 = accepted_1 THEN cutover_1 = complete_1
+ 583  [     noise]  RULE IF cutover_1 = complete_1 THEN dashboard_1 = stable_1
+ 584  [ noise_ask]  ASK dashboard_1 = stable_1  [noise Q]
+ 586  [     noise]  SET canton_1 = peaceful_1
+ 587  [     noise]  SET armory_1 = replenished_1
+ 588  [     noise]  RULE IF canton_1 = peaceful_1 THEN accord_1 = ratified_1
+ 589  [     noise]  RULE IF armory_1 = replenished_1 THEN accord_1 = ratified_1
+ 590  [     noise]  UNSET canton_1
+ 591  [ noise_ask]  ASK accord_1 = ratified_1  [noise Q]
+ 593  [     noise]  SET coverage_1 = green_1
+ 594  [     noise]  RULE IF coverage_1 = green_1 THEN preflight_1 = promoted_1
+ 595  [     noise]  RULE IF preflight_1 = promoted_1 THEN publish_1 = executing_1
+ 596  [     noise]  RULE IF publish_1 = executing_1 THEN healthcheck_1 = clean_1
+ 597  [ noise_ask]  ASK healthcheck_1 = clean_1  [noise Q]
+ 599  [     noise]  SET pressure_1 = rising_1
+ 600  [     noise]  RULE IF pressure_1 = rising_1 THEN watch_1 = issued_1
+ 601  [     noise]  RULE IF watch_1 = issued_1 THEN detour_1 = recommended_1
+ 602  [ noise_ask]  ASK detour_1 = recommended_1  [noise Q]
+ 604  [     noise]  SET griddle_1 = preheated_1
+ 605  [     noise]  SET ganache_1 = prepared_1
+ 606  [     noise]  RULE IF griddle_1 = preheated_1 AND ganache_1 = prepared_1 THEN pie_1 = baking_1
+ 607  [     noise]  RULE IF pie_1 = baking_1 THEN crumble_1 = caramelized_1
+ 608  [ noise_ask]  ASK crumble_1 = caramelized_1  [noise Q]
+ 610  [     noise]  SET coverage_2 = clear_2
+ 611  [     noise]  RULE IF coverage_2 = clear_2 THEN canary_2 = promoted_2
+ 612  [     noise]  RULE IF canary_2 = promoted_2 THEN propagation_2 = running_2
+ 613  [     noise]  RULE IF propagation_2 = running_2 THEN metrics_2 = stable_2
+ 614  [ noise_ask]  ASK metrics_2 = stable_2  [noise Q]
+ 616  [     noise]  SET oven_2 = ready_2
+ 617  [     noise]  SET marinade_2 = whisked_2
+ 618  [     noise]  RULE IF oven_2 = ready_2 AND marinade_2 = whisked_2 THEN souffle_2 = cooking_2
+ 619  [     noise]  RULE IF souffle_2 = cooking_2 THEN dusting_2 = set_2
+ 620  [ noise_ask]  ASK dusting_2 = set_2  [noise Q]
+ 622  [     noise]  SET typecheck_2 = green_2
+ 623  [     noise]  RULE IF typecheck_2 = green_2 THEN compliance_2 = approved_2
+ 624  [     noise]  RULE IF compliance_2 = approved_2 THEN rollout_2 = executing_2
+ 625  [     noise]  RULE IF rollout_2 = executing_2 THEN uptime_2 = clean_2
+ 626  [ noise_ask]  ASK uptime_2 = clean_2  [noise Q]
+ 628  [     noise]  SET realm_2 = prosperous_2
+ 629  [     noise]  SET stockpile_2 = abundant_2
+ 630  [     noise]  RULE IF realm_2 = prosperous_2 THEN alliance_2 = formed_2
+ 631  [     noise]  RULE IF stockpile_2 = abundant_2 THEN alliance_2 = formed_2
+ 632  [     noise]  UNSET realm_2
+ 633  [ noise_ask]  ASK alliance_2 = formed_2  [noise Q]
+ 635  [     noise]  SET petition_3 = docketed_3
+ 636  [     noise]  RULE IF petition_3 = docketed_3 THEN conference_3 = commenced_3
+ 637  [     noise]  SET certiorari_3 = withdrawn_3
+ 638  [     noise]  RULE IF conference_3 = commenced_3 THEN finding_3 = entered_3
+ 639  [     noise]  UNSET petition_3
+ 640  [ noise_ask]  ASK finding_3 = entered_3  [noise Q]
+ 642  [     noise]  SET security_scan_3 = green_3
+ 643  [     noise]  RULE IF security_scan_3 = green_3 THEN preflight_3 = passed_3
+ 644  [     noise]  RULE IF preflight_3 = passed_3 THEN rollout_3 = live_3
+ 645  [     noise]  RULE IF rollout_3 = live_3 THEN alerting_3 = nominal_3
+ 646  [ noise_ask]  ASK alerting_3 = nominal_3  [noise Q]
+ 648  [     noise]  SET barony_4 = peaceful_4
+ 649  [     noise]  SET armory_4 = secure_4
+ 650  [     noise]  RULE IF barony_4 = peaceful_4 THEN treaty_4 = ratified_4
+ 651  [     noise]  RULE IF armory_4 = secure_4 THEN treaty_4 = ratified_4
+ 652  [     noise]  UNSET barony_4
+ 653  [ noise_ask]  ASK treaty_4 = ratified_4  [noise Q]
+ 655  [     noise]  SET griddle_4 = warmed_4
+ 656  [     noise]  SET dough_4 = rested_4
+ 657  [     noise]  RULE IF griddle_4 = warmed_4 AND dough_4 = rested_4 THEN casserole_4 = rising_4
+ 658  [     noise]  RULE IF casserole_4 = rising_4 THEN garnish_4 = caramelized_4
+ 659  [ noise_ask]  ASK garnish_4 = caramelized_4  [noise Q]
+ 661  [     noise]  SET principality_4 = thriving_4
+ 662  [     noise]  SET granary_4 = replenished_4
+ 663  [     noise]  RULE IF principality_4 = thriving_4 THEN pact_4 = sealed_4
+ 664  [     noise]  RULE IF granary_4 = replenished_4 THEN pact_4 = sealed_4
+ 665  [     noise]  UNSET principality_4
+ 666  [ noise_ask]  ASK pact_4 = sealed_4  [noise Q]
+ 668  [     noise]  SET benchmark_4 = passing_4
+ 669  [     noise]  RULE IF benchmark_4 = passing_4 THEN review_4 = promoted_4
+ 670  [     noise]  RULE IF review_4 = promoted_4 THEN release_4 = executing_4
+ 671  [     noise]  RULE IF release_4 = executing_4 THEN alerting_4 = clean_4
+ 672  [ noise_ask]  ASK alerting_4 = clean_4  [noise Q]
+ 674  [     noise]  SET coverage_4 = validated_4
+ 675  [     noise]  RULE IF coverage_4 = validated_4 THEN qa_gate_4 = accepted_4
+ 676  [     noise]  RULE IF qa_gate_4 = accepted_4 THEN propagation_4 = running_4
+ 677  [     noise]  RULE IF propagation_4 = running_4 THEN sentry_4 = ok_4
+ 678  [ noise_ask]  ASK sentry_4 = ok_4  [noise Q]
+ 680  [     noise]  SET writ_5 = submitted_5
+ 681  [     noise]  RULE IF writ_5 = submitted_5 THEN discovery_5 = commenced_5
+ 682  [     noise]  SET mandamus_5 = granted_5
+ 683  [     noise]  RULE IF discovery_5 = commenced_5 THEN judgment_5 = published_5
+ 684  [     noise]  UNSET writ_5
+ 685  [ noise_ask]  ASK judgment_5 = published_5  [noise Q]
+ 687  [     noise]  SET steamer_5 = heated_5
+ 688  [     noise]  SET filling_5 = proofed_5
+ 689  [     noise]  RULE IF steamer_5 = heated_5 AND filling_5 = proofed_5 THEN roast_5 = simmering_5
+ 690  [     noise]  RULE IF roast_5 = simmering_5 THEN crust_5 = finished_5
+ 691  [     noise]  UNSET filling_5
+ 692  [ noise_ask]  ASK crust_5 = finished_5  [noise Q]
+ 694  [     noise]  SET griddle_5 = preheated_5
+ 695  [     noise]  SET roux_5 = folded_5
+ 696  [     noise]  RULE IF griddle_5 = preheated_5 AND roux_5 = folded_5 THEN tart_5 = rising_5
+ 697  [     noise]  RULE IF tart_5 = rising_5 THEN sprinkle_5 = golden_5
+ 698  [ noise_ask]  ASK sprinkle_5 = golden_5  [noise Q]
+ 700  [     noise]  SET tandoor_5 = hot_5
+ 701  [     noise]  SET marinade_5 = prepared_5
+ 702  [     noise]  RULE IF tandoor_5 = hot_5 AND marinade_5 = prepared_5 THEN souffle_5 = cooking_5
+ 703  [     noise]  RULE IF souffle_5 = cooking_5 THEN dusting_5 = applied_5
+ 704  [ noise_ask]  ASK dusting_5 = applied_5  [noise Q]
+ 706  [     noise]  SET smoke_test_6 = complete_6
+ 707  [     noise]  RULE IF smoke_test_6 = complete_6 THEN compliance_6 = promoted_6
+ 708  [     noise]  RULE IF compliance_6 = promoted_6 THEN shipment_6 = complete_6
+ 709  [     noise]  RULE IF shipment_6 = complete_6 THEN sentry_6 = healthy_6
+ 710  [ noise_ask]  ASK sentry_6 = healthy_6  [noise Q]
+ 712  [     noise]  SET dewpoint_6 = moderate_6
+ 713  [     noise]  RULE IF dewpoint_6 = moderate_6 THEN advisory_6 = active_6
+ 714  [     noise]  RULE IF advisory_6 = active_6 THEN standby_6 = lifted_6
+ 715  [ noise_ask]  ASK standby_6 = lifted_6  [noise Q]
+ 717  [     noise]  SET security_scan_6 = approved_6
+ 718  [     noise]  RULE IF security_scan_6 = approved_6 THEN review_6 = cleared_6
+ 719  [     noise]  RULE IF review_6 = cleared_6 THEN cutover_6 = deployed_6
+ 720  [     noise]  RULE IF cutover_6 = deployed_6 THEN telemetry_6 = ok_6
+ 721  [     noise]  SET security_scan_6 = failing
+ 722  [ noise_ask]  ASK telemetry_6 = ok_6  [noise Q]
+ 724  [     noise]  SET benchmark_6 = clear_6
+ 725  [     noise]  RULE IF benchmark_6 = clear_6 THEN canary_6 = passed_6
+ 726  [     noise]  RULE IF canary_6 = passed_6 THEN release_6 = executing_6
+ 727  [     noise]  RULE IF release_6 = executing_6 THEN uptime_6 = clean_6
+ 728  [ noise_ask]  ASK uptime_6 = clean_6  [noise Q]
+ 730  [     noise]  SET shire_7 = thriving_7
+ 731  [     noise]  SET vault_7 = replenished_7
+ 732  [     noise]  RULE IF shire_7 = thriving_7 THEN accord_7 = proclaimed_7
+ 733  [     noise]  RULE IF vault_7 = replenished_7 THEN accord_7 = proclaimed_7
+ 734  [     noise]  UNSET shire_7
+ 735  [ noise_ask]  ASK accord_7 = proclaimed_7  [noise Q]
+ 737  [     noise]  SET cloudcover_7 = high_7
+ 738  [     noise]  RULE IF cloudcover_7 = high_7 THEN bulletin_7 = posted_7
+ 739  [     noise]  RULE IF bulletin_7 = posted_7 THEN evacuation_7 = lifted_7
+ 740  [ noise_ask]  ASK evacuation_7 = lifted_7  [noise Q]
+ 742  [signal_ask]  ASK dough = ready  <<<< SIGNAL ASK

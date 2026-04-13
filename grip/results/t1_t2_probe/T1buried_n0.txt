@@ -1,0 +1,9 @@
+Task: T1-buried
+Writes: 0
+Final write position: 0/0
+Tokens: 4
+Truth: false
+Model: false
+Correct: True
+
+   0  ASK status = omega  <<<< ASK

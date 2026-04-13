@@ -1,0 +1,30 @@
+id: weather_system
+structural_shape: chain_2
+tokens_estimate: 35
+
+placeholders:
+  CONDITION:
+    pool: [pressure, humidity, windspeed, dewpoint, visibility, cloudcover, barometer]
+  CONDITION_STATE:
+    pool: [rising, falling, high, low, moderate, steady, extreme]
+  ALERT:
+    pool: [advisory, warning, watch, bulletin, notice, outlook, forecast]
+  ALERT_STATE:
+    pool: [issued, active, posted, upgraded, extended]
+  RESPONSE:
+    pool: [shelter, evacuation, closure, curfew, detour, standby, lockdown]
+  RESPONSE_STATE:
+    pool: [ordered, recommended, enacted, lifted, pending]
+
+steps:
+  - dsl: "SET {CONDITION} = {CONDITION_STATE}"
+  - dsl: "RULE IF {CONDITION} = {CONDITION_STATE} THEN {ALERT} = {ALERT_STATE}"
+  - dsl: "RULE IF {ALERT} = {ALERT_STATE} THEN {RESPONSE} = {RESPONSE_STATE}"
+
+optional_mutation:
+  probability: 0.4
+  steps:
+    - dsl: "SET {CONDITION} = moderate"
+
+resolved_ask:
+  dsl: "ASK {RESPONSE} = {RESPONSE_STATE}"

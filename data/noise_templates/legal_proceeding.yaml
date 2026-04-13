@@ -1,0 +1,31 @@
+id: legal_proceeding
+structural_shape: chain_with_mutation
+tokens_estimate: 50
+
+placeholders:
+  FILING:
+    pool: [complaint, motion, brief, petition, affidavit, subpoena, injunction, writ]
+  FILING_STATE:
+    pool: [submitted, filed, served, docketed, recorded, entered]
+  REVIEW:
+    pool: [discovery, deposition, hearing, mediation, arbitration, conference, examination]
+  REVIEW_STATE:
+    pool: [scheduled, open, commenced, underway, concluded]
+  RULING:
+    pool: [verdict, judgment, order, decree, finding, opinion, sentence]
+  RULING_STATE:
+    pool: [issued, rendered, entered, published, sealed]
+  APPEAL:
+    pool: [appeal, certiorari, rehearing, stay, reconsideration, mandamus, remand]
+  APPEAL_STATE:
+    pool: [filed, granted, pending, denied, withdrawn]
+
+steps:
+  - dsl: "SET {FILING} = {FILING_STATE}"
+  - dsl: "RULE IF {FILING} = {FILING_STATE} THEN {REVIEW} = {REVIEW_STATE}"
+  - dsl: "SET {APPEAL} = {APPEAL_STATE}"
+  - dsl: "RULE IF {REVIEW} = {REVIEW_STATE} THEN {RULING} = {RULING_STATE}"
+  - dsl: "UNSET {FILING}"
+
+resolved_ask:
+  dsl: "ASK {RULING} = {RULING_STATE}"

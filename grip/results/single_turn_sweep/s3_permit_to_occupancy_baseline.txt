@@ -1,0 +1,25 @@
+Signal: s3_permit_to_occupancy (S3)
+Context: baseline (no noise)
+Tokens: 182
+Ground truth: true
+Model output: true
+Correct: True
+
+--- PROGRAM ---
+SET oven = hot
+SET dough = ready
+RULE IF oven = hot AND dough = ready THEN bread = baking
+ASK bread = baking
+SET account = active
+RULE IF account = active THEN access = granted
+UNSET account
+ASK access = granted
+SET permit = approved
+RULE IF permit = approved THEN project = started
+RULE IF project = started THEN site = active
+ASK site = active
+SET permit = approved
+RULE IF permit = approved THEN project = started
+RULE IF project = started THEN site = active
+RULE IF site = active THEN inspection = scheduled
+ASK inspection = scheduled

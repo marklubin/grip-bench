@@ -1,0 +1,482 @@
+[
+  {
+    "signal_family": "S1",
+    "noise_family": "N1",
+    "seed": 0,
+    "target_tokens": 500,
+    "actual_tokens": 525,
+    "ground_truth": false,
+    "ground_truth_str": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "signal_params": {
+      "n_sets": 1,
+      "polarity": false
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 549,
+      "completion_tokens": 218,
+      "total_tokens": 767
+    },
+    "elapsed_s": 66.8462278842926,
+    "prompt_eval_count": 549
+  },
+  {
+    "signal_family": "S1",
+    "noise_family": "N1",
+    "seed": 0,
+    "target_tokens": 2000,
+    "actual_tokens": 1017,
+    "ground_truth": false,
+    "ground_truth_str": "false",
+    "model_output": "The user wants me to track the state of a world based on a series of statements and then answer a final question.\n\n**Statements:**\n1. SET evidence = excluded\n2. SET roster = rotated\n3. SET realm = declining\n4. SET sentiment = bullish\n5. SET seismicity = normal\n6. UNSET sentiment\n7. SET morale = steady\n8. SET seedling = dormant\n9. UNSET roster\n10. SET lava = flowing\n11. SET transit = denied\n12. SET funding = pledged\n13. SET margin = called\n14. UNSET lava\n15. SET vent = dormant\n16. SET humidity = high\n17. SET succession = disputed\n18. SET treaty = signed\n19. SET border = closed\n20. SET whale_route = southward\n21. SET earnings = inline\n22. UNSET roster\n23. SET coral = healthy\n24. SET bloom = closed\n25. UNSET vent\n26. SET sonar = silent\n27. SET ash_cloud = dispersed\n28. UNSET sentiment\n29. SET pest = controlled\n30. SET bond = falling\n31. UNSET ash_cloud\n32. SET dividend = cut\n33. UNSET morale\n34. SET depth = moderate\n35. SET cloud = overcast\n36. UNSET pest\n37. SET referee = assigned\n38. UNSET succession\n39. SET penalty = enforced\n40. SET streak = active\n41. SET aid = delayed\n42. SET irrigation = off\n43. UNSET pest\n44. SET temperature = warm\n45. SET magma = stalled\n46. SET alliance = broken\n47. SET plankton = blooming\n48. SET shelter = available\n49. SET treasury = modest\n50. SET volume = heavy\n51. SET frost = unlikely\n52. SET wind = gale\n53. SET ph_level = alkaline\n54. UNSET aid\n55. SET tremor = continuous\n56. SET resettlement = accepted\n57. SET vessel = docked\n58. SET supply = scarce\n59. SET reef = intact\n60. SET pressure = falling\n61. SET sector = leading",
+    "correct": false,
+    "failure_type": "parse_error",
+    "signal_params": {
+      "n_sets": 1,
+      "polarity": false
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1040,
+      "completion_tokens": 512,
+      "total_tokens": 1552
+    },
+    "elapsed_s": 82.9882800579071,
+    "prompt_eval_count": 1040
+  },
+  {
+    "signal_family": "S1",
+    "noise_family": "N1",
+    "seed": 1,
+    "target_tokens": 500,
+    "actual_tokens": 530,
+    "ground_truth": true,
+    "ground_truth_str": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "signal_params": {
+      "n_sets": 2,
+      "polarity": true
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 554,
+      "completion_tokens": 224,
+      "total_tokens": 778
+    },
+    "elapsed_s": 77.89918494224548,
+    "prompt_eval_count": 554
+  },
+  {
+    "signal_family": "S1",
+    "noise_family": "N1",
+    "seed": 1,
+    "target_tokens": 2000,
+    "actual_tokens": 983,
+    "ground_truth": true,
+    "ground_truth_str": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "signal_params": {
+      "n_sets": 2,
+      "polarity": true
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1006,
+      "completion_tokens": 203,
+      "total_tokens": 1209
+    },
+    "elapsed_s": 40.042800188064575,
+    "prompt_eval_count": 1006
+  },
+  {
+    "signal_family": "S1",
+    "noise_family": "N1",
+    "seed": 2,
+    "target_tokens": 500,
+    "actual_tokens": 525,
+    "ground_truth": true,
+    "ground_truth_str": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "signal_params": {
+      "n_sets": 1,
+      "polarity": true
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 549,
+      "completion_tokens": 110,
+      "total_tokens": 659
+    },
+    "elapsed_s": 62.5147590637207,
+    "prompt_eval_count": 549
+  },
+  {
+    "signal_family": "S1",
+    "noise_family": "N1",
+    "seed": 2,
+    "target_tokens": 2000,
+    "actual_tokens": 970,
+    "ground_truth": true,
+    "ground_truth_str": "true",
+    "model_output": "The user wants me to track the state of variables based on a series of SET and UNSET commands, and then answer a final ASK question.\n\nThe commands are:\n1. SET butter = solid\n2. SET ash_cloud = rising\n3. SET index = flat\n4. SET vessel = docked\n5. SET bond = stable\n6. SET roster = injured\n7. SET coral = recovering\n8. SET draft = complete\n9. SET quarter = first\n10. UNSET roster\n11. SET supply = adequate\n12. UNSET quarter\n13. SET seismicity = elevated\n14. SET compost = ready\n15. SET gas_emission = low\n16. SET mulch = removed\n17. SET score = trailing\n18. SET fortress = abandoned\n19. SET pressure = falling\n20. SET alliance = proposed\n21. SET harvest = poor\n22. SET magma = stalled\n23. SET soil = dry\n24. SET forecast = stormy\n25. SET earnings = beat\n26. SET camp = closed\n27. UNSET draft\n28. SET plankton = normal\n29. UNSET ash_cloud\n30. SET stadium = packed\n31. SET shelter = overcrowded\n32. SET frost = unlikely\n33. SET visibility = good\n34. SET army = mobilized\n35. UNSET roster\n36. SET salinity = low\n37. SET seedling = dormant\n38. SET referee = assigned\n39. SET aid = arriving\n40. SET whale_route = northward\n41. SET cloud = overcast\n42. SET current = shifting\n43. SET crater = collapsed\n44. SET resettlement = offered\n45. SET wind = gusty\n46. SET tide = high\n47. SET coach = ejected\n48. UNSET tide\n49. SET vent = blocked\n50. SET registration = pending\n51. SET volatility = low\n52. SET streak = active\n53. SET pest = detected\n54. SET evacuation = partial\n55. SET dividend = cut\n56. SET medical = staffed\n57. SET reef = intact\n58. SET tremor = subsided\n59. SET lava =",
+    "correct": false,
+    "failure_type": "parse_error",
+    "signal_params": {
+      "n_sets": 1,
+      "polarity": true
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 994,
+      "completion_tokens": 512,
+      "total_tokens": 1506
+    },
+    "elapsed_s": 83.12529873847961,
+    "prompt_eval_count": 994
+  },
+  {
+    "signal_family": "S1",
+    "noise_family": "N1",
+    "seed": 3,
+    "target_tokens": 500,
+    "actual_tokens": 532,
+    "ground_truth": true,
+    "ground_truth_str": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "signal_params": {
+      "n_sets": 2,
+      "polarity": true
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 556,
+      "completion_tokens": 97,
+      "total_tokens": 653
+    },
+    "elapsed_s": 75.72824501991272,
+    "prompt_eval_count": 556
+  },
+  {
+    "signal_family": "S1",
+    "noise_family": "N1",
+    "seed": 3,
+    "target_tokens": 2000,
+    "actual_tokens": 1007,
+    "ground_truth": true,
+    "ground_truth_str": "true",
+    "model_output": "The user wants me to track the state of variables based on a series of SET, UNSET, and RULE statements.\nThen I need to answer the final question: `ASK incubator = cold`.\n\nLet's trace the state of `incubator`.\n\n1.  `SET incubator = cold`\n    - Current state: `incubator = cold`\n\n2.  `SET current = weak`\n    - No change to `incubator`.\n\n3.  `SET evacuation = lifted`\n    - No change.\n\n4.  `SET border = closed`\n    - No change.\n\n5.  `SET realm = declining`\n    - No change.\n\n6.  `SET forecast = mixed`\n    - No change.\n\n7.  `SET supply = surplus`\n    - No change.\n\n8.  `SET cloud = clear`\n    - No change.\n\n9.  `UNSET evacuation`\n    - No change.\n\n10. `SET wind = gusty`\n    - No change.\n\n11. `UNSET forecast`\n    - No change.\n\n12. `SET coach = suspended`\n    - No change.\n\n13. `SET crater = collapsed`\n    - No change.\n\n14. `SET visibility = poor`\n    - No change.\n\n15. `SET army = training`\n    - No change.\n\n16. `SET tide = rising`\n    - No change.\n\n17. `SET temperature = warm`\n    - No change.\n\n18. `UNSET evacuation`\n    - No change.\n\n19. `SET coral = bleached`\n    - No change.\n\n20. `SET earnings = beat`\n    - No change.\n\n21. `SET bond = rising`\n    - No change.\n\n22. `SET fortress = defended`\n    - No change.\n\n23. `UNSET army`\n    - No change.\n\n24. `SET pressure = steady`\n    - No change.\n\n25. `SET whale_route = northward`\n    - No change.\n\n26. `UNSET wind`\n    - No change.\n\n27. `SET score = trailing`\n    - No change.\n\n28. `SET humidity = moderate`\n    - No change",
+    "correct": false,
+    "failure_type": "parse_error",
+    "signal_params": {
+      "n_sets": 2,
+      "polarity": true
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1030,
+      "completion_tokens": 512,
+      "total_tokens": 1542
+    },
+    "elapsed_s": 77.58838391304016,
+    "prompt_eval_count": 1030
+  },
+  {
+    "signal_family": "S1",
+    "noise_family": "N1",
+    "seed": 4,
+    "target_tokens": 500,
+    "actual_tokens": 525,
+    "ground_truth": false,
+    "ground_truth_str": "false",
+    "model_output": "false",
+    "correct": true,
+    "failure_type": null,
+    "signal_params": {
+      "n_sets": 1,
+      "polarity": false
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 549,
+      "completion_tokens": 76,
+      "total_tokens": 625
+    },
+    "elapsed_s": 76.84197902679443,
+    "prompt_eval_count": 549
+  },
+  {
+    "signal_family": "S1",
+    "noise_family": "N1",
+    "seed": 4,
+    "target_tokens": 2000,
+    "actual_tokens": 988,
+    "ground_truth": false,
+    "ground_truth_str": "false",
+    "model_output": "The user wants me to track the state of variables based on a series of SET, UNSET, and RULE statements, and then answer a final ASK question.\n\nThere are no RULE statements in the provided input, only SET and UNSET statements.\nI need to track the value of the variable `protocol`.\n\nLet's trace the statements:\n1. `SET protocol = approved` -> protocol is \"approved\"\n2. `SET aid = distributed`\n3. `SET seismicity = intense`\n4. `SET compost = ready`\n5. `SET dividend = suspended`\n6. `SET salinity = high`\n7. `SET bond = stable`\n8. `SET buoy = operational`\n9. `SET penalty = declined`\n10. `SET pruning = overdue`\n11. `SET crater = stable`\n12. `SET quarter = final`\n13. `UNSET seismicity` -> seismicity is unset\n14. `SET humidity = moderate`\n15. `SET cloud = scattered`\n16. `SET vent = dormant`\n17. `SET tide = high`\n18. `UNSET tide` -> tide is unset\n19. `SET soil = dry`\n20. `SET border = closed`\n21. `SET resettlement = accepted`\n22. `SET succession = disputed`\n23. `SET alert_level = orange`\n24. `SET fortress = besieged`\n25. `SET draft = complete` -> draft is \"complete\"\n26. `SET sentiment = bearish`\n27. `SET tremor = subsided`\n28. `SET pest = controlled`\n29. `UNSET border` -> border is unset\n30. `SET margin = called`\n31. `SET forecast = sunny`\n32. `SET treaty = signed`\n33. `SET pressure = rising`\n34. `SET registration = backlogged`\n35. `SET visibility = good`\n36. `UNSET border` -> border is already unset\n37. `SET trellis = installed`\n38. `SET alliance = proposed`\n39. `SET seedling = dormant`\n40. `UNSET visibility` -> visibility is unset\n41. `SET morale =",
+    "correct": false,
+    "failure_type": "parse_error",
+    "signal_params": {
+      "n_sets": 1,
+      "polarity": false
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1011,
+      "completion_tokens": 512,
+      "total_tokens": 1523
+    },
+    "elapsed_s": 69.53728103637695,
+    "prompt_eval_count": 1011
+  },
+  {
+    "signal_family": "S3",
+    "noise_family": "N1",
+    "seed": 0,
+    "target_tokens": 500,
+    "actual_tokens": 557,
+    "ground_truth": true,
+    "ground_truth_str": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "signal_params": {
+      "chain_length": 3,
+      "polarity": true
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 581,
+      "completion_tokens": 374,
+      "total_tokens": 955
+    },
+    "elapsed_s": 60.26369571685791,
+    "prompt_eval_count": 581
+  },
+  {
+    "signal_family": "S3",
+    "noise_family": "N1",
+    "seed": 0,
+    "target_tokens": 2000,
+    "actual_tokens": 1049,
+    "ground_truth": true,
+    "ground_truth_str": "true",
+    "model_output": "The user wants me to track the state of a world based on a series of statements and then answer a final question.\n\n**Statements:**\n1. `SET evidence = excluded`\n2. `RULE IF evidence = excluded THEN witness = excused`\n3. `RULE IF witness = excused THEN settlement = accepted`\n4. `RULE IF settlement = accepted THEN motion = denied`\n5. `SET roster = rotated`\n6. `SET realm = declining`\n7. `SET sentiment = bullish`\n8. `SET seismicity = normal`\n9. `UNSET sentiment`\n10. `SET morale = steady`\n11. `SET seedling = dormant`\n12. `UNSET roster`\n13. `SET lava = flowing`\n14. `SET transit = denied`\n15. `SET funding = pledged`\n16. `SET margin = called`\n17. `UNSET lava`\n18. `SET vent = dormant`\n19. `SET humidity = high`\n20. `SET succession = disputed`\n21. `SET treaty = signed`\n22. `SET border = closed`\n23. `SET whale_route = southward`\n24. `SET earnings = inline`\n25. `UNSET roster`\n26. `SET coral = healthy`\n27. `SET bloom = closed`\n28. `UNSET vent`\n29. `SET sonar = silent`\n30. `SET ash_cloud = dispersed`\n31. `UNSET sentiment`\n32. `SET pest = controlled`\n33. `SET bond = falling`\n34. `UNSET ash_cloud`\n35. `SET dividend = cut`\n36. `UNSET morale`\n37. `SET depth = moderate`\n38. `SET cloud = overcast`\n39. `UNSET pest`\n40. `SET referee = assigned`\n41. `UNSET succession`\n42. `SET penalty = enforced`\n43. `SET streak = active`\n44. `SET aid = delayed`\n45. `SET irrigation = off`\n46. `UNSET pest`\n47. `SET temperature = warm`\n48. `SET magma = stalled",
+    "correct": false,
+    "failure_type": "parse_error",
+    "signal_params": {
+      "chain_length": 3,
+      "polarity": true
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1072,
+      "completion_tokens": 512,
+      "total_tokens": 1584
+    },
+    "elapsed_s": 102.56244015693665,
+    "prompt_eval_count": 1072
+  },
+  {
+    "signal_family": "S3",
+    "noise_family": "N1",
+    "seed": 1,
+    "target_tokens": 500,
+    "actual_tokens": 565,
+    "ground_truth": true,
+    "ground_truth_str": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "signal_params": {
+      "chain_length": 4,
+      "polarity": true
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 589,
+      "completion_tokens": 355,
+      "total_tokens": 944
+    },
+    "elapsed_s": 47.72473907470703,
+    "prompt_eval_count": 589
+  },
+  {
+    "signal_family": "S3",
+    "noise_family": "N1",
+    "seed": 1,
+    "target_tokens": 2000,
+    "actual_tokens": 1018,
+    "ground_truth": true,
+    "ground_truth_str": "true",
+    "model_output": "The user wants me to track the state of a world based on a series of statements and then answer a final question.\n\n**Statements:**\n1. `SET crane = removed`\n2. `RULE IF crane = removed THEN site = closed`\n3. `RULE IF site = closed THEN plumbing = finished`\n4. `RULE IF plumbing = finished THEN wiring = installed`\n5. `RULE IF wiring = installed THEN inspection = passed`\n6. `SET volume = heavy`\n7. `SET vent = blocked`\n8. `SET forecast = sunny`\n9. `SET irrigation = off`\n10. `SET streak = broken`\n11. `SET ipo = priced`\n12. `SET aid = distributed`\n13. `SET tremor = detected`\n14. `SET index = up`\n15. `SET vessel = anchored`\n16. `SET supply = scarce`\n17. `SET ph_level = neutral`\n18. `SET reef = intact`\n19. `SET fortress = defended`\n20. `UNSET fortress`\n21. `SET coral = bleached`\n22. `SET crater = collapsed`\n23. `SET wind = gusty`\n24. `SET score = trailing`\n25. `SET pest = controlled`\n26. `UNSET streak`\n27. `SET funding = secured`\n28. `UNSET forecast`\n29. `SET alert_level = orange`\n30. `SET harvest = average`\n31. `SET medical = staffed`\n32. `SET pressure = falling`\n33. `SET transit = waiting`\n34. `SET volatility = high`\n35. `SET visibility = poor`\n36. `SET treasury = modest`\n37. `SET earnings = inline`\n38. `SET whale_route = northward`\n39. `SET gas_emission = toxic`\n40. `SET margin = cleared`\n41. `SET soil = dry`\n42. `UNSET crater`\n43. `SET buoy = offline`\n44. `SET evacuation = ordered`\n45. `SET treaty = violated`\n46. `SET realm = declining`\n47. `SET quarter",
+    "correct": false,
+    "failure_type": "parse_error",
+    "signal_params": {
+      "chain_length": 4,
+      "polarity": true
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1041,
+      "completion_tokens": 512,
+      "total_tokens": 1553
+    },
+    "elapsed_s": 48.1785249710083,
+    "prompt_eval_count": 1041
+  },
+  {
+    "signal_family": "S3",
+    "noise_family": "N1",
+    "seed": 2,
+    "target_tokens": 500,
+    "actual_tokens": 545,
+    "ground_truth": true,
+    "ground_truth_str": "true",
+    "model_output": "true",
+    "correct": true,
+    "failure_type": null,
+    "signal_params": {
+      "chain_length": 2,
+      "polarity": true
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 569,
+      "completion_tokens": 252,
+      "total_tokens": 821
+    },
+    "elapsed_s": 48.58146095275879,
+    "prompt_eval_count": 569
+  },
+  {
+    "signal_family": "S3",
+    "noise_family": "N1",
+    "seed": 2,
+    "target_tokens": 2000,
+    "actual_tokens": 990,
+    "ground_truth": true,
+    "ground_truth_str": "true",
+    "model_output": "The user wants me to track the state of a world based on a series of statements and then answer a final question.\n\n**Statements:**\n1. `SET butter = solid`\n2. `RULE IF butter = solid THEN bread = burnt`\n3. `RULE IF bread = burnt THEN yeast = active`\n4. `SET ash_cloud = rising`\n5. `SET index = flat`\n6. `SET vessel = docked`\n7. `SET bond = stable`\n8. `SET roster = injured`\n9. `SET coral = recovering`\n10. `SET draft = complete`\n11. `SET quarter = first`\n12. `UNSET roster`\n13. `SET supply = adequate`\n14. `UNSET quarter`\n15. `SET seismicity = elevated`\n16. `SET compost = ready`\n17. `SET gas_emission = low`\n18. `SET mulch = removed`\n19. `SET score = trailing`\n20. `SET fortress = abandoned`\n21. `SET pressure = falling`\n22. `SET alliance = proposed`\n23. `SET harvest = poor`\n24. `SET magma = stalled`\n25. `SET soil = dry`\n26. `SET forecast = stormy`\n27. `SET earnings = beat`\n28. `SET camp = closed`\n29. `UNSET draft`\n30. `SET plankton = normal`\n31. `UNSET ash_cloud`\n32. `SET stadium = packed`\n33. `SET shelter = overcrowded`\n34. `SET frost = unlikely`\n35. `SET visibility = good`\n36. `SET army = mobilized`\n37. `UNSET roster`\n38. `SET salinity = low`\n39. `SET seedling = dormant`\n40. `SET referee = assigned`\n41. `SET aid = arriving`\n42. `SET whale_route = northward`\n43. `SET cloud = overcast`\n44. `SET current = shifting`\n45. `SET crater = collapsed`\n46. `SET resettlement = offered`\n47. `SET wind = gusty`",
+    "correct": false,
+    "failure_type": "parse_error",
+    "signal_params": {
+      "chain_length": 2,
+      "polarity": true
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1014,
+      "completion_tokens": 512,
+      "total_tokens": 1526
+    },
+    "elapsed_s": 70.69752407073975,
+    "prompt_eval_count": 1014
+  },
+  {
+    "signal_family": "S3",
+    "noise_family": "N1",
+    "seed": 3,
+    "target_tokens": 500,
+    "actual_tokens": 569,
+    "ground_truth": true,
+    "ground_truth_str": "true",
+    "model_output": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Role: State-tracking engine.\n    *   Input: A sequence of statements (SET, RULE, ASK).\n    *   Task: Track the state, apply rules, and answer the final ASK question with exactly \"true\" or \"false\".\n    *   Constraint: Do not explain reasoning. Output only \"true\" or \"false\".\n\n2.  **Process the Input Statements:**\n    *   Statement 1: `SET result = negative`\n        *   State: `result` = \"negative\".\n    *   Statement 2: `RULE IF result = negative THEN incubator = cold`\n        *   Rule added: If `result` == \"negative\", then `incubator` becomes \"cold\".\n    *   Statement 3: `RULE IF incubator = cold THEN reagent = mixed`\n        *   Rule added: If `incubator` == \"cold\", then `reagent` becomes \"mixed\".\n    *   Statement 4: `RULE IF reagent = mixed THEN assay = complete`\n        *   Rule added: If `reagent` == \"mixed\", then `assay` becomes \"complete\".\n    *   Statement 5: `RULE IF assay = complete THEN sample = collected`\n        *   Rule added: If `assay` == \"complete\", then `sample` becomes \"collected\".\n    *   Statement 6: `ASK sample = collected`\n        *   Task: Determine if `sample` == \"collected\" is true in the current state.\n\n3.  **Execute Rules (Forward Chaining):**\n    *   Current State: `result` = \"negative\". Other variables (`incubator`, `reagent`, `assay`, `sample`) are unset/undefined initially.\n    *   Check Rule 1: `IF result = negative THEN incubator = cold`\n        *   Condition: `result` = \"negative\" (True).\n        *   Action: Set `incubator` = \"cold\".\n        *   State Update: `incubator` = \"cold\".\n    *   Check Rule 2: `IF incubator = cold THEN reagent = mixed`\n        *   Condition: `incubator` = \"cold\" (True, just set).\n        *   Action: Set",
+    "correct": false,
+    "failure_type": "parse_error",
+    "signal_params": {
+      "chain_length": 4,
+      "polarity": true
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 593,
+      "completion_tokens": 512,
+      "total_tokens": 1105
+    },
+    "elapsed_s": 72.64861106872559,
+    "prompt_eval_count": 593
+  },
+  {
+    "signal_family": "S3",
+    "noise_family": "N1",
+    "seed": 3,
+    "target_tokens": 2000,
+    "actual_tokens": 1044,
+    "ground_truth": true,
+    "ground_truth_str": "true",
+    "model_output": "The user wants me to track the state of a world based on a series of statements and then answer a final question.\n\n**Statements:**\n1. `SET result = negative`\n2. `RULE IF result = negative THEN incubator = cold`\n3. `RULE IF incubator = cold THEN reagent = mixed`\n4. `RULE IF reagent = mixed THEN assay = complete`\n5. `RULE IF assay = complete THEN sample = collected`\n6. `SET current = weak`\n7. `SET evacuation = lifted`\n8. `SET border = closed`\n9. `SET realm = declining`\n10. `SET forecast = mixed`\n11. `SET supply = surplus`\n12. `SET cloud = clear`\n13. `UNSET evacuation`\n14. `SET wind = gusty`\n15. `UNSET forecast`\n16. `SET coach = suspended`\n17. `SET crater = collapsed`\n18. `SET visibility = poor`\n19. `SET army = training`\n20. `SET tide = rising`\n21. `SET temperature = warm`\n22. `UNSET evacuation`\n23. `SET coral = bleached`\n24. `SET earnings = beat`\n25. `SET bond = rising`\n26. `SET fortress = defended`\n27. `UNSET army`\n28. `SET pressure = steady`\n29. `SET whale_route = northward`\n30. `UNSET wind`\n31. `SET score = trailing`\n32. `SET humidity = moderate`\n33. `SET harvest = abundant`\n34. `SET sector = leading`\n35. `SET penalty = enforced`\n36. `SET volatility = low`\n37. `SET treaty = pending`\n38. `SET pruning = scheduled`\n39. `SET tremor = subsided`\n40. `SET alert = lifted`\n41. `UNSET humidity`\n42. `SET ph_level = acidic`\n43. `SET registration = pending`\n44. `UNSET harvest`\n45. `SET morale = high`\n46. `SET vessel = docked`\n47. `UNSET fortress",
+    "correct": false,
+    "failure_type": "parse_error",
+    "signal_params": {
+      "chain_length": 4,
+      "polarity": true
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1067,
+      "completion_tokens": 512,
+      "total_tokens": 1579
+    },
+    "elapsed_s": 96.70908784866333,
+    "prompt_eval_count": 1067
+  },
+  {
+    "signal_family": "S3",
+    "noise_family": "N1",
+    "seed": 4,
+    "target_tokens": 500,
+    "actual_tokens": 559,
+    "ground_truth": true,
+    "ground_truth_str": "true",
+    "model_output": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Role: State-tracking engine.\n    *   Input: A sequence of statements (SET, RULE, ASK).\n    *   Task: Track the state based on rules and answer the final ASK question.\n    *   Constraint: Output exactly one word: \"true\" or \"false\". No reasoning.\n\n2.  **Process the Statements:**\n    *   Statement 1: `SET protocol = approved`\n        *   State: `protocol` = \"approved\".\n    *   Statement 2: `RULE IF protocol = approved THEN incubator = warm`\n        *   Rule added: If `protocol` == \"approved\", then `incubator` becomes \"warm\".\n    *   Statement 3: `RULE IF incubator = warm THEN centrifuge = idle`\n        *   Rule added: If `incubator` == \"warm\", then `centrifuge` becomes \"idle\".\n    *   Statement 4: `RULE IF centrifuge = idle THEN sample = processed`\n        *   Rule added: If `centrifuge` == \"idle\", then `sample` becomes \"processed\".\n    *   Statement 5: `ASK sample = processed`\n        *   Task: Evaluate if `sample` == \"processed\" is true in the current state.\n\n3.  **Evaluate the State:**\n    *   Current explicit values: `protocol` = \"approved\".\n    *   Apply Rules (Iteratively until stable):\n        *   Check Rule 1: `protocol` = \"approved\"? Yes. -> Set `incubator` = \"warm\".\n        *   Check Rule 2: `incubator` = \"warm\"? Yes (just set). -> Set `centrifuge` = \"idle\".\n        *   Check Rule 3: `centrifuge` = \"idle\"? Yes (just set). -> Set `sample` = \"processed\".\n    *   Final State Check: `sample` = \"processed\".\n\n4.  **Formulate Output:**\n    *   The condition `sample = processed` is true.\n    *   Required output format: \"true\".\n\n5.  **Final Verification:**\n    *   Does the logic hold? Yes, chain reaction triggers.\n    *   Is the output format correct? Yes, single word \"true\".",
+    "correct": false,
+    "failure_type": "parse_error",
+    "signal_params": {
+      "chain_length": 3,
+      "polarity": true
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 583,
+      "completion_tokens": 512,
+      "total_tokens": 1095
+    },
+    "elapsed_s": 74.03411722183228,
+    "prompt_eval_count": 583
+  },
+  {
+    "signal_family": "S3",
+    "noise_family": "N1",
+    "seed": 4,
+    "target_tokens": 2000,
+    "actual_tokens": 1022,
+    "ground_truth": true,
+    "ground_truth_str": "true",
+    "model_output": "The user wants me to track the state of a world based on a series of statements and then answer a final question.\n\n**Statements:**\n1. `SET protocol = approved`\n2. `RULE IF protocol = approved THEN incubator = warm`\n3. `RULE IF incubator = warm THEN centrifuge = idle`\n4. `RULE IF centrifuge = idle THEN sample = processed`\n5. `SET aid = distributed`\n6. `SET seismicity = intense`\n7. `SET compost = ready`\n8. `SET dividend = suspended`\n9. `SET salinity = high`\n10. `SET bond = stable`\n11. `SET buoy = operational`\n12. `SET penalty = declined`\n13. `SET pruning = overdue`\n14. `SET crater = stable`\n15. `SET quarter = final`\n16. `UNSET seismicity`\n17. `SET humidity = moderate`\n18. `SET cloud = scattered`\n19. `SET vent = dormant`\n20. `SET tide = high`\n21. `UNSET tide`\n22. `SET soil = dry`\n23. `SET border = closed`\n24. `SET resettlement = accepted`\n25. `SET succession = disputed`\n26. `SET alert_level = orange`\n27. `SET fortress = besieged`\n28. `SET draft = complete`\n29. `SET sentiment = bearish`\n30. `SET tremor = subsided`\n31. `SET pest = controlled`\n32. `UNSET border`\n33. `SET margin = called`\n34. `SET forecast = sunny`\n35. `SET treaty = signed`\n36. `SET pressure = rising`\n37. `SET registration = backlogged`\n38. `SET visibility = good`\n39. `UNSET border`\n40. `SET trellis = installed`\n41. `SET alliance = proposed`\n42. `SET seedling = dormant`\n43. `UNSET visibility`\n44. `SET morale = steady`\n45. `SET alert = lifted`\n46. `SET earnings = inline`\n47. `SET",
+    "correct": false,
+    "failure_type": "parse_error",
+    "signal_params": {
+      "chain_length": 3,
+      "polarity": true
+    },
+    "model": "qwen3.5:9b",
+    "usage": {
+      "prompt_tokens": 1045,
+      "completion_tokens": 512,
+      "total_tokens": 1557
+    },
+    "elapsed_s": 64.13315510749817,
+    "prompt_eval_count": 1045
+  }
+]

@@ -1,0 +1,19 @@
+Task: T1-buried
+Writes: 10
+Final write position: 6/10
+Tokens: 54
+Truth: true
+Model: true
+Correct: True
+
+   0  SET status = psi
+   1  SET status = delta
+   2  SET status = alpha
+   3  SET status = green
+   4  SET status = iota
+   5  SET status = theta
+   6  SET status = omega  <<<< FINAL WRITE
+   7  SET level = epsilon
+   8  SET mode = red
+   9  SET mode = phi
+  10  ASK status = omega  <<<< ASK

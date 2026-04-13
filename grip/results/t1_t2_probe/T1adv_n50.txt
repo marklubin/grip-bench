@@ -1,0 +1,58 @@
+Task: T1-adversarial
+Total writes: 50
+Tokens: 256
+Truth: true
+Model: true
+Correct: True
+
+   0  SET status = delta
+   1  SET status = alpha
+   2  SET status = iota
+   3  SET status = theta
+   4  SET status = theta
+   5  SET status = epsilon
+   6  SET status = delta
+   7  SET status = phi
+   8  SET status = gamma
+   9  SET status = chi
+  10  SET status = rho
+  11  SET status = beta
+  12  SET status = alpha
+  13  SET status = gamma
+  14  SET status = eta
+  15  SET status = theta
+  16  SET status = upsilon
+  17  SET status = psi
+  18  SET status = alpha
+  19  SET status = phi
+  20  SET status = eta
+  21  SET status = phi
+  22  SET status = rho
+  23  SET status = theta
+  24  SET status = sigma
+  25  SET status = chi
+  26  SET status = iota
+  27  SET status = alpha
+  28  SET status = zeta
+  29  SET status = rho
+  30  SET status = mu
+  31  SET status = iota
+  32  SET status = epsilon
+  33  SET status = eta
+  34  SET status = mu
+  35  SET status = delta
+  36  SET status = gamma
+  37  SET status = xi
+  38  SET status = delta
+  39  SET status = nu
+  40  SET status = nu
+  41  SET status = psi
+  42  SET status = iota
+  43  SET status = beta
+  44  SET status = sigma
+  45  SET status = phi
+  46  SET status = delta
+  47  SET status = xi
+  48  SET status = gamma
+  49  SET status = omega  <<<< FINAL WRITE
+  50  ASK status = omega  <<<< ASK

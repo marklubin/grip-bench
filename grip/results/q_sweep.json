@@ -1,0 +1,125 @@
+[
+  {
+    "cutoff": "base",
+    "tokens": 11,
+    "correct": true,
+    "output": "true"
+  },
+  {
+    "cutoff": 1.0,
+    "tokens": 120005,
+    "correct": false,
+    "output": "false",
+    "last_q_line": 19996,
+    "last_q_frac": 1.0,
+    "q_val": 612
+  },
+  {
+    "cutoff": 0.95,
+    "tokens": 120005,
+    "correct": false,
+    "output": "false",
+    "last_q_line": 18974,
+    "last_q_frac": 0.949,
+    "q_val": 540
+  },
+  {
+    "cutoff": 0.9,
+    "tokens": 120005,
+    "correct": false,
+    "output": "false",
+    "last_q_line": 17913,
+    "last_q_frac": 0.896,
+    "q_val": 154
+  },
+  {
+    "cutoff": 0.8,
+    "tokens": 120005,
+    "correct": false,
+    "output": "false",
+    "last_q_line": 15989,
+    "last_q_frac": 0.799,
+    "q_val": 614
+  },
+  {
+    "cutoff": 0.7,
+    "tokens": 120005,
+    "correct": false,
+    "output": "false",
+    "last_q_line": 13999,
+    "last_q_frac": 0.7,
+    "q_val": 949
+  },
+  {
+    "cutoff": 0.6,
+    "tokens": 120005,
+    "correct": false,
+    "output": "false",
+    "last_q_line": 11981,
+    "last_q_frac": 0.599,
+    "q_val": 884
+  },
+  {
+    "cutoff": 0.5,
+    "tokens": 120005,
+    "correct": false,
+    "output": "false",
+    "last_q_line": 9987,
+    "last_q_frac": 0.499,
+    "q_val": 255
+  },
+  {
+    "cutoff": 0.4,
+    "tokens": 120005,
+    "correct": false,
+    "output": "false",
+    "last_q_line": 7980,
+    "last_q_frac": 0.399,
+    "q_val": 359
+  },
+  {
+    "cutoff": 0.3,
+    "tokens": 120005,
+    "correct": false,
+    "output": "false",
+    "last_q_line": 5994,
+    "last_q_frac": 0.3,
+    "q_val": 220
+  },
+  {
+    "cutoff": 0.2,
+    "tokens": 120005,
+    "correct": false,
+    "output": "false",
+    "last_q_line": 3954,
+    "last_q_frac": 0.198,
+    "q_val": 142
+  },
+  {
+    "cutoff": 0.1,
+    "tokens": 120005,
+    "correct": false,
+    "output": "false",
+    "last_q_line": 1989,
+    "last_q_frac": 0.099,
+    "q_val": 594
+  },
+  {
+    "cutoff": 0.05,
+    "tokens": 120005,
+    "correct": false,
+    "output": "false",
+    "last_q_line": 997,
+    "last_q_frac": 0.05,
+    "q_val": 672
+  },
+  {
+    "cutoff": 0.01,
+    "tokens": 120005,
+    "correct": false,
+    "output": "false",
+    "last_q_line": 195,
+    "last_q_frac": 0.01,
+    "q_val": 261
+  }
+]

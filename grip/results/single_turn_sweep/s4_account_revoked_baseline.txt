@@ -1,0 +1,24 @@
+Signal: s4_account_revoked (S4)
+Context: baseline (no noise)
+Tokens: 166
+Ground truth: false
+Model output: false
+Correct: True
+
+--- PROGRAM ---
+SET oven = hot
+SET dough = ready
+RULE IF oven = hot AND dough = ready THEN bread = baking
+ASK bread = baking
+SET account = active
+RULE IF account = active THEN access = granted
+UNSET account
+ASK access = granted
+SET permit = approved
+RULE IF permit = approved THEN project = started
+RULE IF project = started THEN site = active
+ASK site = active
+SET account = active
+RULE IF account = active THEN access = granted
+UNSET account
+ASK access = granted
